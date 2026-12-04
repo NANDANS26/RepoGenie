@@ -67,7 +67,7 @@ const FinalPreviewPage = () => {
   const enabledCustomSections = documentFormat.customSections.filter(section => section.enabled)
 
   const getIconComponent = (iconName: string) => {
-    const icons: Record<string, any> = {
+    const icons: Record<string, React.ComponentType<{ className?: string }>> = {
       FileText, BookOpen, BarChart3, Target, Lightbulb, Settings, Shield, Zap, Package, Users
     }
     return icons[iconName] || FileText
@@ -250,7 +250,7 @@ const FinalPreviewPage = () => {
             ].map((mode) => (
               <button
                 key={mode.id}
-                onClick={() => setPreviewMode(mode.id as any)}
+                onClick={() => setPreviewMode(mode.id as 'document' | 'sections' | 'analytics')}
                 className={`px-4 py-2 rounded-md text-sm font-medium transition-all duration-200 flex items-center space-x-2 ${
                   previewMode === mode.id
                     ? 'bg-primary-600 text-white'

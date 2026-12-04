@@ -34,12 +34,18 @@ export const processRepositoryData = onRequest(
       }
 
       // Process repository data (placeholder logic)
+      interface RepoData {
+        stargazers_count: number;
+        forks_count: number;
+        language?: string | null;
+      }
+
       const processedData = {
         username,
         repositoryCount: repositories.length,
-        totalStars: repositories.reduce((sum: number, repo: any) => sum + repo.stargazers_count, 0),
-        totalForks: repositories.reduce((sum: number, repo: any) => sum + repo.forks_count, 0),
-        languages: [...new Set(repositories.map((repo: any) => repo.language).filter(Boolean))],
+        totalStars: (repositories as RepoData[]).reduce((sum: number, repo: RepoData) => sum + repo.stargazers_count, 0),
+        totalForks: (repositories as RepoData[]).reduce((sum: number, repo: RepoData) => sum + repo.forks_count, 0),
+        languages: [...new Set((repositories as RepoData[]).map((repo: RepoData) => repo.language).filter(Boolean))],
         processedAt: new Date().toISOString(),
         summary: `Processed ${repositories.length} repositories for user ${username}`
       }
@@ -101,7 +107,7 @@ export const generateInsights = onRequest(
           'Add security scanning tools',
           'Implement automated deployment'
         ],
-        technicalScore: Math.floor(Math.random() * 40) + 60, // Random score between 60-100
+        technicalScore: null, // Fabricated random score removed
         generatedAt: new Date().toISOString()
       }
 

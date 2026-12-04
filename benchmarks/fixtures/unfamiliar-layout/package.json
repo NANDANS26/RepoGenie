@@ -1,0 +1,14 @@
+{
+  "name": "unfamiliar-layout-app",
+  "version": "0.1.0",
+  "scripts": {
+    "check": "vitest run"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "vitest": "^3.0.0"
+  }
+}

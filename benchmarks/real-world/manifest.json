@@ -1,0 +1,192 @@
+{
+  "milestone": "Milestone 5",
+  "createdAt": "2026-12-04T05:30:00.000Z",
+  "description": "Pinned open-source real-world repository benchmark suite for RepoGenie generalization, Q&A grounding, citation support, repeatability, and performance validation.",
+  "preDeclaredThresholds": {
+    "repositoryAnalysis": {
+      "primaryEcosystemAccuracyRequired": 0.90,
+      "manifestDiscoveryF1Required": 0.90,
+      "frameworkPrecisionRequired": 0.95,
+      "frameworkRecallRequired": 0.80,
+      "dependencyRecallRequired": 0.85,
+      "routeRecallOnHttpReposTarget": 0.70,
+      "citationValidityRateRequired": 1.00
+    },
+    "groundedQA": {
+      "answerableFactualCorrectnessRequired": 0.75,
+      "falseAbstentionRateMax": 0.15,
+      "correctAbstentionRateRequired": 0.85,
+      "falseAnswerOnUnanswerableMax": 0.10,
+      "citationValidityRateRequired": 1.00
+    },
+    "falseAbstentionFix": {
+      "m4FalseAbstentionCountAfterFix": 0,
+      "m4FalseSufficiencyTriggerCountAfterFix": 0
+    },
+    "citationSupport": {
+      "claimLevelSupportRateRequired": 0.80,
+      "uncitedVerifiedClaimsAllowed": 0
+    },
+    "repeatability": {
+      "deterministicExtractionRepeatabilityRequired": 1.00
+    }
+  },
+  "repositories": [
+    {
+      "id": "zustand",
+      "repoFullName": "pmndrs/zustand",
+      "url": "https://github.com/pmndrs/zustand",
+      "license": "MIT",
+      "commitSha": "e76346b36c1e29e4de747996748fda3b22cda6d9",
+      "primaryLanguages": ["TypeScript", "JavaScript"],
+      "expectedFrameworks": ["React", "Vitest"],
+      "approximateFileCount": 101,
+      "approximateSizeMB": 1.42,
+      "architecturalCategory": "React + TypeScript State Library (pnpm + Rollup multi-entry)",
+      "reasonForSelection": "Popular modern React + TypeScript library with multi-target Rollup build, peerDependencies React hooks, and Vitest test suite."
+    },
+    {
+      "id": "node-express-boilerplate",
+      "repoFullName": "hagopj13/node-express-boilerplate",
+      "url": "https://github.com/hagopj13/node-express-boilerplate",
+      "license": "MIT",
+      "commitSha": "179ae84efec61b14206d0305d941daed6c6d07f9",
+      "primaryLanguages": ["JavaScript"],
+      "expectedFrameworks": ["Express", "Mongoose", "Jest"],
+      "approximateFileCount": 78,
+      "approximateSizeMB": 0.44,
+      "architecturalCategory": "Node.js + Express REST Backend (Layered MVC + MongoDB)",
+      "reasonForSelection": "Clean layered Express REST service with direct routes, chained .route() definitions, Mongoose ODM, Passport JWT auth, and Docker configs."
+    },
+    {
+      "id": "full-stack-fastapi-template",
+      "repoFullName": "fastapi/full-stack-fastapi-template",
+      "url": "https://github.com/fastapi/full-stack-fastapi-template",
+      "license": "MIT",
+      "commitSha": "c2a128a5298df9f0a86732a056139196b57d8942",
+      "primaryLanguages": ["TypeScript", "Python"],
+      "expectedFrameworks": ["FastAPI", "React", "Vite", "Tailwind CSS"],
+      "approximateFileCount": 253,
+      "approximateSizeMB": 1.83,
+      "architecturalCategory": "Full-Stack Monorepo (FastAPI + SQLModel Python Backend + React Vite TypeScript Frontend)",
+      "reasonForSelection": "Tests polyglot monorepo discovery, PEP 621 pyproject.toml parsing, Python FastAPI decorators, PostgreSQL/SQLModel, and modern React frontend."
+    },
+    {
+      "id": "micrograd",
+      "repoFullName": "karpathy/micrograd",
+      "url": "https://github.com/karpathy/micrograd",
+      "license": "MIT",
+      "commitSha": "7bc720e951fe422b8f8814aa5aa1b64121d26b4c",
+      "primaryLanguages": ["Python", "Jupyter Notebook"],
+      "expectedFrameworks": [],
+      "approximateFileCount": 13,
+      "approximateSizeMB": 0.14,
+      "architecturalCategory": "Python ML / Research Library (Unconventional minimal setuptools layout)",
+      "reasonForSelection": "Compact autograd engine with setup.py (no requirements.txt or pyproject.toml) and notebook output dominating raw byte counts."
+    },
+    {
+      "id": "spring-petclinic",
+      "repoFullName": "spring-projects/spring-petclinic",
+      "url": "https://github.com/spring-projects/spring-petclinic",
+      "license": "Apache-2.0",
+      "commitSha": "1a87d2987d2cb7bd4247859db286b068cad1c40c",
+      "primaryLanguages": ["Java", "CSS", "HTML"],
+      "expectedFrameworks": ["Spring Boot"],
+      "approximateFileCount": 134,
+      "approximateSizeMB": 1.37,
+      "architecturalCategory": "Java / JVM MVC Web Application (Maven + Gradle)",
+      "reasonForSelection": "Canonical Java Spring Boot reference app testing pom.xml/build.gradle discovery, Java annotation routes, and CSS asset byte dominance."
+    },
+    {
+      "id": "gotify-server",
+      "repoFullName": "gotify/server",
+      "url": "https://github.com/gotify/server",
+      "license": "MIT",
+      "commitSha": "c5fe72c7e2f955a5b4920aa75a312f675db6a150",
+      "primaryLanguages": ["Go", "TypeScript"],
+      "expectedFrameworks": ["Gin", "React", "Vite"],
+      "approximateFileCount": 284,
+      "approximateSizeMB": 1.44,
+      "architecturalCategory": "Polyglot Go + Gin REST & WebSocket Server + React UI",
+      "reasonForSelection": "Tests Go go.mod parsing, Gin router group route extraction, GORM multi-DB drivers, WebSocket streaming, and nested TypeScript React UI."
+    },
+    {
+      "id": "hyperfine",
+      "repoFullName": "sharkdp/hyperfine",
+      "url": "https://github.com/sharkdp/hyperfine",
+      "license": "MIT OR Apache-2.0",
+      "commitSha": "c5161524980522320c7d3425e714cc0965a869a5",
+      "primaryLanguages": ["Rust", "Python"],
+      "expectedFrameworks": [],
+      "approximateFileCount": 75,
+      "approximateSizeMB": 0.58,
+      "architecturalCategory": "Rust CLI Tool (Cargo + target-conditional dependencies + helper plotting scripts)",
+      "reasonForSelection": "Tests Cargo.toml parsing (inline tables & dev-dependencies), Rust CLI architecture without web frameworks, and zero-route precision."
+    },
+    {
+      "id": "commander-js",
+      "repoFullName": "tj/commander.js",
+      "url": "https://github.com/tj/commander.js",
+      "license": "MIT",
+      "commitSha": "a5a7dc084d4d2b7932e85ca049c5204e50a2c721",
+      "primaryLanguages": ["JavaScript", "TypeScript"],
+      "expectedFrameworks": [],
+      "approximateFileCount": 220,
+      "approximateSizeMB": 0.96,
+      "architecturalCategory": "Node.js CLI Library & Developer Tooling (ESM JS + .d.ts typings + node:test)",
+      "reasonForSelection": "Tests devDependencies-only Node library, native node:test runner discovery, ESM exports, and typings."
+    },
+    {
+      "id": "hono",
+      "repoFullName": "honojs/hono",
+      "url": "https://github.com/honojs/hono",
+      "license": "MIT",
+      "commitSha": "717dc17cb80bff270ddc557614fe3c3e1b916a1f",
+      "primaryLanguages": ["TypeScript", "JavaScript"],
+      "expectedFrameworks": ["Vitest"],
+      "approximateFileCount": 589,
+      "approximateSizeMB": 5.06,
+      "architecturalCategory": "Large Multi-Package TypeScript Framework Workspace (exceeds maxSelectedFiles cap)",
+      "reasonForSelection": "Tests high-file-count partial scan (>60 files), multi-manifest adapter directories, TypeScript class router architecture, and memory behavior."
+    },
+    {
+      "id": "cobra",
+      "repoFullName": "spf13/cobra",
+      "url": "https://github.com/spf13/cobra",
+      "license": "Apache-2.0",
+      "commitSha": "adbc8813901bba65827259daa8e22ff94ec1f30e",
+      "primaryLanguages": ["Go"],
+      "expectedFrameworks": [],
+      "approximateFileCount": 66,
+      "approximateSizeMB": 0.69,
+      "architecturalCategory": "Go CLI Library (go.mod + pflag)",
+      "reasonForSelection": "Compact pure-Go CLI library without HTTP server frameworks; tests Go discovery and abstention on nonexistent web/ORM components."
+    },
+    {
+      "id": "bull",
+      "repoFullName": "OptimalBits/bull",
+      "url": "https://github.com/OptimalBits/bull",
+      "license": "MIT",
+      "commitSha": "73d065506931fc876c67c721bc424b2bd76b520b",
+      "primaryLanguages": ["JavaScript", "Lua", "TypeScript"],
+      "expectedFrameworks": ["Mocha"],
+      "approximateFileCount": 113,
+      "approximateSizeMB": 0.98,
+      "architecturalCategory": "Event-Driven Distributed Redis Job Queue (ioredis + Lua Redis scripts)",
+      "reasonForSelection": "Tests event-driven queue/worker architecture, Redis database dependency detection, embedded Lua scripts, and Mocha test configuration."
+    },
+    {
+      "id": "express",
+      "repoFullName": "expressjs/express",
+      "url": "https://github.com/expressjs/express",
+      "license": "MIT",
+      "commitSha": "43fca52d28a422c8be48fd489cbd4f2d6152bab6",
+      "primaryLanguages": ["JavaScript"],
+      "expectedFrameworks": ["Mocha"],
+      "approximateFileCount": 216,
+      "approximateSizeMB": 0.72,
+      "architecturalCategory": "Unconventional Pre-ESM JavaScript Framework Architecture (root index.js -> lib/)",
+      "reasonForSelection": "Tests canonical Node.js framework internals with examples/ routes separated from core lib/ implementation and no src/ folder."
+    }
+  ]
+}

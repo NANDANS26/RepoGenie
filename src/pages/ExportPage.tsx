@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { motion } from 'framer-motion'
 import { Download, FileText, File, Presentation, CheckCircle, AlertCircle } from 'lucide-react'
+import type { AIContent, AITone, DocumentFormat, Repository } from '../store/useAppStore'
 import { useAppStore } from '../store/useAppStore'
 import { generatePDF } from '../services/pdfExport'
 import { generateDOCX } from '../services/docxExport'
@@ -53,7 +54,15 @@ const ExportPage = () => {
     }
   ]
 
-  const handleExport = async (type: string, handler: Function) => {
+  type ExportHandler = (payload: {
+    repositories: Repository[];
+    aiContent: Record<string, AIContent>;
+    documentFormat: DocumentFormat;
+    aiTone: AITone;
+    githubUsername: string;
+  }) => Promise<Blob>;
+
+  const handleExport = async (type: string, handler: ExportHandler) => {
     setExportStatus(prev => ({ ...prev, [type]: 'generating' }))
 
     try {

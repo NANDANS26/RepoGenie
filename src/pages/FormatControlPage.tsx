@@ -24,7 +24,7 @@ import {
   Layout,
   BookOpen
 } from 'lucide-react'
-import { useAppStore, type CustomSection } from '../store/useAppStore'
+import { useAppStore, type CustomSection, type DocumentFormat } from '../store/useAppStore'
 import Button from '../components/Button'
 import React from 'react'
 
@@ -195,7 +195,7 @@ const FormatControlPage = () => {
   }
 
   const getIconComponent = (iconName: string) => {
-    const icons: Record<string, any> = {
+    const icons: Record<string, React.ComponentType<{ className?: string }>> = {
       FileText, Building, Zap, Shield, Package, BarChart3, 
       Users, Target, Lightbulb, Settings
     }
@@ -234,7 +234,7 @@ const FormatControlPage = () => {
             ].map((tab) => (
               <button
                 key={tab.id}
-                onClick={() => setActiveTab(tab.id as any)}
+                onClick={() => setActiveTab(tab.id as 'format' | 'sections' | 'custom' | 'design')}
                 className={`px-4 py-2 rounded-md text-sm font-medium transition-all duration-200 flex items-center space-x-2 ${
                   activeTab === tab.id
                     ? 'bg-primary-600 text-white'
@@ -454,7 +454,7 @@ const FormatControlPage = () => {
                           </label>
                           <select
                             value={newSection.type}
-                            onChange={(e) => setNewSection({ ...newSection, type: e.target.value as any })}
+                            onChange={(e) => setNewSection({ ...newSection, type: e.target.value as CustomSection['type'] })}
                             className="w-full px-3 py-2 bg-dark-800 border border-dark-600 rounded-lg text-white focus:outline-none focus:ring-2 focus:ring-primary-500"
                           >
                             {sectionTypes.map(type => (
@@ -598,7 +598,7 @@ const FormatControlPage = () => {
                       }`}
                       onClick={() => setDocumentFormat({
                         ...documentFormat,
-                        colorScheme: scheme.value as any
+                        colorScheme: scheme.value as DocumentFormat['colorScheme']
                       })}
                     >
                       <div className={`w-12 h-12 ${scheme.color} rounded-full mx-auto mb-2`} />
@@ -624,7 +624,7 @@ const FormatControlPage = () => {
                       }`}
                       onClick={() => setDocumentFormat({
                         ...documentFormat,
-                        layout: layout.value as any
+                        layout: layout.value as DocumentFormat['layout']
                       })}
                     >
                       <Layout className="h-8 w-8 text-primary-500 mx-auto mb-3" />

@@ -1,0 +1,29 @@
+{
+  "fixtureName": "monorepo-workspace",
+  "category": "monorepo",
+  "totalPhysicalFiles": 8,
+  "expectedLanguages": ["TypeScript", "Python", "JSON"],
+  "expectedPrimaryLanguage": "TypeScript",
+  "expectedFrameworks": ["Fastify", "React", "Vite", "FastAPI"],
+  "expectedManifests": [
+    "package.json",
+    "packages/api/package.json",
+    "packages/web/package.json",
+    "packages/py-worker/requirements.txt"
+  ],
+  "expectedDependencies": ["fastify", "pg", "react", "react-dom", "vite", "vitest", "fastapi", "uvicorn", "sqlalchemy"],
+  "expectedEntryPoints": [
+    "packages/api/src/routes/users.ts",
+    "packages/web/src/App.tsx",
+    "packages/py-worker/worker_app.py"
+  ],
+  "expectedRoutes": [
+    { "method": "GET", "path": "/api/users", "sourceFile": "packages/api/src/routes/users.ts" },
+    { "method": "POST", "path": "/api/users", "sourceFile": "packages/api/src/routes/users.ts" },
+    { "method": "GET", "path": "/jobs", "sourceFile": "packages/py-worker/worker_app.py" }
+  ],
+  "expectedDatabasesOrOrms": ["PostgreSQL", "SQLAlchemy"],
+  "expectedTestFrameworks": ["vitest"],
+  "expectedTestFileCount": 1,
+  "expectedArchitectureBoundaries": ["packages/api", "packages/web", "packages/py-worker"]
+}

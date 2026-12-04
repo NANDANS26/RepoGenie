@@ -28,11 +28,13 @@ import {
   FileText,
   Activity
 } from 'lucide-react'
+import type { AIContent } from '../store/useAppStore'
 import { useAppStore } from '../store/useAppStore'
-import { generateAIContent, generateBatchAIContent } from '../services/geminiApi'
+import { generateAIContent, generateBatchAIContent, startRepositoryAnalysis } from '../services/llmApi'
 import { fetchEnhancedRepositoryData } from '../services/githubApi'
 import Button from '../components/Button'
 import LoadingSpinner from '../components/LoadingSpinner'
+import { RepositoryQA } from '../components/RepositoryQA'
 
 const AIPreviewPage = () => {
   const navigate = useNavigate()
@@ -56,11 +58,13 @@ const AIPreviewPage = () => {
   const [selectedRepos, setSelectedRepos] = useState<Set<string>>(new Set())
   const [analysisPhase, setAnalysisPhase] = useState<string>('')
   const [enhancedDataProgress, setEnhancedDataProgress] = useState(0)
+  const [analysisJobs, setAnalysisJobs] = useState<Record<string, string>>({})
 
   useEffect(() => {
     if (selectedRepositories.length > 0) {
       generateContentForRepos()
     }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
   const generateContentForRepos = async () => {
@@ -80,6 +84,18 @@ const AIPreviewPage = () => {
           const enhancedData = await fetchEnhancedRepositoryData(repo)
           setEnhancedRepositoryData(repo.id.toString(), enhancedData)
           enhancedRepos.push(enhancedData)
+
+          // Trigger backend intelligence pipeline and save analysis job ID
+          const parts = repo.full_name ? repo.full_name.split('/') : ['', repo.name]
+          const owner = parts[0] || repo.name
+          const repoName = parts[1] || repo.name
+          startRepositoryAnalysis(owner, repoName, repo.default_branch)
+            .then((job) => {
+              if (job?.analysisId) {
+                setAnalysisJobs((prev) => ({ ...prev, [repo.id.toString()]: job.analysisId }))
+              }
+            })
+            .catch(() => {})
         } catch (error) {
           console.error(`Failed to fetch enhanced data for ${repo.name}:`, error)
           enhancedRepos.push(repo)
@@ -237,13 +253,13 @@ const AIPreviewPage = () => {
   )
 
   const getCustomSectionIcon = (iconName: string) => {
-    const icons: Record<string, any> = {
+    const icons: Record<string, React.ComponentType<{ className?: string }>> = {
       Shield, Settings, Target, TrendingUp, Lightbulb, Building, Users, Zap, BarChart3
     }
     return icons[iconName] || Settings
   }
 
-  const getQualityScore = (content: any) => {
+  const getQualityScore = (content: AIContent | undefined) => {
     if (!content) return 0
     let score = 0
     if (content.summary && content.summary.length > 200) score += 2
@@ -995,6 +1011,12 @@ const AIPreviewPage = () => {
                           <p className="text-dark-300 leading-relaxed">{content.futureRoadmap}</p>
                         </div>
                       )}
+
+                      {/* Grounded Repository Q&A Component */}
+                      <RepositoryQA
+                        analysisId={analysisJobs[repo.id.toString()]}
+                        repoName={repo.name}
+                      />
                     </motion.div>
                   )}
                 </AnimatePresence>

@@ -1,0 +1,519 @@
+{
+  "generatedAt": "2026-12-04T06:07:13.977Z",
+  "thresholds": {
+    "languageAccuracyRequired": 1,
+    "frameworkRecallRequired": 0.9,
+    "frameworkPrecisionRequired": 1,
+    "routeRecallRequired": 0.9,
+    "dependencyRecallRequired": 1,
+    "citationTraceabilityRequired": 1
+  },
+  "summary": {
+    "fixturesEvaluated": 5,
+    "avgFrameworkRecall": 1,
+    "avgFrameworkPrecision": 1,
+    "avgRouteRecall": 1,
+    "avgDependencyRecall": 1,
+    "monorepoHardcodedTestManifestBugCount": 0
+  },
+  "results": [
+    {
+      "fixtureName": "small-service",
+      "category": "small",
+      "durationMs": 13,
+      "fileDiscovery": {
+        "expectedFiles": 5,
+        "discoveredFiles": 5,
+        "selectedFiles": 5,
+        "discoveryAccuracy": 1,
+        "isPartialScan": false
+      },
+      "languages": {
+        "expectedPrimary": "TypeScript",
+        "detectedPrimary": "TypeScript",
+        "primaryMatch": true
+      },
+      "frameworks": {
+        "expected": [
+          "Express"
+        ],
+        "detected": [
+          "Express"
+        ],
+        "recall": 1,
+        "precision": 1,
+        "missing": [],
+        "falsePositives": []
+      },
+      "manifestsAndDependencies": {
+        "expectedManifests": [
+          "package.json"
+        ],
+        "detectedManifests": [
+          "package.json"
+        ],
+        "manifestRecall": 1,
+        "expectedDependenciesCount": 3,
+        "detectedDependenciesCount": 3,
+        "dependencyRecall": 1,
+        "missingDependencies": []
+      },
+      "routes": {
+        "expectedCount": 2,
+        "detectedCount": 2,
+        "recall": 1,
+        "precision": 1,
+        "missingRoutes": [],
+        "falseRoutes": []
+      },
+      "dataLayer": {
+        "expected": [],
+        "detected": [],
+        "recall": 1
+      },
+      "testing": {
+        "expectedTestFiles": 1,
+        "detectedTestFiles": 1,
+        "expectedFrameworks": [
+          "vitest"
+        ],
+        "detectedFrameworks": [
+          "vitest"
+        ],
+        "testingEvidencePaths": [
+          "package.json"
+        ],
+        "hardcodedRootPackageBugDetected": false
+      },
+      "evidenceAndTraceability": {
+        "totalEvidenceRecords": 10,
+        "totalChunks": 5,
+        "validCitationsRate": 1,
+        "ungroundedReportSections": 0
+      },
+      "architecture": {
+        "expectedBoundaries": [
+          "src",
+          "tests"
+        ],
+        "detectedBoundaries": [
+          "src",
+          "tests"
+        ],
+        "canonicalDiagramNodes": 4
+      },
+      "missingInformationHandling": {
+        "unavailableMetricsCount": 4,
+        "testCoverageStatus": "UNAVAILABLE_WITHOUT_EXECUTION"
+      }
+    },
+    {
+      "fixtureName": "medium-fullstack",
+      "category": "medium",
+      "durationMs": 11,
+      "fileDiscovery": {
+        "expectedFiles": 13,
+        "discoveredFiles": 13,
+        "selectedFiles": 13,
+        "discoveryAccuracy": 1,
+        "isPartialScan": false
+      },
+      "languages": {
+        "expectedPrimary": "TypeScript",
+        "detectedPrimary": "TypeScript",
+        "primaryMatch": true
+      },
+      "frameworks": {
+        "expected": [
+          "React",
+          "Vite",
+          "Express"
+        ],
+        "detected": [
+          "React",
+          "Vite",
+          "Express"
+        ],
+        "recall": 1,
+        "precision": 1,
+        "missing": [],
+        "falsePositives": []
+      },
+      "manifestsAndDependencies": {
+        "expectedManifests": [
+          "package.json"
+        ],
+        "detectedManifests": [
+          "package.json"
+        ],
+        "manifestRecall": 1,
+        "expectedDependenciesCount": 9,
+        "detectedDependenciesCount": 9,
+        "dependencyRecall": 1,
+        "missingDependencies": []
+      },
+      "routes": {
+        "expectedCount": 4,
+        "detectedCount": 4,
+        "recall": 1,
+        "precision": 1,
+        "missingRoutes": [],
+        "falseRoutes": []
+      },
+      "dataLayer": {
+        "expected": [
+          "Prisma"
+        ],
+        "detected": [
+          "Prisma"
+        ],
+        "recall": 1
+      },
+      "testing": {
+        "expectedTestFiles": 1,
+        "detectedTestFiles": 1,
+        "expectedFrameworks": [
+          "vitest"
+        ],
+        "detectedFrameworks": [
+          "vitest"
+        ],
+        "testingEvidencePaths": [
+          "package.json"
+        ],
+        "hardcodedRootPackageBugDetected": false
+      },
+      "evidenceAndTraceability": {
+        "totalEvidenceRecords": 28,
+        "totalChunks": 13,
+        "validCitationsRate": 1,
+        "ungroundedReportSections": 0
+      },
+      "architecture": {
+        "expectedBoundaries": [
+          "src",
+          "server",
+          "prisma",
+          "tests",
+          ".github"
+        ],
+        "detectedBoundaries": [
+          ".github",
+          "prisma",
+          "server",
+          "src",
+          "tests"
+        ],
+        "canonicalDiagramNodes": 4
+      },
+      "missingInformationHandling": {
+        "unavailableMetricsCount": 4,
+        "testCoverageStatus": "UNAVAILABLE_WITHOUT_EXECUTION"
+      }
+    },
+    {
+      "fixtureName": "large-modular",
+      "category": "large",
+      "durationMs": 8,
+      "fileDiscovery": {
+        "expectedFiles": 74,
+        "discoveredFiles": 74,
+        "selectedFiles": 60,
+        "discoveryAccuracy": 1,
+        "isPartialScan": true
+      },
+      "languages": {
+        "expectedPrimary": "TypeScript",
+        "detectedPrimary": "TypeScript",
+        "primaryMatch": true
+      },
+      "frameworks": {
+        "expected": [
+          "Express"
+        ],
+        "detected": [
+          "Express"
+        ],
+        "recall": 1,
+        "precision": 1,
+        "missing": [],
+        "falsePositives": []
+      },
+      "manifestsAndDependencies": {
+        "expectedManifests": [
+          "package.json"
+        ],
+        "detectedManifests": [
+          "package.json"
+        ],
+        "manifestRecall": 1,
+        "expectedDependenciesCount": 5,
+        "detectedDependenciesCount": 5,
+        "dependencyRecall": 1,
+        "missingDependencies": []
+      },
+      "routes": {
+        "expectedCount": 12,
+        "detectedCount": 12,
+        "recall": 1,
+        "precision": 1,
+        "missingRoutes": [],
+        "falseRoutes": []
+      },
+      "dataLayer": {
+        "expected": [
+          "Mongoose (MongoDB)",
+          "Redis"
+        ],
+        "detected": [
+          "Redis",
+          "Mongoose (MongoDB)"
+        ],
+        "recall": 1
+      },
+      "testing": {
+        "expectedTestFiles": 12,
+        "detectedTestFiles": 12,
+        "expectedFrameworks": [
+          "vitest"
+        ],
+        "detectedFrameworks": [
+          "vitest"
+        ],
+        "testingEvidencePaths": [
+          "package.json"
+        ],
+        "hardcodedRootPackageBugDetected": false
+      },
+      "evidenceAndTraceability": {
+        "totalEvidenceRecords": 82,
+        "totalChunks": 60,
+        "validCitationsRate": 1,
+        "ungroundedReportSections": 0
+      },
+      "architecture": {
+        "expectedBoundaries": [
+          "src",
+          "tests"
+        ],
+        "detectedBoundaries": [
+          "src",
+          "tests"
+        ],
+        "canonicalDiagramNodes": 4
+      },
+      "missingInformationHandling": {
+        "unavailableMetricsCount": 4,
+        "testCoverageStatus": "UNAVAILABLE_WITHOUT_EXECUTION"
+      }
+    },
+    {
+      "fixtureName": "monorepo-workspace",
+      "category": "monorepo",
+      "durationMs": 2,
+      "fileDiscovery": {
+        "expectedFiles": 8,
+        "discoveredFiles": 8,
+        "selectedFiles": 8,
+        "discoveryAccuracy": 1,
+        "isPartialScan": false
+      },
+      "languages": {
+        "expectedPrimary": "TypeScript",
+        "detectedPrimary": "JSON",
+        "primaryMatch": false
+      },
+      "frameworks": {
+        "expected": [
+          "Fastify",
+          "React",
+          "Vite",
+          "FastAPI"
+        ],
+        "detected": [
+          "React",
+          "Vite",
+          "Fastify",
+          "FastAPI"
+        ],
+        "recall": 1,
+        "precision": 1,
+        "missing": [],
+        "falsePositives": []
+      },
+      "manifestsAndDependencies": {
+        "expectedManifests": [
+          "package.json",
+          "packages/api/package.json",
+          "packages/web/package.json",
+          "packages/py-worker/requirements.txt"
+        ],
+        "detectedManifests": [
+          "package.json",
+          "packages/api/package.json",
+          "packages/py-worker/requirements.txt",
+          "packages/web/package.json"
+        ],
+        "manifestRecall": 1,
+        "expectedDependenciesCount": 9,
+        "detectedDependenciesCount": 9,
+        "dependencyRecall": 1,
+        "missingDependencies": []
+      },
+      "routes": {
+        "expectedCount": 3,
+        "detectedCount": 3,
+        "recall": 1,
+        "precision": 1,
+        "missingRoutes": [],
+        "falseRoutes": []
+      },
+      "dataLayer": {
+        "expected": [
+          "PostgreSQL",
+          "SQLAlchemy"
+        ],
+        "detected": [
+          "PostgreSQL",
+          "SQLAlchemy"
+        ],
+        "recall": 1
+      },
+      "testing": {
+        "expectedTestFiles": 1,
+        "detectedTestFiles": 1,
+        "expectedFrameworks": [
+          "vitest"
+        ],
+        "detectedFrameworks": [
+          "vitest"
+        ],
+        "testingEvidencePaths": [
+          "package.json",
+          "packages/api/package.json"
+        ],
+        "hardcodedRootPackageBugDetected": false
+      },
+      "evidenceAndTraceability": {
+        "totalEvidenceRecords": 25,
+        "totalChunks": 8,
+        "validCitationsRate": 1,
+        "ungroundedReportSections": 0
+      },
+      "architecture": {
+        "expectedBoundaries": [
+          "packages/api",
+          "packages/web",
+          "packages/py-worker"
+        ],
+        "detectedBoundaries": [
+          "packages",
+          "packages/api",
+          "packages/py-worker",
+          "packages/web"
+        ],
+        "canonicalDiagramNodes": 4
+      },
+      "missingInformationHandling": {
+        "unavailableMetricsCount": 4,
+        "testCoverageStatus": "UNAVAILABLE_WITHOUT_EXECUTION"
+      }
+    },
+    {
+      "fixtureName": "unfamiliar-layout",
+      "category": "unfamiliar",
+      "durationMs": 2,
+      "fileDiscovery": {
+        "expectedFiles": 5,
+        "discoveredFiles": 5,
+        "selectedFiles": 5,
+        "discoveryAccuracy": 1,
+        "isPartialScan": false
+      },
+      "languages": {
+        "expectedPrimary": "TypeScript",
+        "detectedPrimary": "TypeScript",
+        "primaryMatch": true
+      },
+      "frameworks": {
+        "expected": [
+          "Express"
+        ],
+        "detected": [
+          "Express"
+        ],
+        "recall": 1,
+        "precision": 1,
+        "missing": [],
+        "falsePositives": []
+      },
+      "manifestsAndDependencies": {
+        "expectedManifests": [
+          "package.json"
+        ],
+        "detectedManifests": [
+          "package.json"
+        ],
+        "manifestRecall": 1,
+        "expectedDependenciesCount": 3,
+        "detectedDependenciesCount": 3,
+        "dependencyRecall": 1,
+        "missingDependencies": []
+      },
+      "routes": {
+        "expectedCount": 2,
+        "detectedCount": 2,
+        "recall": 1,
+        "precision": 1,
+        "missingRoutes": [],
+        "falseRoutes": []
+      },
+      "dataLayer": {
+        "expected": [
+          "SQLite"
+        ],
+        "detected": [
+          "SQLite"
+        ],
+        "recall": 1
+      },
+      "testing": {
+        "expectedTestFiles": 1,
+        "detectedTestFiles": 1,
+        "expectedFrameworks": [
+          "vitest"
+        ],
+        "detectedFrameworks": [
+          "vitest"
+        ],
+        "testingEvidencePaths": [],
+        "hardcodedRootPackageBugDetected": false
+      },
+      "evidenceAndTraceability": {
+        "totalEvidenceRecords": 12,
+        "totalChunks": 5,
+        "validCitationsRate": 1,
+        "ungroundedReportSections": 0
+      },
+      "architecture": {
+        "expectedBoundaries": [
+          "boot",
+          "core_logic",
+          "persistence",
+          "verification"
+        ],
+        "detectedBoundaries": [
+          "boot",
+          "core_logic",
+          "persistence",
+          "verification"
+        ],
+        "canonicalDiagramNodes": 3
+      },
+      "missingInformationHandling": {
+        "unavailableMetricsCount": 4,
+        "testCoverageStatus": "UNAVAILABLE_WITHOUT_EXECUTION"
+      }
+    }
+  ]
+}

@@ -27,7 +27,7 @@ const LandingPage = () => {
     {
       icon: Sparkles,
       title: 'AI-Powered Analysis',
-      description: 'Generate intelligent summaries, SWOT analysis, and recommendations using Gemini AI'
+      description: 'Generate intelligent summaries, SWOT analysis, and recommendations using local Qwen 3.5 & Ollama'
     },
     {
       icon: BarChart3,

@@ -1,0 +1,56 @@
+{
+  "repository": "spring-projects/spring-petclinic",
+  "commitSha": "1a87d2987d2cb7bd4247859db286b068cad1c40c",
+  "expectedPrimaryLanguage": "Java",
+  "expectedSecondaryLanguages": ["CSS", "HTML"],
+  "expectedPackageManagers": ["maven", "gradle"],
+  "expectedManifests": ["pom.xml", "build.gradle"],
+  "expectedFrameworks": ["Spring Boot"],
+  "expectedTestFrameworks": ["JUnit"],
+  "expectedMajorDependencies": ["spring-boot-starter-webmvc", "spring-boot-starter-data-jpa", "spring-boot-starter-thymeleaf", "spring-boot-starter-validation", "h2", "mysql-connector-j", "postgresql"],
+  "expectedEntryPoints": ["src/main/java/org/springframework/samples/petclinic/PetClinicApplication.java"],
+  "expectedRoutes": [
+    { "method": "GET", "path": "/owners/new", "sourceFile": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java", "line": 72 },
+    { "method": "POST", "path": "/owners/new", "sourceFile": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java", "line": 77 },
+    { "method": "GET", "path": "/owners/find", "sourceFile": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java", "line": 89 },
+    { "method": "GET", "path": "/owners", "sourceFile": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java", "line": 94 },
+    { "method": "GET", "path": "/owners/{ownerId}", "sourceFile": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java", "line": 178 },
+    { "method": "GET", "path": "/", "sourceFile": "src/main/java/org/springframework/samples/petclinic/system/WelcomeController.java", "line": 25 },
+    { "method": "GET", "path": "/oups", "sourceFile": "src/main/java/org/springframework/samples/petclinic/system/CrashController.java", "line": 31 },
+    { "method": "GET", "path": "/vets.html", "sourceFile": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java", "line": 45 }
+  ],
+  "expectedModuleBoundaries": ["src", ".github", ".mvn", "gradle"],
+  "expectedConfigFiles": ["pom.xml", "build.gradle", "docker-compose.yml"],
+  "establishedFacts": [
+    {
+      "category": "entrypoint",
+      "expectedValue": "@SpringBootApplication PetClinicApplication.main boots SpringApplication on Java 17",
+      "sourceFile": "src/main/java/org/springframework/samples/petclinic/PetClinicApplication.java",
+      "lineRange": "28-34",
+      "verificationNote": "java.version 17 also declared in pom.xml line 19"
+    },
+    {
+      "category": "dependencies",
+      "expectedValue": "Spring Boot 4.2.0 parent POM with starter-data-jpa, starter-webmvc, starter-thymeleaf, H2, MySQL, PostgreSQL",
+      "sourceFile": "pom.xml",
+      "lineRange": "5-94",
+      "verificationNote": "Explicit Maven parent and dependency declarations"
+    },
+    {
+      "category": "asset_size_caveat",
+      "expectedValue": "Static compiled CSS in resources exceeds raw .java byte count despite Java being the primary programming language",
+      "sourceFile": "pom.xml",
+      "lineRange": "19",
+      "verificationNote": "Measured CSS ~288KB vs Java ~142KB"
+    }
+  ],
+  "stronglySupportedArchitecture": [
+    {
+      "interpretation": "Monolithic Spring Boot MVC + Spring Data JPA domain-packaged architecture (owner, vet, system packages)",
+      "supportingFiles": ["src/main/java/org/springframework/samples/petclinic/PetClinicApplication.java", "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java"]
+    }
+  ],
+  "unverifiedOrAbsent": [
+    "No React/Vue SPA frontend or Python FastAPI backend exists."
+  ]
+}

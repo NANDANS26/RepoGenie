@@ -1,0 +1,74 @@
+{
+  "generatedAt": "2026-12-04T05:17:15.324Z",
+  "nodeVersion": "v20.20.2",
+  "platform": "win32 x64",
+  "memoryUsageMB": {
+    "startRss": 88.13,
+    "endRss": 102.1,
+    "endHeapUsed": 24.35
+  },
+  "fixtureMetrics": [
+    {
+      "fixture": "small-service",
+      "filesCount": 5,
+      "snapshotLoadMs": 9.99,
+      "staticAnalysisMs": 4.4,
+      "evidenceExtractMs": 2.11,
+      "cacheWriteMs": 1.54,
+      "cacheReadHitMs": 19,
+      "evidenceCount": 10
+    },
+    {
+      "fixture": "medium-fullstack",
+      "filesCount": 13,
+      "snapshotLoadMs": 11.93,
+      "staticAnalysisMs": 0.61,
+      "evidenceExtractMs": 0.73,
+      "cacheWriteMs": 1.17,
+      "cacheReadHitMs": 8.75,
+      "evidenceCount": 28
+    },
+    {
+      "fixture": "large-modular",
+      "filesCount": 74,
+      "snapshotLoadMs": 8.09,
+      "staticAnalysisMs": 0.52,
+      "evidenceExtractMs": 2.3,
+      "cacheWriteMs": 1.24,
+      "cacheReadHitMs": 7.67,
+      "evidenceCount": 81
+    },
+    {
+      "fixture": "monorepo-workspace",
+      "filesCount": 8,
+      "snapshotLoadMs": 1.24,
+      "staticAnalysisMs": 1.89,
+      "evidenceExtractMs": 0.44,
+      "cacheWriteMs": 0.89,
+      "cacheReadHitMs": 11.16,
+      "evidenceCount": 25
+    },
+    {
+      "fixture": "unfamiliar-layout",
+      "filesCount": 5,
+      "snapshotLoadMs": 0.75,
+      "staticAnalysisMs": 0.25,
+      "evidenceExtractMs": 0.19,
+      "cacheWriteMs": 0.88,
+      "cacheReadHitMs": 6.69,
+      "evidenceCount": 12
+    }
+  ],
+  "runtimeLatenciesMs": {
+    "concurrentHealthLatenciesMs": [
+      206.03,
+      200.22,
+      191.77,
+      201.64,
+      199.04,
+      21.64
+    ],
+    "qaDeterministicAbstainMs": 7.28,
+    "liveOllamaTextInferenceMs": 3663.65
+  }
+}

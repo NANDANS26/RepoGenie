@@ -1,0 +1,14 @@
+{
+  "name": "@mono/api",
+  "version": "1.0.0",
+  "scripts": {
+    "test:api": "vitest run"
+  },
+  "dependencies": {
+    "fastify": "^5.0.0",
+    "pg": "^8.13.0"
+  },
+  "devDependencies": {
+    "vitest": "^3.0.0"
+  }
+}

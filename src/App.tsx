@@ -1,40 +1,58 @@
-import { Routes, Route } from 'react-router-dom'
-import { motion, AnimatePresence } from 'framer-motion'
-import { useLocation } from 'react-router-dom'
+import { Routes, Route, useLocation } from 'react-router-dom';
+import { motion, AnimatePresence } from 'framer-motion';
 
-// Pages
-import LandingPage from './pages/LandingPage'
-import RepoSelectionPage from './pages/RepoSelectionPage'
-import FormatControlPage from './pages/FormatControlPage'
-import AITonePage from './pages/AITonePage'
-import AIPreviewPage from './pages/AIPreviewPage'
-import AnalyticsPage from './pages/AnalyticsPage'
-import FinalPreviewPage from './pages/FinalPreviewPage'
-import ExportPage from './pages/ExportPage'
-import ScrollToTop from "./components/scrolltotop";
+// Workspace & Transformation Pages
+import DashboardPage from './pages/DashboardPage';
+import WorkspacePage from './pages/WorkspacePage';
+import ArchitectureExplorerPage from './pages/ArchitectureExplorerPage';
+import EvidenceExplorerPage from './pages/EvidenceExplorerPage';
+import RepositoryQAPage from './pages/RepositoryQAPage';
+import ReportStudioPage from './pages/ReportStudioPage';
+import SettingsPage from './pages/SettingsPage';
+
+// Standard Workflow Pages (Preserved)
+import RepoSelectionPage from './pages/RepoSelectionPage';
+import FormatControlPage from './pages/FormatControlPage';
+import AITonePage from './pages/AITonePage';
+import AIPreviewPage from './pages/AIPreviewPage';
+import AnalyticsPage from './pages/AnalyticsPage';
+import FinalPreviewPage from './pages/FinalPreviewPage';
+import ExportPage from './pages/ExportPage';
+import ScrollToTop from './components/scrolltotop';
 
 // Components
-import Navbar from './components/Navbar'
-import Footer from './components/Footer'
+import Navbar from './components/Navbar';
+import Footer from './components/Footer';
 
 function App() {
-  const location = useLocation()
+  const location = useLocation();
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-dark-950 via-dark-900 to-dark-800 text-white">
+    <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col font-sans selection:bg-blue-600 selection:text-white">
       <Navbar />
-      
+
       <AnimatePresence mode="wait">
         <motion.main
           key={location.pathname}
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
-          exit={{ opacity: 0, y: -20 }}
-          transition={{ duration: 0.3 }}
-          className="min-h-screen"
-        ><ScrollToTop />
+          exit={{ opacity: 0, y: -10 }}
+          transition={{ duration: 0.2 }}
+          className="flex-1 min-h-[calc(100vh-4rem)]"
+        >
+          <ScrollToTop />
           <Routes>
-            <Route path="/" element={<LandingPage />} />
+            {/* Developer Workspace Routes */}
+            <Route path="/" element={<DashboardPage />} />
+            <Route path="/dashboard" element={<DashboardPage />} />
+            <Route path="/workspace" element={<WorkspacePage />} />
+            <Route path="/architecture" element={<ArchitectureExplorerPage />} />
+            <Route path="/evidence" element={<EvidenceExplorerPage />} />
+            <Route path="/qa" element={<RepositoryQAPage />} />
+            <Route path="/reports" element={<ReportStudioPage />} />
+            <Route path="/settings" element={<SettingsPage />} />
+
+            {/* Preserved Workflow Routes */}
             <Route path="/repos" element={<RepoSelectionPage />} />
             <Route path="/format" element={<FormatControlPage />} />
             <Route path="/ai-tone" element={<AITonePage />} />
@@ -48,7 +66,7 @@ function App() {
 
       <Footer />
     </div>
-  )
+  );
 }
 
-export default App
+export default App;

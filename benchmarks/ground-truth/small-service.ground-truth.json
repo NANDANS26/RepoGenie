@@ -1,0 +1,19 @@
+{
+  "fixtureName": "small-service",
+  "category": "small",
+  "totalPhysicalFiles": 5,
+  "expectedLanguages": ["TypeScript", "JSON", "Markdown"],
+  "expectedPrimaryLanguage": "TypeScript",
+  "expectedFrameworks": ["Express"],
+  "expectedManifests": ["package.json"],
+  "expectedDependencies": ["express", "typescript", "vitest"],
+  "expectedEntryPoints": ["src/index.ts"],
+  "expectedRoutes": [
+    { "method": "GET", "path": "/health", "sourceFile": "src/routes/items.ts" },
+    { "method": "GET", "path": "/items", "sourceFile": "src/routes/items.ts" }
+  ],
+  "expectedDatabasesOrOrms": [],
+  "expectedTestFrameworks": ["vitest"],
+  "expectedTestFileCount": 1,
+  "expectedArchitectureBoundaries": ["src", "tests"]
+}

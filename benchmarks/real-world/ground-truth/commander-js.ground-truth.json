@@ -1,0 +1,47 @@
+{
+  "repository": "tj/commander.js",
+  "commitSha": "a5a7dc084d4d2b7932e85ca049c5204e50a2c721",
+  "expectedPrimaryLanguage": "JavaScript",
+  "expectedSecondaryLanguages": ["TypeScript"],
+  "expectedPackageManagers": ["npm"],
+  "expectedManifests": ["package.json"],
+  "expectedFrameworks": [],
+  "expectedTestFrameworks": ["node:test"],
+  "expectedMajorDependencies": ["typescript", "eslint", "prettier", "tsd"],
+  "expectedEntryPoints": ["index.js", "typings/index.d.ts"],
+  "expectedRoutes": [],
+  "expectedModuleBoundaries": ["lib", "typings", "tests", ".github"],
+  "expectedConfigFiles": ["package.json", "tsconfig.ts.json", "tsconfig.js.json"],
+  "establishedFacts": [
+    {
+      "category": "esm_exports",
+      "expectedValue": "ESM library (type: module, v15.1.0) exporting program, Command, Option, Argument, Help, CommanderError, InvalidArgumentError from index.js",
+      "sourceFile": "index.js",
+      "lineRange": "1-21",
+      "verificationNote": "Verified ESM exports in index.js and package.json lines 3-46"
+    },
+    {
+      "category": "zero_runtime_deps",
+      "expectedValue": "Declares devDependencies only (no runtime dependencies object) requiring Node >=22.12.0",
+      "sourceFile": "package.json",
+      "lineRange": "48-63",
+      "verificationNote": "No production dependencies field in package.json"
+    },
+    {
+      "category": "testing",
+      "expectedValue": "Uses built-in Node test runner (node --test) plus tsd type definition tests",
+      "sourceFile": "package.json",
+      "lineRange": "25-32",
+      "verificationNote": "scripts.test runs node --test && npm run check:type:ts"
+    }
+  ],
+  "stronglySupportedArchitecture": [
+    {
+      "interpretation": "Zero-dependency Node.js CLI builder library organized into modular lib/ classes (Command, Option, Argument, Help, CommanderError) with separate typings/index.d.ts",
+      "supportingFiles": ["index.js", "package.json"]
+    }
+  ],
+  "unverifiedOrAbsent": [
+    "No Express/Fastify HTTP routes, database ORM, or React frontend exists."
+  ]
+}

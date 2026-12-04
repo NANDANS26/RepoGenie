@@ -1,0 +1,40 @@
+{
+  "repository": "honojs/hono",
+  "commitSha": "717dc17cb80bff270ddc557614fe3c3e1b916a1f",
+  "expectedPrimaryLanguage": "TypeScript",
+  "expectedSecondaryLanguages": ["JavaScript"],
+  "expectedPackageManagers": ["pnpm"],
+  "expectedManifests": ["package.json"],
+  "expectedFrameworks": [],
+  "expectedTestFrameworks": ["Vitest"],
+  "expectedMajorDependencies": [],
+  "expectedEntryPoints": ["src/index.ts", "src/hono.ts"],
+  "expectedRoutes": [],
+  "expectedModuleBoundaries": ["src", "adapters", "runtime-tests", "benchmarks", "build"],
+  "expectedConfigFiles": ["package.json", "tsconfig.spec.json"],
+  "establishedFacts": [
+    {
+      "category": "router_composition",
+      "expectedValue": "Hono extends HonoBase and defaults router to SmartRouter composing RegExpRouter and TrieRouter",
+      "sourceFile": "src/hono.ts",
+      "lineRange": "16-34",
+      "verificationNote": "Constructor initializes SmartRouter in src/hono.ts"
+    },
+    {
+      "category": "workspace_scale",
+      "expectedValue": "589-file multi-package/adapter TypeScript repository with runtime adapters under adapters/* (aws-lambda, bun, cloudflare-workers, deno, netlify, vercel, etc.)",
+      "sourceFile": "package.json",
+      "lineRange": "1-39",
+      "verificationNote": "scripts.build:adapters iterates ./adapters/* packages; exceeds default 60-file cap"
+    }
+  ],
+  "stronglySupportedArchitecture": [
+    {
+      "interpretation": "Web Standards HTTP framework library built around HonoBase + pluggable routers (RegExpRouter, TrieRouter, SmartRouter) and multi-runtime adapters",
+      "supportingFiles": ["src/hono.ts", "package.json"]
+    }
+  ],
+  "unverifiedOrAbsent": [
+    "No Prisma/MongoDB database layer or React application UI exists in core honojs/hono."
+  ]
+}

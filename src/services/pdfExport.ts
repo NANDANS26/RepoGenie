@@ -157,7 +157,7 @@ export const generatePDF = async (data: ExportData): Promise<Blob> => {
 }
 
 // Helper function to create a chart canvas for PDF embedding
-export const createChartCanvas = async (_chartData: any, chartType: string): Promise<HTMLCanvasElement> => {
+export const createChartCanvas = async (_chartData: unknown, chartType: string): Promise<HTMLCanvasElement> => {
   // This would integrate with Chart.js to create a canvas
   // For now, return a placeholder canvas
   const canvas = document.createElement('canvas')

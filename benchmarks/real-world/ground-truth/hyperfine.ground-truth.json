@@ -1,0 +1,47 @@
+{
+  "repository": "sharkdp/hyperfine",
+  "commitSha": "c5161524980522320c7d3425e714cc0965a869a5",
+  "expectedPrimaryLanguage": "Rust",
+  "expectedSecondaryLanguages": ["Python"],
+  "expectedPackageManagers": ["cargo"],
+  "expectedManifests": ["Cargo.toml", "pyproject.toml"],
+  "expectedFrameworks": [],
+  "expectedTestFrameworks": ["cargo test"],
+  "expectedMajorDependencies": ["clap", "serde", "serde_json", "csv", "colored", "indicatif", "anyhow", "thiserror", "rand"],
+  "expectedEntryPoints": ["src/main.rs", "src/cli.rs"],
+  "expectedRoutes": [],
+  "expectedModuleBoundaries": ["src", "scripts", "tests", ".github"],
+  "expectedConfigFiles": ["Cargo.toml", "pyproject.toml", ".github/workflows/CICD.yml"],
+  "establishedFacts": [
+    {
+      "category": "package_identity",
+      "expectedValue": "hyperfine v2.0.0 Rust CLI benchmarking tool (rust-version 1.97.0, edition 2018)",
+      "sourceFile": "Cargo.toml",
+      "lineRange": "1-14",
+      "verificationNote": "Explicit Cargo [package] metadata"
+    },
+    {
+      "category": "cli_and_scheduler",
+      "expectedValue": "run() in src/main.rs parses CLI arguments via cli::get_cli_arguments, validates shell syntax, initializes ExportManager, and invokes Scheduler::run_benchmarks",
+      "sourceFile": "src/main.rs",
+      "lineRange": "34-80",
+      "verificationNote": "Direct flow in src/main.rs"
+    },
+    {
+      "category": "dependencies",
+      "expectedValue": "Uses colored, indicatif (=0.17.4), serde, serde_json, clap v4 ([dependencies.clap]), anyhow, thiserror, and dev-dependencies assert_cmd / insta / tempfile",
+      "sourceFile": "Cargo.toml",
+      "lineRange": "19-76",
+      "verificationNote": "Inspects both standard [dependencies] and [dependencies.clap] sub-table"
+    }
+  ],
+  "stronglySupportedArchitecture": [
+    {
+      "interpretation": "Modular Rust CLI pipeline separating argument parsing (cli), command validation (shell_syntax), benchmark execution (benchmark::scheduler, timer), statistics/outliers, and result exporters",
+      "supportingFiles": ["src/main.rs", "Cargo.toml"]
+    }
+  ],
+  "unverifiedOrAbsent": [
+    "No HTTP server, REST endpoints, web framework, or relational SQL database ORM exists."
+  ]
+}

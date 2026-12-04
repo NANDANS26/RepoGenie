@@ -1,0 +1,54 @@
+{
+  "repository": "pmndrs/zustand",
+  "commitSha": "e76346b36c1e29e4de747996748fda3b22cda6d9",
+  "expectedPrimaryLanguage": "TypeScript",
+  "expectedSecondaryLanguages": ["JavaScript"],
+  "expectedPackageManagers": ["pnpm"],
+  "expectedManifests": ["package.json"],
+  "expectedFrameworks": ["React"],
+  "expectedTestFrameworks": ["Vitest"],
+  "expectedMajorDependencies": ["react", "react-dom", "immer", "use-sync-external-store", "vitest", "rollup", "typescript"],
+  "expectedEntryPoints": ["src/index.ts", "src/react.ts"],
+  "expectedRoutes": [],
+  "expectedModuleBoundaries": ["src", "tests", "examples", "docs"],
+  "expectedConfigFiles": ["rollup.config.mjs", "tsconfig.json", "vitest.config.mts"],
+  "establishedFacts": [
+    {
+      "category": "package_identity",
+      "expectedValue": "zustand v5.1.0 React state management library",
+      "sourceFile": "package.json",
+      "lineRange": "1-7",
+      "verificationNote": "Explicit name/version/description in root package.json"
+    },
+    {
+      "category": "react_integration",
+      "expectedValue": "Uses React.useSyncExternalStore and React.useDebugValue in src/react.ts",
+      "sourceFile": "src/react.ts",
+      "lineRange": "26-37",
+      "verificationNote": "useStore hook wraps store subscription via React.useSyncExternalStore"
+    },
+    {
+      "category": "testing",
+      "expectedValue": "Vitest test runner via pnpm script test:spec -> vitest run",
+      "sourceFile": "package.json",
+      "lineRange": "79-83,157",
+      "verificationNote": "vitest ^5.1.0 in devDependencies and scripts.test:spec"
+    },
+    {
+      "category": "package_manager",
+      "expectedValue": "pnpm@11.3.0 with pnpm-lock.yaml",
+      "sourceFile": "package.json",
+      "lineRange": "179",
+      "verificationNote": "packageManager field plus root pnpm-lock.yaml"
+    }
+  ],
+  "stronglySupportedArchitecture": [
+    {
+      "interpretation": "Framework-agnostic vanilla core (src/vanilla.ts) wrapped by thin React bindings (src/react.ts) and re-exported at src/index.ts",
+      "supportingFiles": ["src/index.ts", "src/react.ts", "package.json"]
+    }
+  ],
+  "unverifiedOrAbsent": [
+    "No backend HTTP server, REST endpoints, or ORM/database runtime dependencies exist in pmndrs/zustand."
+  ]
+}

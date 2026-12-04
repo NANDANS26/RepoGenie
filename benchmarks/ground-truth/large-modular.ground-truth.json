@@ -1,0 +1,29 @@
+{
+  "fixtureName": "large-modular",
+  "category": "large",
+  "totalPhysicalFiles": 74,
+  "expectedLanguages": ["TypeScript", "JSON", "Markdown"],
+  "expectedPrimaryLanguage": "TypeScript",
+  "expectedFrameworks": ["Express"],
+  "expectedManifests": ["package.json"],
+  "expectedDependencies": ["express", "mongoose", "ioredis", "typescript", "vitest"],
+  "expectedEntryPoints": ["src/index.ts"],
+  "expectedRoutes": [
+    { "method": "GET", "path": "/v1/domain/1", "sourceFile": "src/routes/domain_1.ts" },
+    { "method": "GET", "path": "/v1/domain/2", "sourceFile": "src/routes/domain_2.ts" },
+    { "method": "GET", "path": "/v1/domain/3", "sourceFile": "src/routes/domain_3.ts" },
+    { "method": "GET", "path": "/v1/domain/4", "sourceFile": "src/routes/domain_4.ts" },
+    { "method": "GET", "path": "/v1/domain/5", "sourceFile": "src/routes/domain_5.ts" },
+    { "method": "GET", "path": "/v1/domain/6", "sourceFile": "src/routes/domain_6.ts" },
+    { "method": "GET", "path": "/v1/domain/7", "sourceFile": "src/routes/domain_7.ts" },
+    { "method": "GET", "path": "/v1/domain/8", "sourceFile": "src/routes/domain_8.ts" },
+    { "method": "GET", "path": "/v1/domain/9", "sourceFile": "src/routes/domain_9.ts" },
+    { "method": "GET", "path": "/v1/domain/10", "sourceFile": "src/routes/domain_10.ts" },
+    { "method": "GET", "path": "/v1/domain/11", "sourceFile": "src/routes/domain_11.ts" },
+    { "method": "GET", "path": "/v1/domain/12", "sourceFile": "src/routes/domain_12.ts" }
+  ],
+  "expectedDatabasesOrOrms": ["Mongoose (MongoDB)", "Redis"],
+  "expectedTestFrameworks": ["vitest"],
+  "expectedTestFileCount": 12,
+  "expectedArchitectureBoundaries": ["src", "tests"]
+}

@@ -1,0 +1,56 @@
+{
+  "repository": "gotify/server",
+  "commitSha": "c5fe72c7e2f955a5b4920aa75a312f675db6a150",
+  "expectedPrimaryLanguage": "Go",
+  "expectedSecondaryLanguages": ["TypeScript"],
+  "expectedPackageManagers": ["go modules", "npm/yarn"],
+  "expectedManifests": ["go.mod", "ui/package.json"],
+  "expectedFrameworks": ["Gin", "React", "Vite"],
+  "expectedTestFrameworks": ["Go testing / Testify", "Vitest"],
+  "expectedMajorDependencies": ["github.com/gin-gonic/gin", "gorm.io/gorm", "github.com/gorilla/websocket", "github.com/stretchr/testify", "react", "vite", "@mui/material", "mobx"],
+  "expectedEntryPoints": ["app.go", "router/router.go", "ui/src/index.tsx"],
+  "expectedRoutes": [
+    { "method": "GET", "path": "/swagger", "sourceFile": "router/router.go", "line": 143 },
+    { "method": "GET", "path": "/docs", "sourceFile": "router/router.go", "line": 146 },
+    { "method": "GET", "path": "/plugin", "sourceFile": "router/router.go", "line": 157 },
+    { "method": "POST", "path": "/auth/local/login", "sourceFile": "router/router.go", "line": 170 },
+    { "method": "POST", "path": "/message", "sourceFile": "router/router.go", "line": 211 },
+    { "method": "GET", "path": "/stream", "sourceFile": "router/router.go", "line": 250 },
+    { "method": "POST", "path": "/auth/logout", "sourceFile": "router/router.go", "line": 252 },
+    { "method": "DELETE", "path": "/application/:id", "sourceFile": "router/router.go", "line": 259 }
+  ],
+  "expectedModuleBoundaries": ["api", "auth", "config", "database", "model", "plugin", "router", "ui"],
+  "expectedConfigFiles": ["go.mod", "ui/package.json", "docker/Dockerfile"],
+  "establishedFacts": [
+    {
+      "category": "entrypoint",
+      "expectedValue": "app.go main/run dispatches CLI subcommands ('serve', 'version') via flag.NewFlagSet('gotify', ...)",
+      "sourceFile": "app.go",
+      "lineRange": "35-60",
+      "verificationNote": "Observed Go main CLI entrypoint in app.go"
+    },
+    {
+      "category": "http_and_websocket",
+      "expectedValue": "router.Create constructs Gin engine with GORM database, OIDC auth, WebSocket stream handler (/stream), and grouped REST endpoints",
+      "sourceFile": "router/router.go",
+      "lineRange": "28-273",
+      "verificationNote": "Gin engine creation and route registration verified"
+    },
+    {
+      "category": "polyglot_frontend",
+      "expectedValue": "React 19 + MobX + Material UI + Vite + Vitest frontend lives under ui/package.json",
+      "sourceFile": "ui/package.json",
+      "lineRange": "1-47",
+      "verificationNote": "Exact UI dependencies and scripts in ui/package.json"
+    }
+  ],
+  "stronglySupportedArchitecture": [
+    {
+      "interpretation": "Single-binary Go server (Gin + GORM multi-DB + WebSocket message stream) serving an embedded React/TypeScript Vite SPA from ui/",
+      "supportingFiles": ["app.go", "router/router.go", "go.mod", "ui/package.json"]
+    }
+  ],
+  "unverifiedOrAbsent": [
+    "No Celery worker, GraphQL endpoint, or Python FastAPI backend exists."
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "repository": "OptimalBits/bull",
+  "commitSha": "73d065506931fc876c67c721bc424b2bd76b520b",
+  "expectedPrimaryLanguage": "JavaScript",
+  "expectedSecondaryLanguages": ["Lua", "TypeScript"],
+  "expectedPackageManagers": ["yarn"],
+  "expectedManifests": ["package.json"],
+  "expectedFrameworks": [],
+  "expectedTestFrameworks": ["Mocha", "Chai"],
+  "expectedMajorDependencies": ["ioredis", "cron-parser", "lodash", "msgpackr", "semver", "uuid", "mocha", "chai", "sinon"],
+  "expectedEntryPoints": ["index.js", "lib/queue.js", "lib/job.js"],
+  "expectedRoutes": [],
+  "expectedModuleBoundaries": ["lib", "test", ".github"],
+  "expectedConfigFiles": ["package.json", "docker-compose.yml"],
+  "establishedFacts": [
+    {
+      "category": "queue_architecture",
+      "expectedValue": "Queue engine backed by ioredis and EventEmitter managing Redis wait, active, delayed, priority, completed, and failed structures plus Lua scripts",
+      "sourceFile": "lib/queue.js",
+      "lineRange": "1-43",
+      "verificationNote": "Requires ioredis, EventEmitter, ./job, ./scripts, TimerManager"
+    },
+    {
+      "category": "entry_exports",
+      "expectedValue": "index.js exports Queue constructor from ./lib/queue alongside .Job and .utils",
+      "sourceFile": "index.js",
+      "lineRange": "1-5",
+      "verificationNote": "CommonJS entry point exports"
+    },
+    {
+      "category": "dependencies_and_tests",
+      "expectedValue": "Uses ioredis ^5.3.2, Mocha ^8.1.1, Chai ^4.2.0, nyc, eslint, and docker-compose.yml",
+      "sourceFile": "package.json",
+      "lineRange": "23-78",
+      "verificationNote": "Verified in package.json dependencies and scripts"
+    }
+  ],
+  "stronglySupportedArchitecture": [
+    {
+      "interpretation": "Event-driven distributed Redis job queue combining Node EventEmitter queues/workers with atomic Lua Redis scripts under lib/",
+      "supportingFiles": ["index.js", "lib/queue.js", "package.json", "docker-compose.yml"]
+    }
+  ],
+  "unverifiedOrAbsent": [
+    "No Express/HTTP route layer, React UI, or SQL/Prisma database schema exists."
+  ]
+}

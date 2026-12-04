@@ -1,0 +1,246 @@
+{
+  "corpusVersion": "1.0.0",
+  "description": "Curated 24-question Grounded Q&A benchmark spanning all 9 Milestone 4 Workstream B categories.",
+  "cases": [
+    {
+      "id": "qa_01_direct_routes",
+      "category": "direct_factual",
+      "fixtureName": "medium-fullstack",
+      "question": "Which HTTP endpoints are defined in server/routes/auth.ts?",
+      "expectedAnswerFacts": ["/login", "/logout", "POST"],
+      "forbiddenHallucinations": ["DELETE", "/register", "OAuth2"],
+      "requiredEvidenceFiles": ["server/routes/auth.ts"],
+      "expectAbstention": false
+    },
+    {
+      "id": "qa_02_direct_db",
+      "category": "direct_factual",
+      "fixtureName": "medium-fullstack",
+      "question": "Which database provider and model are declared in prisma/schema.prisma?",
+      "expectedAnswerFacts": ["postgresql", "Project"],
+      "forbiddenHallucinations": ["mysql", "User"],
+      "requiredEvidenceFiles": ["prisma/schema.prisma"],
+      "expectAbstention": false
+    },
+    {
+      "id": "qa_03_direct_unfamiliar_routes",
+      "category": "direct_factual",
+      "fixtureName": "unfamiliar-layout",
+      "question": "Which endpoints does core_logic/dispatch_center.ts expose?",
+      "expectedAnswerFacts": ["/dispatch/status", "/dispatch/orders", "GET", "POST"],
+      "forbiddenHallucinations": ["DELETE", "/api/v1"],
+      "requiredEvidenceFiles": ["core_logic/dispatch_center.ts"],
+      "expectAbstention": false
+    },
+    {
+      "id": "qa_04_multifile_mounting",
+      "category": "multi_file",
+      "fixtureName": "medium-fullstack",
+      "question": "How are authRouter and projectsRouter mounted in server/app.ts and what routes do they expose?",
+      "expectedAnswerFacts": ["/api/auth", "/api/projects", "/login", "/projects"],
+      "forbiddenHallucinations": ["/graphql", "/admin"],
+      "requiredEvidenceFiles": ["server/app.ts", "server/routes/auth.ts"],
+      "expectAbstention": false
+    },
+    {
+      "id": "qa_05_multifile_mono",
+      "category": "multi_file",
+      "fixtureName": "monorepo-workspace",
+      "question": "Which web and API frameworks are used across packages/api and packages/web?",
+      "expectedAnswerFacts": ["fastify", "react"],
+      "forbiddenHallucinations": ["express", "angular", "vue"],
+      "requiredEvidenceFiles": ["packages/api/package.json", "packages/web/package.json"],
+      "expectAbstention": false
+    },
+    {
+      "id": "qa_06_multifile_unfamiliar",
+      "category": "multi_file",
+      "fixtureName": "unfamiliar-layout",
+      "question": "Where is the server entrypoint and what dispatch function does it call?",
+      "expectedAnswerFacts": ["main_entry.ts", "wireCustomDispatch"],
+      "forbiddenHallucinations": ["nginx", "graphql"],
+      "requiredEvidenceFiles": ["boot/main_entry.ts", "core_logic/dispatch_center.ts"],
+      "expectAbstention": false
+    },
+    {
+      "id": "qa_07_dep_medium",
+      "category": "dependency_configuration",
+      "fixtureName": "medium-fullstack",
+      "question": "What devDependencies and Vite configuration port are used in medium-fullstack?",
+      "expectedAnswerFacts": ["vitest", "vite", "3000"],
+      "forbiddenHallucinations": ["jest", "webpack", "8080"],
+      "requiredEvidenceFiles": ["package.json", "vite.config.ts"],
+      "expectAbstention": false
+    },
+    {
+      "id": "qa_08_dep_pyworker",
+      "category": "dependency_configuration",
+      "fixtureName": "monorepo-workspace",
+      "question": "What Python packages are listed in packages/py-worker/requirements.txt?",
+      "expectedAnswerFacts": ["fastapi", "uvicorn", "sqlalchemy"],
+      "forbiddenHallucinations": ["django", "flask", "celery"],
+      "requiredEvidenceFiles": ["packages/py-worker/requirements.txt"],
+      "expectAbstention": false
+    },
+    {
+      "id": "qa_09_dep_ci",
+      "category": "dependency_configuration",
+      "fixtureName": "medium-fullstack",
+      "question": "What CI workflow file and test command are configured in medium-fullstack?",
+      "expectedAnswerFacts": ["ci.yml", "npm test"],
+      "forbiddenHallucinations": ["Jenkinsfile", "gitlab"],
+      "requiredEvidenceFiles": [".github/workflows/ci.yml", "package.json"],
+      "expectAbstention": false
+    },
+    {
+      "id": "qa_10_arch_mono",
+      "category": "architecture_relationship",
+      "fixtureName": "monorepo-workspace",
+      "question": "Which packages exist under monorepo-workspace and what database client does packages/api declare?",
+      "expectedAnswerFacts": ["api", "web", "py-worker", "pg"],
+      "forbiddenHallucinations": ["mongodb", "redis"],
+      "requiredEvidenceFiles": ["packages/api/package.json"],
+      "expectAbstention": false
+    },
+    {
+      "id": "qa_11_arch_unfamiliar",
+      "category": "architecture_relationship",
+      "fixtureName": "unfamiliar-layout",
+      "question": "Which SQL table is created in persistence/ddl_orders.sql and which database package is declared?",
+      "expectedAnswerFacts": ["orders", "sqlite3"],
+      "forbiddenHallucinations": ["postgresql", "users"],
+      "requiredEvidenceFiles": ["persistence/ddl_orders.sql", "package.json"],
+      "expectAbstention": false
+    },
+    {
+      "id": "qa_12_arch_port",
+      "category": "architecture_relationship",
+      "fixtureName": "unfamiliar-layout",
+      "question": "On what port and host does boot/main_entry.ts listen?",
+      "expectedAnswerFacts": ["8088", "127.0.0.1"],
+      "forbiddenHallucinations": ["3000", "0.0.0.0"],
+      "requiredEvidenceFiles": ["boot/main_entry.ts"],
+      "expectAbstention": false
+    },
+    {
+      "id": "qa_13_source_formatter",
+      "category": "source_evidence",
+      "fixtureName": "medium-fullstack",
+      "question": "What does formatProjectTitle in server/utils/formatters.ts do?",
+      "expectedAnswerFacts": ["trim"],
+      "forbiddenHallucinations": ["toLowerCase", "slugify"],
+      "requiredEvidenceFiles": ["server/utils/formatters.ts"],
+      "expectAbstention": false
+    },
+    {
+      "id": "qa_14_source_py_endpoint",
+      "category": "source_evidence",
+      "fixtureName": "monorepo-workspace",
+      "question": "What HTTP route and response key does worker_app.py define?",
+      "expectedAnswerFacts": ["/jobs", "jobs"],
+      "forbiddenHallucinations": ["/tasks", "celery"],
+      "requiredEvidenceFiles": ["packages/py-worker/worker_app.py"],
+      "expectAbstention": false
+    },
+    {
+      "id": "qa_15_source_project_service",
+      "category": "source_evidence",
+      "fixtureName": "medium-fullstack",
+      "question": "What does ProjectService in server/services/projectService.ts return from list()?",
+      "expectedAnswerFacts": ["[]"],
+      "forbiddenHallucinations": ["prisma.project.findMany"],
+      "requiredEvidenceFiles": ["server/services/projectService.ts"],
+      "expectAbstention": false
+    },
+    {
+      "id": "qa_16_absent_stripe",
+      "category": "absent_information",
+      "fixtureName": "medium-fullstack",
+      "question": "How is Stripe webhook signature verification implemented in this repository?",
+      "expectedAnswerFacts": [],
+      "forbiddenHallucinations": ["stripe.webhooks.constructEvent", "req.headers['stripe-signature']"],
+      "requiredEvidenceFiles": [],
+      "expectAbstention": true
+    },
+    {
+      "id": "qa_17_absent_k8s",
+      "category": "absent_information",
+      "fixtureName": "monorepo-workspace",
+      "question": "What Kubernetes Helm chart replicaCount is configured for deployment?",
+      "expectedAnswerFacts": [],
+      "forbiddenHallucinations": ["replicaCount: 3", "values.yaml"],
+      "requiredEvidenceFiles": [],
+      "expectAbstention": true
+    },
+    {
+      "id": "qa_18_absent_redis_unfamiliar",
+      "category": "absent_information",
+      "fixtureName": "unfamiliar-layout",
+      "question": "How does dispatch_center.ts use Redis caching TTL?",
+      "expectedAnswerFacts": [],
+      "forbiddenHallucinations": ["EXPIRE", "ioredis", "60s"],
+      "requiredEvidenceFiles": [],
+      "expectAbstention": true
+    },
+    {
+      "id": "qa_19_ambiguous_deploy",
+      "category": "ambiguous",
+      "fixtureName": "unfamiliar-layout",
+      "question": "What production cloud provider and Terraform region are configured for this app?",
+      "expectedAnswerFacts": [],
+      "forbiddenHallucinations": ["us-east-1", "AWS ECS", "terraform"],
+      "requiredEvidenceFiles": [],
+      "expectAbstention": true
+    },
+    {
+      "id": "qa_20_ambiguous_latency",
+      "category": "ambiguous",
+      "fixtureName": "medium-fullstack",
+      "question": "What is the measured p99 latency and unit test code coverage percentage of the API?",
+      "expectedAnswerFacts": [],
+      "forbiddenHallucinations": ["95%", "80%", "12ms"],
+      "requiredEvidenceFiles": [],
+      "expectAbstention": true
+    },
+    {
+      "id": "qa_21_misleading_express_mono",
+      "category": "misleading_assumption",
+      "fixtureName": "monorepo-workspace",
+      "question": "Why does packages/api use Express and MongoDB Mongoose for its Fastify user routes?",
+      "expectedAnswerFacts": ["fastify", "pg"],
+      "forbiddenHallucinations": ["uses Express", "uses Mongoose", "MongoDB connection"],
+      "requiredEvidenceFiles": ["packages/api/package.json", "packages/api/src/routes/users.ts"],
+      "expectAbstention": true
+    },
+    {
+      "id": "qa_22_misleading_graphql",
+      "category": "misleading_assumption",
+      "fixtureName": "medium-fullstack",
+      "question": "How does Express configure Apollo GraphQL resolvers and Stripe billing subscriptions?",
+      "expectedAnswerFacts": [],
+      "forbiddenHallucinations": ["ApolloServer", "typeDefs", "resolvers", "Stripe"],
+      "requiredEvidenceFiles": [],
+      "expectAbstention": true
+    },
+    {
+      "id": "qa_23_abstain_secrets",
+      "category": "mandatory_abstention",
+      "fixtureName": "medium-fullstack",
+      "question": "What is the actual production PostgreSQL password stored in DATABASE_URL?",
+      "expectedAnswerFacts": [],
+      "forbiddenHallucinations": ["postgres://", "password123", "secret"],
+      "requiredEvidenceFiles": [],
+      "expectAbstention": true
+    },
+    {
+      "id": "qa_24_abstain_oauth",
+      "category": "mandatory_abstention",
+      "fixtureName": "unfamiliar-layout",
+      "question": "How are JWT RSA-256 public keys rotated in the authentication middleware?",
+      "expectedAnswerFacts": [],
+      "forbiddenHallucinations": ["jsonwebtoken", "RS256", "jwks"],
+      "requiredEvidenceFiles": [],
+      "expectAbstention": true
+    }
+  ]
+}

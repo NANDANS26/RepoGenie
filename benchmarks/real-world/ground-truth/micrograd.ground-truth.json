@@ -1,0 +1,47 @@
+{
+  "repository": "karpathy/micrograd",
+  "commitSha": "7bc720e951fe422b8f8814aa5aa1b64121d26b4c",
+  "expectedPrimaryLanguage": "Python",
+  "expectedSecondaryLanguages": ["Jupyter Notebook"],
+  "expectedPackageManagers": ["setuptools/pip"],
+  "expectedManifests": ["setup.py"],
+  "expectedFrameworks": [],
+  "expectedTestFrameworks": ["Pytest"],
+  "expectedMajorDependencies": ["setuptools"],
+  "expectedEntryPoints": ["micrograd/engine.py", "micrograd/nn.py"],
+  "expectedRoutes": [],
+  "expectedModuleBoundaries": ["micrograd", "test"],
+  "expectedConfigFiles": ["setup.py"],
+  "establishedFacts": [
+    {
+      "category": "autograd_engine",
+      "expectedValue": "Scalar Value class stores data, grad, _prev set of children, _op string, and _backward lambda",
+      "sourceFile": "micrograd/engine.py",
+      "lineRange": "2-12",
+      "verificationNote": "Value.__init__ inspected directly"
+    },
+    {
+      "category": "neural_net_module",
+      "expectedValue": "Module, Neuron, Layer classes wrap Value weights/bias and zero_grad() in micrograd/nn.py",
+      "sourceFile": "micrograd/nn.py",
+      "lineRange": "4-30",
+      "verificationNote": "Imported from micrograd.engine.Value"
+    },
+    {
+      "category": "packaging",
+      "expectedValue": "Packaged exclusively with setuptools via setup.py (v0.1.0, python_requires>=3.6); demo.ipynb dominates raw bytes (~60KB) vs ~6.7KB Python code",
+      "sourceFile": "setup.py",
+      "lineRange": "6-22",
+      "verificationNote": "No requirements.txt or pyproject.toml exists"
+    }
+  ],
+  "stronglySupportedArchitecture": [
+    {
+      "interpretation": "Minimal standalone educational ML autograd engine with reverse-mode DAG accumulation in engine.py and MLP abstractions in nn.py",
+      "supportingFiles": ["micrograd/engine.py", "micrograd/nn.py", "setup.py"]
+    }
+  ],
+  "unverifiedOrAbsent": [
+    "No GPU CUDA kernels, FastAPI server, HTTP routes, database configuration, or GitHub Actions CI workflows exist in karpathy/micrograd."
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "fixtureName": "unfamiliar-layout",
+  "category": "unfamiliar",
+  "totalPhysicalFiles": 5,
+  "expectedLanguages": ["TypeScript", "JSON", "SQL"],
+  "expectedPrimaryLanguage": "TypeScript",
+  "expectedFrameworks": ["Express"],
+  "expectedManifests": ["package.json"],
+  "expectedDependencies": ["express", "sqlite3", "vitest"],
+  "expectedEntryPoints": ["boot/main_entry.ts"],
+  "expectedRoutes": [
+    { "method": "GET", "path": "/dispatch/status", "sourceFile": "core_logic/dispatch_center.ts" },
+    { "method": "POST", "path": "/dispatch/orders", "sourceFile": "core_logic/dispatch_center.ts" }
+  ],
+  "expectedDatabasesOrOrms": ["SQLite"],
+  "expectedTestFrameworks": ["vitest"],
+  "expectedTestFileCount": 1,
+  "expectedArchitectureBoundaries": ["boot", "core_logic", "persistence", "verification"]
+}

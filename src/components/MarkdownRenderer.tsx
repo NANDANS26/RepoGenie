@@ -16,14 +16,14 @@ const MarkdownRenderer = ({ content, className = '' }: MarkdownRendererProps) =>
         rehypePlugins={[rehypeHighlight]}
         remarkPlugins={[remarkGfm]}
         components={{
-          h1: ({ node, ...props }) => <h1 className="text-2xl font-bold mb-4" {...props} />,
-          h2: ({ node, ...props }) => <h2 className="text-xl font-semibold mb-3" {...props} />,
-          h3: ({ node, ...props }) => <h3 className="text-lg font-medium mb-2" {...props} />,
-          p: ({ node, ...props }) => <p className="mb-4 leading-relaxed" {...props} />,
-          a: ({ node, ...props }) => <a className="text-primary-500 hover:underline" {...props} />,
-          ul: ({ node, ...props }) => <ul className="list-disc pl-5 mb-4" {...props} />,
-          ol: ({ node, ...props }) => <ol className="list-decimal pl-5 mb-4" {...props} />,
-          li: ({ node, ...props }) => <li className="mb-1" {...props} />,
+          h1: ({ node: _node, ...props }) => <h1 className="text-2xl font-bold mb-4" {...props} />,
+          h2: ({ node: _node, ...props }) => <h2 className="text-xl font-semibold mb-3" {...props} />,
+          h3: ({ node: _node, ...props }) => <h3 className="text-lg font-medium mb-2" {...props} />,
+          p: ({ node: _node, ...props }) => <p className="mb-4 leading-relaxed" {...props} />,
+          a: ({ node: _node, ...props }) => <a className="text-primary-500 hover:underline" {...props} />,
+          ul: ({ node: _node, ...props }) => <ul className="list-disc pl-5 mb-4" {...props} />,
+          ol: ({ node: _node, ...props }) => <ol className="list-decimal pl-5 mb-4" {...props} />,
+          li: ({ node: _node, ...props }) => <li className="mb-1" {...props} />,
           code: ({
             inline,
             className,
@@ -49,18 +49,18 @@ const MarkdownRenderer = ({ content, className = '' }: MarkdownRendererProps) =>
               </pre>
             )
           },
-          blockquote: ({ node, ...props }) => (
+          blockquote: ({ node: _node, ...props }) => (
             <blockquote className="border-l-4 border-primary-500 pl-4 italic text-dark-400 mb-4" {...props} />
           ),
-          table: ({ node, ...props }) => (
+          table: ({ node: _node, ...props }) => (
             <div className="overflow-x-auto mb-4">
               <table className="min-w-full border-collapse" {...props} />
             </div>
           ),
-          th: ({ node, ...props }) => (
+          th: ({ node: _node, ...props }) => (
             <th className="border border-dark-700 px-4 py-2 text-left bg-dark-800" {...props} />
           ),
-          td: ({ node, ...props }) => (
+          td: ({ node: _node, ...props }) => (
             <td className="border border-dark-700 px-4 py-2" {...props} />
           ),
         }}

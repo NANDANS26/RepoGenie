@@ -1,0 +1,40 @@
+{
+  "repository": "spf13/cobra",
+  "commitSha": "adbc8813901bba65827259daa8e22ff94ec1f30e",
+  "expectedPrimaryLanguage": "Go",
+  "expectedSecondaryLanguages": [],
+  "expectedPackageManagers": ["go modules"],
+  "expectedManifests": ["go.mod"],
+  "expectedFrameworks": [],
+  "expectedTestFrameworks": ["go test"],
+  "expectedMajorDependencies": ["github.com/cpuguy83/go-md2man/v2", "github.com/inconshreveable/mousetrap", "github.com/spf13/pflag", "go.yaml.in/yaml/v3"],
+  "expectedEntryPoints": ["command.go"],
+  "expectedRoutes": [],
+  "expectedModuleBoundaries": [".", ".github"],
+  "expectedConfigFiles": ["go.mod", ".github/workflows/test.yml"],
+  "establishedFacts": [
+    {
+      "category": "module_and_deps",
+      "expectedValue": "Go module github.com/spf13/cobra (go 1.15) with 4 direct require entries including github.com/spf13/pflag",
+      "sourceFile": "go.mod",
+      "lineRange": "1-10",
+      "verificationNote": "Direct go.mod dependency declaration"
+    },
+    {
+      "category": "command_model",
+      "expectedValue": "Defines package cobra Command and Group structs built on github.com/spf13/pflag",
+      "sourceFile": "command.go",
+      "lineRange": "17-55",
+      "verificationNote": "Flat Go package layout at repository root"
+    }
+  ],
+  "stronglySupportedArchitecture": [
+    {
+      "interpretation": "Flat single-package Go CLI library centered on cobra.Command wrapping spf13/pflag",
+      "supportingFiles": ["go.mod", "command.go"]
+    }
+  ],
+  "unverifiedOrAbsent": [
+    "No HTTP web framework (Gin/Express), ORM, Dockerfile, or REST API routes exist."
+  ]
+}

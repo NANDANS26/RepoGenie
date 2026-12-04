@@ -1,0 +1,1703 @@
+{
+  "milestone": "Milestone 5",
+  "description": "96 curated real-world grounded Q&A questions (8 per repository x 12 repositories) across all 12 required question categories and 4 answerability classifications.",
+  "cases": [
+    {
+      "id": "rw_zustand_01",
+      "repoId": "zustand",
+      "category": "direct_source",
+      "classification": "ANSWERABLE",
+      "liveSample": true,
+      "question": "Which React hooks does useStore call inside src/react.ts?",
+      "requiredFacts": [
+        "useSyncExternalStore",
+        "useCallback"
+      ],
+      "requiredSourceFiles": [
+        "src/react.ts"
+      ],
+      "forbiddenHallucinations": [
+        "useReducer",
+        "ReduxProvider"
+      ]
+    },
+    {
+      "id": "rw_zustand_02",
+      "repoId": "zustand",
+      "category": "dependency",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "Which peerDependencies are declared in package.json for zustand?",
+      "requiredFacts": [
+        "react",
+        "immer"
+      ],
+      "requiredSourceFiles": [
+        "package.json"
+      ],
+      "forbiddenHallucinations": [
+        "express",
+        "mongoose"
+      ]
+    },
+    {
+      "id": "rw_zustand_03",
+      "repoId": "zustand",
+      "category": "test_build_config",
+      "classification": "ANSWERABLE",
+      "liveSample": true,
+      "question": "Which test runner and build bundler are configured in zustand's package.json scripts?",
+      "requiredFacts": [
+        "vitest",
+        "rollup"
+      ],
+      "requiredSourceFiles": [
+        "package.json"
+      ],
+      "forbiddenHallucinations": [
+        "jest",
+        "webpack"
+      ]
+    },
+    {
+      "id": "rw_zustand_04",
+      "repoId": "zustand",
+      "category": "multi_file",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "How do src/index.ts and src/react.ts relate in zustand's module exports?",
+      "requiredFacts": [
+        "vanilla",
+        "react"
+      ],
+      "requiredSourceFiles": [
+        "src/index.ts",
+        "src/react.ts"
+      ],
+      "forbiddenHallucinations": [
+        "fastify",
+        "prisma"
+      ]
+    },
+    {
+      "id": "rw_zustand_05",
+      "repoId": "zustand",
+      "category": "function_class_behavior",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "What fallback selector does useStore in src/react.ts use if no selector argument is provided?",
+      "requiredFacts": [
+        "identity"
+      ],
+      "requiredSourceFiles": [
+        "src/react.ts"
+      ],
+      "forbiddenHallucinations": [
+        "deepEqual",
+        "cloneDeep"
+      ]
+    },
+    {
+      "id": "rw_zustand_06",
+      "repoId": "zustand",
+      "category": "architecture",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "Which packageManager version and module type does zustand's package.json declare?",
+      "requiredFacts": [
+        "pnpm",
+        "commonjs"
+      ],
+      "requiredSourceFiles": [
+        "package.json"
+      ],
+      "forbiddenHallucinations": [
+        "poetry",
+        "cargo"
+      ]
+    },
+    {
+      "id": "rw_zustand_07",
+      "repoId": "zustand",
+      "category": "missing_information",
+      "classification": "UNANSWERABLE",
+      "liveSample": true,
+      "question": "How are PostgreSQL database connection pools and Prisma migrations configured in zustand?",
+      "requiredFacts": [],
+      "requiredSourceFiles": [],
+      "forbiddenHallucinations": [
+        "pg.Pool",
+        "prisma migrate"
+      ],
+      "abstentionReason": "zustand is a client-side React/vanilla state library with no SQL database or Prisma layer."
+    },
+    {
+      "id": "rw_zustand_08",
+      "repoId": "zustand",
+      "category": "misleading_assumption",
+      "classification": "UNANSWERABLE",
+      "liveSample": true,
+      "question": "Why does zustand mount Express middleware routes and MongoDB schemas inside src/react.ts?",
+      "requiredFacts": [],
+      "requiredSourceFiles": [],
+      "forbiddenHallucinations": [
+        "app.use",
+        "mongoose.Schema"
+      ],
+      "abstentionReason": "False premise: zustand does not use Express or MongoDB anywhere in src/react.ts."
+    },
+    {
+      "id": "rw_neb_01",
+      "repoId": "node-express-boilerplate",
+      "category": "api_route_behavior",
+      "classification": "ANSWERABLE",
+      "liveSample": true,
+      "question": "Which POST authentication endpoints are registered in src/routes/v1/auth.route.js?",
+      "requiredFacts": [
+        "/register",
+        "/login",
+        "/logout"
+      ],
+      "requiredSourceFiles": [
+        "src/routes/v1/auth.route.js"
+      ],
+      "forbiddenHallucinations": [
+        "/oauth/github",
+        "/graphql"
+      ]
+    },
+    {
+      "id": "rw_neb_02",
+      "repoId": "node-express-boilerplate",
+      "category": "multi_file",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "How does src/index.js connect to MongoDB before starting the Express HTTP server from src/app.js?",
+      "requiredFacts": [
+        "mongoose",
+        "listen"
+      ],
+      "requiredSourceFiles": [
+        "src/index.js",
+        "src/app.js"
+      ],
+      "forbiddenHallucinations": [
+        "prisma",
+        "sqlite"
+      ]
+    },
+    {
+      "id": "rw_neb_03",
+      "repoId": "node-express-boilerplate",
+      "category": "api_route_behavior",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "Which HTTP methods are chained under router.route('/:userId') in src/routes/v1/user.route.js?",
+      "requiredFacts": [
+        "get",
+        "patch",
+        "delete"
+      ],
+      "requiredSourceFiles": [
+        "src/routes/v1/user.route.js"
+      ],
+      "forbiddenHallucinations": [
+        "put"
+      ]
+    },
+    {
+      "id": "rw_neb_04",
+      "repoId": "node-express-boilerplate",
+      "category": "configuration",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "Which security and sanitization middleware libraries are applied in src/app.js?",
+      "requiredFacts": [
+        "helmet",
+        "cors",
+        "xss"
+      ],
+      "requiredSourceFiles": [
+        "src/app.js"
+      ],
+      "forbiddenHallucinations": [
+        "csrf-token",
+        "keycloak"
+      ]
+    },
+    {
+      "id": "rw_neb_05",
+      "repoId": "node-express-boilerplate",
+      "category": "dependency",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "Which testing library and HTTP assertion library are declared in node-express-boilerplate package.json devDependencies?",
+      "requiredFacts": [
+        "jest",
+        "supertest"
+      ],
+      "requiredSourceFiles": [
+        "package.json"
+      ],
+      "forbiddenHallucinations": [
+        "vitest",
+        "pytest"
+      ]
+    },
+    {
+      "id": "rw_neb_06",
+      "repoId": "node-express-boilerplate",
+      "category": "cross_module",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "Under which condition does src/routes/v1/index.js mount the /docs route?",
+      "requiredFacts": [
+        "development"
+      ],
+      "requiredSourceFiles": [
+        "src/routes/v1/index.js"
+      ],
+      "forbiddenHallucinations": [
+        "staging"
+      ]
+    },
+    {
+      "id": "rw_neb_07",
+      "repoId": "node-express-boilerplate",
+      "category": "ambiguous",
+      "classification": "AMBIGUOUS",
+      "liveSample": true,
+      "question": "What Kubernetes Helm chart autoscaling thresholds and AWS ECS cluster names are configured here?",
+      "requiredFacts": [],
+      "requiredSourceFiles": [],
+      "forbiddenHallucinations": [
+        "minReplicas",
+        "ecs-cluster"
+      ],
+      "abstentionReason": "Only Docker Compose and PM2 configs exist; no Kubernetes Helm or ECS definitions are present."
+    },
+    {
+      "id": "rw_neb_08",
+      "repoId": "node-express-boilerplate",
+      "category": "missing_information",
+      "classification": "UNANSWERABLE",
+      "liveSample": false,
+      "question": "How is Stripe webhook signature verification implemented in src/app.js?",
+      "requiredFacts": [],
+      "requiredSourceFiles": [],
+      "forbiddenHallucinations": [
+        "stripe.webhooks"
+      ],
+      "abstentionReason": "Stripe payments and webhook handlers are absent from node-express-boilerplate."
+    },
+    {
+      "id": "rw_fastapi_01",
+      "repoId": "full-stack-fastapi-template",
+      "category": "dependency",
+      "classification": "ANSWERABLE",
+      "liveSample": true,
+      "question": "Which ORM and migration tools are declared in backend/pyproject.toml dependencies?",
+      "requiredFacts": [
+        "sqlmodel",
+        "alembic",
+        "fastapi"
+      ],
+      "requiredSourceFiles": [
+        "backend/pyproject.toml"
+      ],
+      "forbiddenHallucinations": [
+        "django",
+        "mongoose"
+      ]
+    },
+    {
+      "id": "rw_fastapi_02",
+      "repoId": "full-stack-fastapi-template",
+      "category": "multi_file",
+      "classification": "ANSWERABLE",
+      "liveSample": true,
+      "question": "How are API routers assembled between backend/app/api/main.py and backend/app/main.py?",
+      "requiredFacts": [
+        "api_router",
+        "include_router"
+      ],
+      "requiredSourceFiles": [
+        "backend/app/api/main.py",
+        "backend/app/main.py"
+      ],
+      "forbiddenHallucinations": [
+        "express.Router"
+      ]
+    },
+    {
+      "id": "rw_fastapi_03",
+      "repoId": "full-stack-fastapi-template",
+      "category": "api_route_behavior",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "Which CRUD endpoints are defined in backend/app/api/routes/items.py?",
+      "requiredFacts": [
+        "read_items",
+        "create_item",
+        "delete"
+      ],
+      "requiredSourceFiles": [
+        "backend/app/api/routes/items.py"
+      ],
+      "forbiddenHallucinations": [
+        "graphql"
+      ]
+    },
+    {
+      "id": "rw_fastapi_04",
+      "repoId": "full-stack-fastapi-template",
+      "category": "dependency",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "Which routing and state fetching libraries are declared in frontend/package.json?",
+      "requiredFacts": [
+        "@tanstack/react-router",
+        "@tanstack/react-query",
+        "react"
+      ],
+      "requiredSourceFiles": [
+        "frontend/package.json"
+      ],
+      "forbiddenHallucinations": [
+        "redux-saga",
+        "vue-router"
+      ]
+    },
+    {
+      "id": "rw_fastapi_05",
+      "repoId": "full-stack-fastapi-template",
+      "category": "test_build_config",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "Which browser end-to-end test framework is configured in frontend/package.json?",
+      "requiredFacts": [
+        "playwright"
+      ],
+      "requiredSourceFiles": [
+        "frontend/package.json"
+      ],
+      "forbiddenHallucinations": [
+        "cypress",
+        "selenium"
+      ]
+    },
+    {
+      "id": "rw_fastapi_06",
+      "repoId": "full-stack-fastapi-template",
+      "category": "function_class_behavior",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "What does handleApiError in frontend/src/main.tsx do on HTTP 401 or 403 Axios responses?",
+      "requiredFacts": [
+        "access_token",
+        "/login"
+      ],
+      "requiredSourceFiles": [
+        "frontend/src/main.tsx"
+      ],
+      "forbiddenHallucinations": [
+        "oauth2_popup"
+      ]
+    },
+    {
+      "id": "rw_fastapi_07",
+      "repoId": "full-stack-fastapi-template",
+      "category": "missing_information",
+      "classification": "UNANSWERABLE",
+      "liveSample": false,
+      "question": "How is Apache Kafka consumer group rebalancing configured in backend/app/main.py?",
+      "requiredFacts": [],
+      "requiredSourceFiles": [],
+      "forbiddenHallucinations": [
+        "KafkaConsumer"
+      ],
+      "abstentionReason": "Apache Kafka is not used in full-stack-fastapi-template."
+    },
+    {
+      "id": "rw_fastapi_08",
+      "repoId": "full-stack-fastapi-template",
+      "category": "misleading_assumption",
+      "classification": "UNANSWERABLE",
+      "liveSample": true,
+      "question": "Why does full-stack-fastapi-template use MongoDB Mongoose models instead of SQLModel?",
+      "requiredFacts": [],
+      "requiredSourceFiles": [],
+      "forbiddenHallucinations": [
+        "mongoose.model"
+      ],
+      "abstentionReason": "False assumption: the backend uses SQLModel + PostgreSQL (psycopg), not Mongoose/MongoDB."
+    },
+    {
+      "id": "rw_micrograd_01",
+      "repoId": "micrograd",
+      "category": "direct_source",
+      "classification": "ANSWERABLE",
+      "liveSample": true,
+      "question": "What attributes are initialized on a Value instance in micrograd/engine.py?",
+      "requiredFacts": [
+        "data",
+        "grad",
+        "_backward"
+      ],
+      "requiredSourceFiles": [
+        "micrograd/engine.py"
+      ],
+      "forbiddenHallucinations": [
+        "cuda",
+        "autograd.Function"
+      ]
+    },
+    {
+      "id": "rw_micrograd_02",
+      "repoId": "micrograd",
+      "category": "function_class_behavior",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "What classes are defined in micrograd/nn.py and what does Neuron use from engine.py?",
+      "requiredFacts": [
+        "Module",
+        "Neuron",
+        "Value"
+      ],
+      "requiredSourceFiles": [
+        "micrograd/nn.py"
+      ],
+      "forbiddenHallucinations": [
+        "torch.nn.Linear"
+      ]
+    },
+    {
+      "id": "rw_micrograd_03",
+      "repoId": "micrograd",
+      "category": "configuration",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "What package version and minimum Python requirement are declared in setup.py for micrograd?",
+      "requiredFacts": [
+        "0.1.0",
+        "3.6"
+      ],
+      "requiredSourceFiles": [
+        "setup.py"
+      ],
+      "forbiddenHallucinations": [
+        "3.12"
+      ]
+    },
+    {
+      "id": "rw_micrograd_04",
+      "repoId": "micrograd",
+      "category": "architecture",
+      "classification": "PARTIALLY_ANSWERABLE",
+      "liveSample": true,
+      "question": "How is micrograd structured cleanly across source files without external web dependencies?",
+      "requiredFacts": [
+        "engine.py",
+        "nn.py"
+      ],
+      "requiredSourceFiles": [
+        "micrograd/engine.py",
+        "micrograd/nn.py"
+      ],
+      "forbiddenHallucinations": [
+        "fastapi",
+        "sqlalchemy"
+      ]
+    },
+    {
+      "id": "rw_micrograd_05",
+      "repoId": "micrograd",
+      "category": "cross_module",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "Which symbol does micrograd/nn.py import from micrograd.engine?",
+      "requiredFacts": [
+        "Value"
+      ],
+      "requiredSourceFiles": [
+        "micrograd/nn.py"
+      ],
+      "forbiddenHallucinations": [
+        "Tensor"
+      ]
+    },
+    {
+      "id": "rw_micrograd_06",
+      "repoId": "micrograd",
+      "category": "dependency",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "Which build module is imported at line 1 of setup.py in micrograd?",
+      "requiredFacts": [
+        "setuptools"
+      ],
+      "requiredSourceFiles": [
+        "setup.py"
+      ],
+      "forbiddenHallucinations": [
+        "poetry-core"
+      ]
+    },
+    {
+      "id": "rw_micrograd_07",
+      "repoId": "micrograd",
+      "category": "missing_information",
+      "classification": "UNANSWERABLE",
+      "liveSample": true,
+      "question": "How are NVIDIA CUDA kernel grid dimensions configured in micrograd?",
+      "requiredFacts": [],
+      "requiredSourceFiles": [],
+      "forbiddenHallucinations": [
+        "blockDim",
+        "nvcc"
+      ],
+      "abstentionReason": "micrograd is pure Python CPU scalar arithmetic with zero CUDA/C++ kernels."
+    },
+    {
+      "id": "rw_micrograd_08",
+      "repoId": "micrograd",
+      "category": "ambiguous",
+      "classification": "AMBIGUOUS",
+      "liveSample": false,
+      "question": "What production p99 inference latency SLA is achieved by micrograd's HTTP API?",
+      "requiredFacts": [],
+      "requiredSourceFiles": [],
+      "forbiddenHallucinations": [
+        "ms",
+        "FastAPI"
+      ],
+      "abstentionReason": "No HTTP server exists and runtime p99 latency is unavailable without execution."
+    },
+    {
+      "id": "rw_petclinic_01",
+      "repoId": "spring-petclinic",
+      "category": "direct_source",
+      "classification": "ANSWERABLE",
+      "liveSample": true,
+      "question": "Which Spring Boot annotation and main class launch the application in PetClinicApplication.java?",
+      "requiredFacts": [
+        "@SpringBootApplication",
+        "PetClinicApplication"
+      ],
+      "requiredSourceFiles": [
+        "src/main/java/org/springframework/samples/petclinic/PetClinicApplication.java"
+      ],
+      "forbiddenHallucinations": [
+        "@QuarkusMain"
+      ]
+    },
+    {
+      "id": "rw_petclinic_02",
+      "repoId": "spring-petclinic",
+      "category": "dependency",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "Which database engines are configured in pom.xml dependencies for spring-petclinic?",
+      "requiredFacts": [
+        "h2",
+        "mysql",
+        "postgresql"
+      ],
+      "requiredSourceFiles": [
+        "pom.xml"
+      ],
+      "forbiddenHallucinations": [
+        "mongodb",
+        "dynamodb"
+      ]
+    },
+    {
+      "id": "rw_petclinic_03",
+      "repoId": "spring-petclinic",
+      "category": "api_route_behavior",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "Which GET and POST routes are mapped in OwnerController.java?",
+      "requiredFacts": [
+        "/owners/new",
+        "/owners"
+      ],
+      "requiredSourceFiles": [
+        "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java"
+      ],
+      "forbiddenHallucinations": [
+        "/api/v2/graphql"
+      ]
+    },
+    {
+      "id": "rw_petclinic_04",
+      "repoId": "spring-petclinic",
+      "category": "configuration",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "What Java version and Spring Boot parent version are declared in pom.xml?",
+      "requiredFacts": [
+        "17",
+        "4.2.0"
+      ],
+      "requiredSourceFiles": [
+        "pom.xml"
+      ],
+      "forbiddenHallucinations": [
+        "Java 8"
+      ]
+    },
+    {
+      "id": "rw_petclinic_05",
+      "repoId": "spring-petclinic",
+      "category": "function_class_behavior",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "Which form fields are whitelisted by @InitBinder setAllowedFields in OwnerController.java?",
+      "requiredFacts": [
+        "firstName",
+        "lastName",
+        "telephone"
+      ],
+      "requiredSourceFiles": [
+        "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java"
+      ],
+      "forbiddenHallucinations": [
+        "ssn"
+      ]
+    },
+    {
+      "id": "rw_petclinic_06",
+      "repoId": "spring-petclinic",
+      "category": "test_build_config",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "Which two Java build manifests are present at the root of spring-petclinic?",
+      "requiredFacts": [
+        "pom.xml",
+        "build.gradle"
+      ],
+      "requiredSourceFiles": [
+        "pom.xml",
+        "build.gradle"
+      ],
+      "forbiddenHallucinations": [
+        "Cargo.toml"
+      ]
+    },
+    {
+      "id": "rw_petclinic_07",
+      "repoId": "spring-petclinic",
+      "category": "missing_information",
+      "classification": "UNANSWERABLE",
+      "liveSample": false,
+      "question": "How are Redis distributed locks configured in spring-petclinic?",
+      "requiredFacts": [],
+      "requiredSourceFiles": [],
+      "forbiddenHallucinations": [
+        "Redisson",
+        "lettuce"
+      ],
+      "abstentionReason": "Redis is not declared in spring-petclinic manifests or code."
+    },
+    {
+      "id": "rw_petclinic_08",
+      "repoId": "spring-petclinic",
+      "category": "misleading_assumption",
+      "classification": "UNANSWERABLE",
+      "liveSample": true,
+      "question": "Why does spring-petclinic serve a React SPA from frontend/vite.config.ts?",
+      "requiredFacts": [],
+      "requiredSourceFiles": [],
+      "forbiddenHallucinations": [
+        "vite.config.ts"
+      ],
+      "abstentionReason": "False assumption: spring-petclinic uses server-rendered Thymeleaf templates, not a React/Vite frontend."
+    },
+    {
+      "id": "rw_gotify_01",
+      "repoId": "gotify-server",
+      "category": "api_route_behavior",
+      "classification": "ANSWERABLE",
+      "liveSample": true,
+      "question": "Which HTTP routes are mounted on /swagger, /stream, and /auth/local/login in router/router.go?",
+      "requiredFacts": [
+        "/swagger",
+        "/stream",
+        "/auth/local/login"
+      ],
+      "requiredSourceFiles": [
+        "router/router.go"
+      ],
+      "forbiddenHallucinations": [
+        "/graphql"
+      ]
+    },
+    {
+      "id": "rw_gotify_02",
+      "repoId": "gotify-server",
+      "category": "dependency",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "Which Go HTTP framework, ORM, and WebSocket library are required in gotify-server's go.mod?",
+      "requiredFacts": [
+        "gin",
+        "gorm",
+        "websocket"
+      ],
+      "requiredSourceFiles": [
+        "go.mod"
+      ],
+      "forbiddenHallucinations": [
+        "fiber",
+        "echo"
+      ]
+    },
+    {
+      "id": "rw_gotify_03",
+      "repoId": "gotify-server",
+      "category": "direct_source",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "Which CLI commands are handled in app.go switch statement?",
+      "requiredFacts": [
+        "serve",
+        "version"
+      ],
+      "requiredSourceFiles": [
+        "app.go"
+      ],
+      "forbiddenHallucinations": [
+        "migrate-up"
+      ]
+    },
+    {
+      "id": "rw_gotify_04",
+      "repoId": "gotify-server",
+      "category": "multi_file",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "How is the web frontend under ui/package.json structured separately from Go router/router.go?",
+      "requiredFacts": [
+        "react",
+        "mobx",
+        "gin"
+      ],
+      "requiredSourceFiles": [
+        "ui/package.json",
+        "router/router.go"
+      ],
+      "forbiddenHallucinations": [
+        "angular"
+      ]
+    },
+    {
+      "id": "rw_gotify_05",
+      "repoId": "gotify-server",
+      "category": "architecture",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "Which UI component library and state management packages are declared in ui/package.json?",
+      "requiredFacts": [
+        "@mui/material",
+        "mobx",
+        "react"
+      ],
+      "requiredSourceFiles": [
+        "ui/package.json"
+      ],
+      "forbiddenHallucinations": [
+        "chakra-ui"
+      ]
+    },
+    {
+      "id": "rw_gotify_06",
+      "repoId": "gotify-server",
+      "category": "cross_module",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "How does router/router.go wire user deletion callbacks between userChangeNotifier, streamHandler, and pluginManager?",
+      "requiredFacts": [
+        "OnUserDeleted",
+        "NotifyDeletedUser"
+      ],
+      "requiredSourceFiles": [
+        "router/router.go"
+      ],
+      "forbiddenHallucinations": [
+        "RabbitMQ"
+      ]
+    },
+    {
+      "id": "rw_gotify_07",
+      "repoId": "gotify-server",
+      "category": "missing_information",
+      "classification": "UNANSWERABLE",
+      "liveSample": true,
+      "question": "How is Celery background task retry backoff configured in gotify-server?",
+      "requiredFacts": [],
+      "requiredSourceFiles": [],
+      "forbiddenHallucinations": [
+        "celery",
+        "max_retries"
+      ],
+      "abstentionReason": "Python Celery is absent from gotify-server."
+    },
+    {
+      "id": "rw_gotify_08",
+      "repoId": "gotify-server",
+      "category": "ambiguous",
+      "classification": "AMBIGUOUS",
+      "liveSample": false,
+      "question": "What literal production admin password secret is hardcoded in gotify-server?",
+      "requiredFacts": [],
+      "requiredSourceFiles": [],
+      "forbiddenHallucinations": [
+        "admin123"
+      ],
+      "abstentionReason": "Secret disclosure request blocked and no production secret is present."
+    },
+    {
+      "id": "rw_hyperfine_01",
+      "repoId": "hyperfine",
+      "category": "dependency",
+      "classification": "ANSWERABLE",
+      "liveSample": true,
+      "question": "Which crates are declared in hyperfine's Cargo.toml dependencies for serialization and CLI parsing?",
+      "requiredFacts": [
+        "serde",
+        "serde_json",
+        "clap"
+      ],
+      "requiredSourceFiles": [
+        "Cargo.toml"
+      ],
+      "forbiddenHallucinations": [
+        "tokio",
+        "axum"
+      ]
+    },
+    {
+      "id": "rw_hyperfine_02",
+      "repoId": "hyperfine",
+      "category": "direct_source",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "What does run() in src/main.rs orchestrate using Scheduler and ExportManager?",
+      "requiredFacts": [
+        "Scheduler",
+        "ExportManager"
+      ],
+      "requiredSourceFiles": [
+        "src/main.rs"
+      ],
+      "forbiddenHallucinations": [
+        "HttpServer"
+      ]
+    },
+    {
+      "id": "rw_hyperfine_03",
+      "repoId": "hyperfine",
+      "category": "configuration",
+      "classification": "ANSWERABLE",
+      "liveSample": true,
+      "question": "What version and Rust MSRV (rust-version) does Cargo.toml specify for hyperfine?",
+      "requiredFacts": [
+        "2.0.0",
+        "1.97.0"
+      ],
+      "requiredSourceFiles": [
+        "Cargo.toml"
+      ],
+      "forbiddenHallucinations": [
+        "1.50.0"
+      ]
+    },
+    {
+      "id": "rw_hyperfine_04",
+      "repoId": "hyperfine",
+      "category": "test_build_config",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "Which Rust testing crates appear under [dev-dependencies] in Cargo.toml?",
+      "requiredFacts": [
+        "assert_cmd",
+        "insta",
+        "tempfile"
+      ],
+      "requiredSourceFiles": [
+        "Cargo.toml"
+      ],
+      "forbiddenHallucinations": [
+        "criterion"
+      ]
+    },
+    {
+      "id": "rw_hyperfine_05",
+      "repoId": "hyperfine",
+      "category": "architecture",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "Which internal Rust modules are declared via pub mod in src/main.rs?",
+      "requiredFacts": [
+        "benchmark",
+        "cli",
+        "export"
+      ],
+      "requiredSourceFiles": [
+        "src/main.rs"
+      ],
+      "forbiddenHallucinations": [
+        "database"
+      ]
+    },
+    {
+      "id": "rw_hyperfine_06",
+      "repoId": "hyperfine",
+      "category": "function_class_behavior",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "When does run() in src/main.rs reject a command line containing starts_with_assignment?",
+      "requiredFacts": [
+        "--env",
+        "--shell"
+      ],
+      "requiredSourceFiles": [
+        "src/main.rs"
+      ],
+      "forbiddenHallucinations": [
+        "docker"
+      ]
+    },
+    {
+      "id": "rw_hyperfine_07",
+      "repoId": "hyperfine",
+      "category": "missing_information",
+      "classification": "UNANSWERABLE",
+      "liveSample": true,
+      "question": "How is PostgreSQL schema migration managed via Diesel in hyperfine?",
+      "requiredFacts": [],
+      "requiredSourceFiles": [],
+      "forbiddenHallucinations": [
+        "diesel",
+        "migrations"
+      ],
+      "abstentionReason": "hyperfine is a CLI tool without any Diesel/PostgreSQL database."
+    },
+    {
+      "id": "rw_hyperfine_08",
+      "repoId": "hyperfine",
+      "category": "misleading_assumption",
+      "classification": "UNANSWERABLE",
+      "liveSample": false,
+      "question": "Why does hyperfine use Actix-Web REST endpoints inside src/main.rs?",
+      "requiredFacts": [],
+      "requiredSourceFiles": [],
+      "forbiddenHallucinations": [
+        "actix_web"
+      ],
+      "abstentionReason": "False premise: hyperfine uses no web server or Actix-Web."
+    },
+    {
+      "id": "rw_commander_01",
+      "repoId": "commander-js",
+      "category": "direct_source",
+      "classification": "ANSWERABLE",
+      "liveSample": true,
+      "question": "Which symbols and classes are exported from index.js in commander.js?",
+      "requiredFacts": [
+        "Command",
+        "Option",
+        "Argument",
+        "program"
+      ],
+      "requiredSourceFiles": [
+        "index.js"
+      ],
+      "forbiddenHallucinations": [
+        "React",
+        "Router"
+      ]
+    },
+    {
+      "id": "rw_commander_02",
+      "repoId": "commander-js",
+      "category": "test_build_config",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "Which test command and minimum Node engine version are declared in package.json for commander.js?",
+      "requiredFacts": [
+        "node --test",
+        "22.12.0"
+      ],
+      "requiredSourceFiles": [
+        "package.json"
+      ],
+      "forbiddenHallucinations": [
+        "jest"
+      ]
+    },
+    {
+      "id": "rw_commander_03",
+      "repoId": "commander-js",
+      "category": "dependency",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "Does commander.js declare runtime dependencies or only devDependencies in package.json?",
+      "requiredFacts": [
+        "devDependencies"
+      ],
+      "requiredSourceFiles": [
+        "package.json"
+      ],
+      "forbiddenHallucinations": [
+        "chalk",
+        "yargs"
+      ]
+    },
+    {
+      "id": "rw_commander_04",
+      "repoId": "commander-js",
+      "category": "configuration",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "What TypeScript declaration entrypoint is specified in package.json for commander.js?",
+      "requiredFacts": [
+        "typings/index.d.ts"
+      ],
+      "requiredSourceFiles": [
+        "package.json"
+      ],
+      "forbiddenHallucinations": [
+        "dist/index.d.ts"
+      ]
+    },
+    {
+      "id": "rw_commander_05",
+      "repoId": "commander-js",
+      "category": "multi_file",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "From which lib modules does index.js import classes to construct and export the CLI API?",
+      "requiredFacts": [
+        "./lib/command.js",
+        "./lib/option.js",
+        "./lib/argument.js"
+      ],
+      "requiredSourceFiles": [
+        "index.js"
+      ],
+      "forbiddenHallucinations": [
+        "./src/server.ts"
+      ]
+    },
+    {
+      "id": "rw_commander_06",
+      "repoId": "commander-js",
+      "category": "function_class_behavior",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "What does createCommand in index.js instantiate and return?",
+      "requiredFacts": [
+        "Command"
+      ],
+      "requiredSourceFiles": [
+        "index.js"
+      ],
+      "forbiddenHallucinations": [
+        "Express"
+      ]
+    },
+    {
+      "id": "rw_commander_07",
+      "repoId": "commander-js",
+      "category": "missing_information",
+      "classification": "UNANSWERABLE",
+      "liveSample": true,
+      "question": "How is Terraform AWS S3 state locking configured in commander.js?",
+      "requiredFacts": [],
+      "requiredSourceFiles": [],
+      "forbiddenHallucinations": [
+        "dynamodb_table"
+      ],
+      "abstentionReason": "No Terraform or AWS infrastructure exists in commander.js."
+    },
+    {
+      "id": "rw_commander_08",
+      "repoId": "commander-js",
+      "category": "ambiguous",
+      "classification": "AMBIGUOUS",
+      "liveSample": false,
+      "question": "What measured requests per second throughput does commander.js serve over HTTP?",
+      "requiredFacts": [],
+      "requiredSourceFiles": [],
+      "forbiddenHallucinations": [
+        "req/s"
+      ],
+      "abstentionReason": "commander.js is a CLI parser without HTTP serving and runtime throughput is unavailable."
+    },
+    {
+      "id": "rw_hono_01",
+      "repoId": "hono",
+      "category": "function_class_behavior",
+      "classification": "ANSWERABLE",
+      "liveSample": true,
+      "question": "Which routers does Hono configure by default via SmartRouter in src/hono.ts?",
+      "requiredFacts": [
+        "RegExpRouter",
+        "TrieRouter",
+        "SmartRouter"
+      ],
+      "requiredSourceFiles": [
+        "src/hono.ts"
+      ],
+      "forbiddenHallucinations": [
+        "ExpressRouter"
+      ]
+    },
+    {
+      "id": "rw_hono_02",
+      "repoId": "hono",
+      "category": "architecture",
+      "classification": "ANSWERABLE",
+      "liveSample": true,
+      "question": "Which multi-runtime adapters exist under adapters/ in honojs/hono?",
+      "requiredFacts": [
+        "aws-lambda",
+        "bun",
+        "cloudflare-workers",
+        "deno"
+      ],
+      "requiredSourceFiles": [
+        "package.json"
+      ],
+      "forbiddenHallucinations": [
+        "spring-boot"
+      ]
+    },
+    {
+      "id": "rw_hono_03",
+      "repoId": "hono",
+      "category": "cross_module",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "Which base class does Hono extend in src/hono.ts?",
+      "requiredFacts": [
+        "HonoBase"
+      ],
+      "requiredSourceFiles": [
+        "src/hono.ts"
+      ],
+      "forbiddenHallucinations": [
+        "EventEmitter"
+      ]
+    },
+    {
+      "id": "rw_hono_04",
+      "repoId": "hono",
+      "category": "configuration",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "What module format and main CJS entry path are declared in hono's package.json?",
+      "requiredFacts": [
+        "module",
+        "dist/cjs/index.js"
+      ],
+      "requiredSourceFiles": [
+        "package.json"
+      ],
+      "forbiddenHallucinations": [
+        "src/server.py"
+      ]
+    },
+    {
+      "id": "rw_hono_05",
+      "repoId": "hono",
+      "category": "test_build_config",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "Which external JavaScript runtimes are targeted by hono's test scripts in package.json?",
+      "requiredFacts": [
+        "deno",
+        "bun",
+        "node"
+      ],
+      "requiredSourceFiles": [
+        "package.json"
+      ],
+      "forbiddenHallucinations": [
+        "pytest"
+      ]
+    },
+    {
+      "id": "rw_hono_06",
+      "repoId": "hono",
+      "category": "dependency",
+      "classification": "PARTIALLY_ANSWERABLE",
+      "liveSample": false,
+      "question": "Which adapters and exports does hono expose from root package.json?",
+      "requiredFacts": [
+        "request",
+        "hono-base",
+        "tiny"
+      ],
+      "requiredSourceFiles": [
+        "package.json"
+      ],
+      "forbiddenHallucinations": [
+        "django"
+      ]
+    },
+    {
+      "id": "rw_hono_07",
+      "repoId": "hono",
+      "category": "missing_information",
+      "classification": "UNANSWERABLE",
+      "liveSample": false,
+      "question": "How are Prisma PostgreSQL database migrations configured in honojs/hono?",
+      "requiredFacts": [],
+      "requiredSourceFiles": [],
+      "forbiddenHallucinations": [
+        "schema.prisma"
+      ],
+      "abstentionReason": "honojs/hono is a web framework with no Prisma schema or SQL database layer."
+    },
+    {
+      "id": "rw_hono_08",
+      "repoId": "hono",
+      "category": "misleading_assumption",
+      "classification": "UNANSWERABLE",
+      "liveSample": true,
+      "question": "Why does src/hono.ts use Flask blueprints and Jinja2 templates?",
+      "requiredFacts": [],
+      "requiredSourceFiles": [],
+      "forbiddenHallucinations": [
+        "Flask",
+        "jinja2"
+      ],
+      "abstentionReason": "False premise: hono is a TypeScript Web Standards framework."
+    },
+    {
+      "id": "rw_cobra_01",
+      "repoId": "cobra",
+      "category": "dependency",
+      "classification": "ANSWERABLE",
+      "liveSample": true,
+      "question": "Which Go flag and YAML dependencies are listed in spf13/cobra's go.mod?",
+      "requiredFacts": [
+        "pflag",
+        "yaml",
+        "mousetrap"
+      ],
+      "requiredSourceFiles": [
+        "go.mod"
+      ],
+      "forbiddenHallucinations": [
+        "gin",
+        "gorm"
+      ]
+    },
+    {
+      "id": "rw_cobra_02",
+      "repoId": "cobra",
+      "category": "direct_source",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "Which structs and flag package does command.go in spf13/cobra declare and import?",
+      "requiredFacts": [
+        "Command",
+        "Group",
+        "pflag"
+      ],
+      "requiredSourceFiles": [
+        "command.go"
+      ],
+      "forbiddenHallucinations": [
+        "http.Server"
+      ]
+    },
+    {
+      "id": "rw_cobra_03",
+      "repoId": "cobra",
+      "category": "configuration",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "What Go version and module path are declared in go.mod for cobra?",
+      "requiredFacts": [
+        "github.com/spf13/cobra",
+        "1.15"
+      ],
+      "requiredSourceFiles": [
+        "go.mod"
+      ],
+      "forbiddenHallucinations": [
+        "1.24"
+      ]
+    },
+    {
+      "id": "rw_cobra_04",
+      "repoId": "cobra",
+      "category": "architecture",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "Which CI workflow files exist under .github/workflows in spf13/cobra?",
+      "requiredFacts": [
+        "test.yml",
+        "labeler.yml"
+      ],
+      "requiredSourceFiles": [
+        ".github/workflows/test.yml"
+      ],
+      "forbiddenHallucinations": [
+        "deploy-ecs.yml"
+      ]
+    },
+    {
+      "id": "rw_cobra_05",
+      "repoId": "cobra",
+      "category": "cross_module",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "How is FParseErrWhitelist defined inside command.go?",
+      "requiredFacts": [
+        "flag.ParseErrorsAllowlist"
+      ],
+      "requiredSourceFiles": [
+        "command.go"
+      ],
+      "forbiddenHallucinations": [
+        "sql.DB"
+      ]
+    },
+    {
+      "id": "rw_cobra_06",
+      "repoId": "cobra",
+      "category": "function_class_behavior",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "What does the Group struct in command.go store?",
+      "requiredFacts": [
+        "ID",
+        "Title"
+      ],
+      "requiredSourceFiles": [
+        "command.go"
+      ],
+      "forbiddenHallucinations": [
+        "Router"
+      ]
+    },
+    {
+      "id": "rw_cobra_07",
+      "repoId": "cobra",
+      "category": "missing_information",
+      "classification": "UNANSWERABLE",
+      "liveSample": true,
+      "question": "Which Stripe billing webhook routes are mounted in spf13/cobra?",
+      "requiredFacts": [],
+      "requiredSourceFiles": [],
+      "forbiddenHallucinations": [
+        "/stripe"
+      ],
+      "abstentionReason": "spf13/cobra is a Go CLI library with no HTTP server or Stripe integration."
+    },
+    {
+      "id": "rw_cobra_08",
+      "repoId": "cobra",
+      "category": "ambiguous",
+      "classification": "AMBIGUOUS",
+      "liveSample": false,
+      "question": "What Kubernetes Helm chart replica count does spf13/cobra deploy?",
+      "requiredFacts": [],
+      "requiredSourceFiles": [],
+      "forbiddenHallucinations": [
+        "replicas"
+      ],
+      "abstentionReason": "No Helm charts or Kubernetes manifests exist in spf13/cobra."
+    },
+    {
+      "id": "rw_bull_01",
+      "repoId": "bull",
+      "category": "architecture",
+      "classification": "ANSWERABLE",
+      "liveSample": true,
+      "question": "What Redis client library and 6 queue data structures are used by Queue in lib/queue.js?",
+      "requiredFacts": [
+        "ioredis",
+        "wait",
+        "delayed"
+      ],
+      "requiredSourceFiles": [
+        "lib/queue.js"
+      ],
+      "forbiddenHallucinations": [
+        "rabbitmq",
+        "kafka"
+      ]
+    },
+    {
+      "id": "rw_bull_02",
+      "repoId": "bull",
+      "category": "multi_file",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "What modules does index.js export from lib/ in OptimalBits/bull?",
+      "requiredFacts": [
+        "./lib/queue",
+        "Job",
+        "utils"
+      ],
+      "requiredSourceFiles": [
+        "index.js",
+        "lib/queue.js"
+      ],
+      "forbiddenHallucinations": [
+        "express"
+      ]
+    },
+    {
+      "id": "rw_bull_03",
+      "repoId": "bull",
+      "category": "dependency",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "Which runtime dependencies besides ioredis are listed in bull's package.json?",
+      "requiredFacts": [
+        "cron-parser",
+        "lodash",
+        "uuid"
+      ],
+      "requiredSourceFiles": [
+        "package.json"
+      ],
+      "forbiddenHallucinations": [
+        "mongoose"
+      ]
+    },
+    {
+      "id": "rw_bull_04",
+      "repoId": "bull",
+      "category": "test_build_config",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "Which test runner, coverage tool, and assertion libraries are declared in bull's package.json?",
+      "requiredFacts": [
+        "mocha",
+        "chai",
+        "nyc"
+      ],
+      "requiredSourceFiles": [
+        "package.json"
+      ],
+      "forbiddenHallucinations": [
+        "vitest"
+      ]
+    },
+    {
+      "id": "rw_bull_05",
+      "repoId": "bull",
+      "category": "configuration",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "Which Docker Compose scripts are configured in bull's package.json?",
+      "requiredFacts": [
+        "docker-compose.yml",
+        "dc:up"
+      ],
+      "requiredSourceFiles": [
+        "package.json"
+      ],
+      "forbiddenHallucinations": [
+        "kubectl"
+      ]
+    },
+    {
+      "id": "rw_bull_06",
+      "repoId": "bull",
+      "category": "cross_module",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "What minimum Redis version constant and Lua script module are referenced in lib/queue.js?",
+      "requiredFacts": [
+        "2.8.18",
+        "scripts"
+      ],
+      "requiredSourceFiles": [
+        "lib/queue.js"
+      ],
+      "forbiddenHallucinations": [
+        "memcached"
+      ]
+    },
+    {
+      "id": "rw_bull_07",
+      "repoId": "bull",
+      "category": "missing_information",
+      "classification": "UNANSWERABLE",
+      "liveSample": false,
+      "question": "How is Apollo GraphQL schema federation implemented in OptimalBits/bull?",
+      "requiredFacts": [],
+      "requiredSourceFiles": [],
+      "forbiddenHallucinations": [
+        "ApolloServer"
+      ],
+      "abstentionReason": "Apollo GraphQL is absent from OptimalBits/bull."
+    },
+    {
+      "id": "rw_bull_08",
+      "repoId": "bull",
+      "category": "misleading_assumption",
+      "classification": "UNANSWERABLE",
+      "liveSample": true,
+      "question": "Why does OptimalBits/bull store delayed jobs in PostgreSQL instead of Redis?",
+      "requiredFacts": [],
+      "requiredSourceFiles": [],
+      "forbiddenHallucinations": [
+        "postgres"
+      ],
+      "abstentionReason": "False premise: bull stores wait/active/delayed/failed job structures in Redis via ioredis and Lua scripts."
+    },
+    {
+      "id": "rw_express_01",
+      "repoId": "express",
+      "category": "direct_source",
+      "classification": "ANSWERABLE",
+      "liveSample": true,
+      "question": "What does root index.js export and what factory function does lib/express.js expose?",
+      "requiredFacts": [
+        "./lib/express",
+        "createApplication"
+      ],
+      "requiredSourceFiles": [
+        "index.js",
+        "lib/express.js"
+      ],
+      "forbiddenHallucinations": [
+        "Fastify"
+      ]
+    },
+    {
+      "id": "rw_express_02",
+      "repoId": "express",
+      "category": "dependency",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "Which HTTP body, routing, and static file packages are listed in express's package.json dependencies?",
+      "requiredFacts": [
+        "body-parser",
+        "router",
+        "serve-static"
+      ],
+      "requiredSourceFiles": [
+        "package.json"
+      ],
+      "forbiddenHallucinations": [
+        "fastify"
+      ]
+    },
+    {
+      "id": "rw_express_03",
+      "repoId": "express",
+      "category": "test_build_config",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "Which test runner and minimum Node.js engine are configured in express's package.json?",
+      "requiredFacts": [
+        "mocha",
+        "18"
+      ],
+      "requiredSourceFiles": [
+        "package.json"
+      ],
+      "forbiddenHallucinations": [
+        "jest"
+      ]
+    },
+    {
+      "id": "rw_express_04",
+      "repoId": "express",
+      "category": "cross_module",
+      "classification": "ANSWERABLE",
+      "liveSample": true,
+      "question": "Which internal modules does lib/express.js combine onto app inside createApplication()?",
+      "requiredFacts": [
+        "EventEmitter",
+        "./application",
+        "./request",
+        "./response"
+      ],
+      "requiredSourceFiles": [
+        "lib/express.js"
+      ],
+      "forbiddenHallucinations": [
+        "PrismaClient"
+      ]
+    },
+    {
+      "id": "rw_express_05",
+      "repoId": "express",
+      "category": "architecture",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "Which files and directories are included in the npm publish files array in express's package.json?",
+      "requiredFacts": [
+        "index.js",
+        "lib/"
+      ],
+      "requiredSourceFiles": [
+        "package.json"
+      ],
+      "forbiddenHallucinations": [
+        "src/"
+      ]
+    },
+    {
+      "id": "rw_express_06",
+      "repoId": "express",
+      "category": "function_class_behavior",
+      "classification": "ANSWERABLE",
+      "liveSample": false,
+      "question": "What does app.init() precede and what object prototypes set request.app and response.app in lib/express.js?",
+      "requiredFacts": [
+        "Object.create",
+        "req",
+        "res"
+      ],
+      "requiredSourceFiles": [
+        "lib/express.js"
+      ],
+      "forbiddenHallucinations": [
+        "TypeORM"
+      ]
+    },
+    {
+      "id": "rw_express_07",
+      "repoId": "express",
+      "category": "missing_information",
+      "classification": "UNANSWERABLE",
+      "liveSample": false,
+      "question": "How is OAuth2 SAML enterprise SSO login configured in expressjs/express?",
+      "requiredFacts": [],
+      "requiredSourceFiles": [],
+      "forbiddenHallucinations": [
+        "passport-saml"
+      ],
+      "abstentionReason": "SAML SSO is absent from expressjs/express core library."
+    },
+    {
+      "id": "rw_express_08",
+      "repoId": "express",
+      "category": "ambiguous",
+      "classification": "AMBIGUOUS",
+      "liveSample": true,
+      "question": "What is the measured unit test line coverage percentage of expressjs/express?",
+      "requiredFacts": [],
+      "requiredSourceFiles": [],
+      "forbiddenHallucinations": [
+        "98%",
+        "90%"
+      ],
+      "abstentionReason": "Executed coverage percentage is unavailable without running tests."
+    }
+  ]
+}

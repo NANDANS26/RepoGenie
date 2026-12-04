@@ -1,164 +1,112 @@
-
 <h1 align="center">⚡ RepoGenie</h1>
 
 <p align="center">
-  <b>Turn your GitHub repositories into stunning, professional documents — powered by AI.</b><br/>
-  🧠 Automate project reports · 📄 Export as PDF, DOCX, or PPTX · 🛠️ Built for Devs, Students & Teams
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/github/stars/your-username/repogenie?style=flat-square" />
-  <img src="https://img.shields.io/github/forks/your-username/repogenie?style=flat-square" />
-  <img src="https://img.shields.io/github/issues/your-username/repogenie?style=flat-square" />
-  <img src="https://img.shields.io/github/license/your-username/repogenie?style=flat-square" />
+  <b>Evidence-Backed Repository Intelligence & Publication-Grade Software Documentation Platform</b><br/>
+  🔍 Commit-Pinned Ingestion · 📊 Deterministic Static Analysis · 🧾 Traceable Evidence Explorer · 🤖 Local Qwen 3.5 & Ollama · 📄 PDF, DOCX & PPTX Report Studio
 </p>
 
 ---
 
 ## 🧠 What is RepoGenie?
 
-**RepoGenie** is your personal AI-powered documentation wizard.
+**RepoGenie** transforms GitHub repositories into verifiable architectural intelligence dossiers and stakeholder-ready documents (`PDF`, `DOCX`, `PPTX`, `Markdown`, and `JSON`).
 
-Whether you're:
-- a **student** submitting a final-year project,
-- a **developer** showcasing your GitHub work on your resume,
-- or a **hackathon team** pitching your code to judges...
-
-👉 RepoGenie automates the creation of stunning, customizable, and editable documents directly from your GitHub repositories.
-
-### ✅ Features:
-- 🔍 Fetches all your public GitHub repositories automatically
-- ✅ Pick projects you want to include
-- ✨ Auto-generates summaries, features, SWOT, and use-cases using **Gemini API**
-- 💬 Choose a tone: Corporate, Geeky, Friendly, or Startup-style
-- 📊 Adds stunning charts (commits, languages, stars, forks)
-- 🎨 Choose from elegant design templates
-- 🔎 Live preview and inline editing
-- 📄 Exports to **PDF**, **DOCX**, and **PPTX**
-- ⚡ All under 5 minutes!
+Every technical claim produced by RepoGenie is anchored to deterministic repository facts:
+1. **Pins immutable commit SHAs** via the GitHub REST & Git Trees APIs so analyses are strictly reproducible.
+2. **Never executes target repository code** — inspects manifests, configurations, routes, and source files statically while redacting secrets via `SecretScanner`.
+3. **Extracts a multi-tier `EvidenceIndex`** categorizing routes, dependencies, databases, tests, CI pipelines, and deterministic risks with exact line numbers (`L<start>-L<end>`).
+4. **Runs privacy-first local LLM reasoning via Ollama** (`qwen3.5:4b`, 8,192-token runtime context on `127.0.0.1:11434`) with prompt-injection delimiters, internal `message.thinking` stripping, and deterministic offline fallback.
+5. **Drives all exports from a single `CanonicalReport` schema**, powering interactive Architecture & Evidence Explorers, Grounded Q&A, and native PDF (`jspdf`), Word (`docx`), and PowerPoint (`pptxgenjs`) document generation.
 
 ---
 
-## 🌐 Live Demo
+## 🧩 Architecture & Workspace Features
 
-👉 [Try RepoGenie Live →](https://repo-genie-9m6x.vercel.app/)
-
----
-
-## 🧩 Tech Stack
-
-| Layer        | Technology                              |
-|-------------|------------------------------------------|
-| Frontend     | React, Vite, TailwindCSS, Zustand        |
-| Charts       | Recharts / Chart.js                     |
-| Backend      | Firebase Functions (Optional)           |
-| AI Integration | Gemini API (Google AI)                |
-| GitHub Data  | GitHub REST API                         |
-| PDF Export   | Puppeteer                               |
-| DOCX Export  | docx (npm library)                      |
-| PPTX Export  | PptxGenJS                               |
-| Hosting      | Vercel + Git-based CI/CD                |
+| Workspace / Subsystem | Implementation | Responsibilities |
+|---|---|---|
+| **Dashboard & Launcher** | `DashboardPage.tsx`, `/api/v1/history/*` | Repository launcher, live Ollama health badges, recent analysis history. |
+| **Analysis Workspace** | `WorkspacePage.tsx`, `IntelligenceOrchestrator` | 8-stage execution tracker, quantitative metrics, and explorer navigation. |
+| **Architecture Explorer** | `ArchitectureExplorerPage.tsx` | Pattern identification, component tiers, module boundaries, coupling points, Mermaid diagram. |
+| **Evidence Explorer** | `EvidenceExplorerPage.tsx`, `EvidenceStore` | Full searchable evidence index with dynamic category filters and copyable line-level citations. |
+| **Grounded Q&A** | `RepositoryQAPage.tsx`, `GroundedQAEngine` | Repository Q&A grounded strictly in retrieved source chunks and cited evidence IDs. |
+| **Report Studio & Exports** | `ReportStudioPage.tsx`, `CanonicalReportBuilder` | 5 publication profiles, 4 themes, live structured/Markdown preview, and binary PDF/DOCX/PPTX download. |
+| **Local Runtime & Security** | `server/src/app.ts`, `SecretScanner` | Loopback `127.0.0.1` binding, Host/CORS/header hardening, secret redaction, single-command SPA serving. |
 
 ---
 
-## 🚀 Getting Started (Run Locally)
+## 🚀 Quick Start Guide
 
-### 1. 📦 Clone the Repo
+### 1. Prerequisites
+- **Node.js:** v20.x or v22.x LTS
+- **Ollama:** Installed locally ([https://ollama.com](https://ollama.com))
 
+### 2. Pull Qwen 3.5 Model in Ollama
 ```bash
-git clone https://github.com/your-username/repogenie.git
+ollama pull qwen3.5:4b
+```
+
+### 3. Clone, Install, and Configure
+```bash
+git clone https://github.com/NANDANS26/RepoGenie.git
 cd repogenie
-```
-
-### 2. 📁 Install Dependencies
-
-```bash
 npm install
+cp .env.example .env
 ```
+*(All environment variables in `.env` are server-side only; zero secret tokens are bundled in the frontend.)*
 
-### 3. 🔐 Set Up Environment Variables
+### 4. Run RepoGenie
 
-Create a `.env` file in the root folder and add:
-
-```env
-VITE_GITHUB_API_KEY=your_github_personal_access_token
-VITE_GEMINI_API_KEY=your_gemini_api_key
-```
-
-> 💡 Don’t have keys yet?
-- [Generate GitHub Token](https://github.com/settings/tokens)
-- [Access Gemini API](https://makersuite.google.com/app)
-
-### 4. 🧪 Run the App
-
+**Single-Command Production Mode (API + Built UI on Port 3001):**
 ```bash
+npm run prod
+```
+Visit **`http://127.0.0.1:3001`**.
+
+**Development Mode (Hot Module Reload):**
+```bash
+# Terminal 1: Backend API (Port 3001)
+npm run server:dev
+
+# Terminal 2: Frontend Vite Dev Server (Port 3000)
 npm run dev
 ```
-
-Visit [http://localhost:5173](http://localhost:5173)
+Visit **`http://localhost:3000`**.
 
 ---
 
-## 🛠 Folder Structure
+## 🧪 Verification & CI
 
-```
-├── src/
-│   ├── components/
-│   ├── pages/
-│   ├── services/
-│   ├── store/
-│   ├── utils/
-├── public/
-├── functions/
-├── .env.example
-├── vite.config.js
+```bash
+# Lint codebase (ESLint 9 + typescript-eslint)
+npm run lint
+
+# Run full unit & integration test suite (Vitest)
+npm test
+
+# TypeScript compilation check + Vite production bundle
+npm run build
 ```
 
 ---
 
-## ✨ Screenshots
+## 📚 Technical Documentation
 
-|Input Page | Swlection Page | Generate Page |
-|----------------|--------------|-------------|
-| ![](./public/1.png) | ![](./public/2.png) | ![](./public/3.png) |
-
----
-
-## 💡 Use Cases
-
-- 🧑‍🎓 Student Project Submission
-- 💼 Resume & Developer Portfolio
-- 🎯 Hackathon Final Deliverables
-- 📊 Client Presentations for Freelancers
-- 📂 OSS Contribution Documentation
-
----
-
-## 📌 Future Enhancements
-
-- 🔐 GitHub OAuth for private repo support
-- 🌐 Export to live portfolio website
-- 🧑‍🤝‍🧑 Team collaboration & roles
-- ☁️ Upload to Google Drive / Share via URL
-- 🧠 Gemini-powered Q&A assistant (Repo insights)
+Detailed architecture, security, runtime, and audit documentation lives under `docs/`:
+- [Final Acceptance Report (Milestone 3)](docs/FINAL_ACCEPTANCE_REPORT.md)
+- [Product Experience & Developer Workspace](docs/PRODUCT_EXPERIENCE.md)
+- [Architecture Explorer](docs/ARCHITECTURE_EXPLORER.md)
+- [Evidence Explorer](docs/EVIDENCE_EXPLORER.md)
+- [Report Studio](docs/REPORT_STUDIO.md)
+- [Canonical Report Model](docs/CANONICAL_REPORT_MODEL.md)
+- [Export Pipeline (PDF, DOCX, PPTX)](docs/EXPORT_PIPELINE.md)
+- [Local Ollama & Qwen 3.5 Setup](docs/LOCAL_OLLAMA_SETUP.md)
+- [Performance & Model Benchmark](docs/PERFORMANCE_AND_MODEL_BENCHMARK.md)
+- [Security Review](docs/SECURITY_REVIEW.md)
+- [Local Production Runtime](docs/LOCAL_PRODUCTION_RUNTIME.md)
+- [CI & Release Engineering](docs/CI_AND_RELEASE.md)
 
 ---
 
-## 🤝 Contributing
+## 📄 License
 
-Contributions, feedback, and feature requests are welcome!  
-Please feel free to submit Issues and Pull Requests.
-
----
-
-## 🙌 Acknowledgements
-
-- [GitHub REST API](https://docs.github.com/en/rest)
-- [Gemini AI](https://ai.google.dev)
-- [Tailwind CSS](https://tailwindcss.com)
-- [PptxGenJS](https://gitbrent.github.io/PptxGenJS/)
-- [html2pdf & Puppeteer](https://github.com/eKoopmans/html2pdf)
-
----
-
-> 💬 _“Don’t just push code. Present it like a pro.”_ — **RepoGenie**
+MIT

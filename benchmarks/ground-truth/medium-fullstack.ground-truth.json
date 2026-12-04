@@ -1,0 +1,21 @@
+{
+  "fixtureName": "medium-fullstack",
+  "category": "medium",
+  "totalPhysicalFiles": 13,
+  "expectedLanguages": ["TypeScript", "JSON", "Markdown", "YAML"],
+  "expectedPrimaryLanguage": "TypeScript",
+  "expectedFrameworks": ["React", "Vite", "Express"],
+  "expectedManifests": ["package.json"],
+  "expectedDependencies": ["@prisma/client", "express", "react", "react-dom", "@vitejs/plugin-react", "prisma", "typescript", "vite", "vitest"],
+  "expectedEntryPoints": ["server/app.ts", "src/App.tsx"],
+  "expectedRoutes": [
+    { "method": "POST", "path": "/login", "sourceFile": "server/routes/auth.ts" },
+    { "method": "POST", "path": "/logout", "sourceFile": "server/routes/auth.ts" },
+    { "method": "GET", "path": "/projects", "sourceFile": "server/routes/projects.ts" },
+    { "method": "POST", "path": "/projects", "sourceFile": "server/routes/projects.ts" }
+  ],
+  "expectedDatabasesOrOrms": ["Prisma"],
+  "expectedTestFrameworks": ["vitest"],
+  "expectedTestFileCount": 1,
+  "expectedArchitectureBoundaries": ["src", "server", "prisma", "tests", ".github"]
+}

@@ -1,0 +1,62 @@
+{
+  "generatedAt": "2026-12-04T07:10:13.062Z",
+  "totalChecks": 9,
+  "passedChecks": 9,
+  "failedChecks": 0,
+  "checks": [
+    {
+      "name": "isolated_clean_copy",
+      "passed": true,
+      "durationMs": 168,
+      "detail": "Copied clean source tree to C:\\Users\\User\\AppData\\Local\\Temp\\repogenie-clean-release-1796368176452"
+    },
+    {
+      "name": "env_example_setup",
+      "passed": true,
+      "durationMs": 9,
+      "detail": "Copied .env.example to .env cleanly"
+    },
+    {
+      "name": "npm_ci_install",
+      "passed": true,
+      "durationMs": 18895,
+      "detail": "Clean npm ci succeeded in isolated directory"
+    },
+    {
+      "name": "isolated_npm_run_lint",
+      "passed": true,
+      "durationMs": 2510,
+      "detail": "npm run lint exited 0"
+    },
+    {
+      "name": "isolated_npm_test",
+      "passed": true,
+      "durationMs": 2421,
+      "detail": "npm test succeeded (all passed)"
+    },
+    {
+      "name": "isolated_npm_run_build",
+      "passed": true,
+      "durationMs": 10337,
+      "detail": "tsc -b && vite build produced dist/index.html cleanly"
+    },
+    {
+      "name": "isolated_production_runtime",
+      "passed": true,
+      "durationMs": 1371,
+      "detail": "Production server serving SPA (200) and API health (ok, model=qwen3.5:4b)"
+    },
+    {
+      "name": "isolated_vite_dev_startup",
+      "passed": true,
+      "durationMs": 881,
+      "detail": "Vite dev server booted cleanly on port 3021 (HTTP 200)"
+    },
+    {
+      "name": "ci_readme_gitignore_parity",
+      "passed": true,
+      "durationMs": 16,
+      "detail": "package.json, .github/workflows/ci.yml, README.md, and .gitignore verified consistent"
+    }
+  ]
+}

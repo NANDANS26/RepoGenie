@@ -2,35 +2,33 @@ import type { Repository } from '../store/useAppStore';
 
 const GITHUB_API_BASE = 'https://api.github.com';
 
-// Get GitHub token from environment variables
-const getGitHubToken = () => {
-  return import.meta.env.VITE_GITHUB_TOKEN || '';
-};
-
-// Create headers with authentication if token is available
+// Create standard anonymous headers for direct public fallback (no client-side secret tokens)
 const createHeaders = () => {
-  const token = getGitHubToken();
-  const headers: HeadersInit = {
+  return {
     Accept: 'application/vnd.github.v3+json',
     'Content-Type': 'application/json',
   };
-
-  if (token) {
-    headers['Authorization'] = `token ${token}`;
-  }
-
-  return headers;
 };
+
+interface GitHubRepoRaw extends Repository {
+  fork?: boolean;
+}
+
+interface GitHubContentItem {
+  type: string;
+  name: string;
+  path?: string;
+}
 
 // Enhanced repository data structure
 export interface EnhancedRepository extends Repository {
   readme?: string;
   languages?: Record<string, number>;
-  commits?: any[];
-  contributors?: any[];
-  issues?: any[];
-  pullRequests?: any[];
-  releases?: any[];
+  commits?: Record<string, unknown>[];
+  contributors?: Record<string, unknown>[];
+  issues?: Record<string, unknown>[];
+  pullRequests?: Record<string, unknown>[];
+  releases?: Record<string, unknown>[];
   codeStructure?: {
     files: string[];
     directories: string[];
@@ -71,6 +69,43 @@ export interface EnhancedRepository extends Repository {
 export const fetchUserRepositories = async (
   username: string
 ): Promise<Repository[]> => {
+  // Try local backend proxy first (handles pagination >100 repos & backend GITHUB_TOKEN)
+  try {
+    const res = await fetch(`/api/v1/repo/user/${encodeURIComponent(username)}`);
+    if (res.ok) {
+      const data = await res.json();
+      if (data.success && Array.isArray(data.repositories)) {
+        return (data.repositories as GitHubRepoRaw[])
+          .filter((repo) => !repo.fork)
+          .map((repo): Repository => ({
+            id: repo.id,
+            name: repo.name,
+            full_name: repo.full_name,
+            description: repo.description,
+            html_url: repo.html_url,
+            stargazers_count: repo.stargazers_count,
+            forks_count: repo.forks_count,
+            language: repo.language,
+            created_at: repo.created_at,
+            updated_at: repo.updated_at,
+            size: repo.size,
+            open_issues_count: repo.open_issues_count,
+            topics: repo.topics || [],
+            license: repo.license
+              ? { name: repo.license.name, spdx_id: repo.license.spdx_id }
+              : null,
+            default_branch: repo.default_branch,
+            has_wiki: repo.has_wiki,
+            archived: repo.archived,
+            pushed_at: repo.pushed_at,
+            watchers_count: repo.watchers_count,
+          }));
+      }
+    }
+  } catch {
+    // If backend is not running or network error, fallback to direct GitHub API
+  }
+
   try {
     const response = await fetch(
       `${GITHUB_API_BASE}/users/${username}/repos?sort=updated&per_page=100`,
@@ -91,13 +126,13 @@ export const fetchUserRepositories = async (
       }
     }
 
-    const repos = await response.json();
+    const repos = (await response.json()) as GitHubRepoRaw[];
 
     // Filter out forks by default and map to our Repository interface
     return repos
-      .filter((repo: any) => !repo.fork)
+      .filter((repo) => !repo.fork)
       .map(
-        (repo: any): Repository => ({
+        (repo): Repository => ({
           id: repo.id,
           name: repo.name,
           full_name: repo.full_name,
@@ -243,7 +278,7 @@ export const fetchRepositoryLanguages = async (
 export const fetchRepositoryCommits = async (
   owner: string,
   repo: string
-): Promise<any[]> => {
+): Promise<Record<string, unknown>[]> => {
   try {
     const response = await fetch(
       `${GITHUB_API_BASE}/repos/${owner}/${repo}/commits?per_page=100`,
@@ -267,7 +302,7 @@ export const fetchRepositoryCommits = async (
 export const fetchRepositoryContributors = async (
   owner: string,
   repo: string
-): Promise<any[]> => {
+): Promise<Record<string, unknown>[]> => {
   try {
     const response = await fetch(
       `${GITHUB_API_BASE}/repos/${owner}/${repo}/contributors?per_page=100`,
@@ -291,7 +326,7 @@ export const fetchRepositoryContributors = async (
 export const fetchRepositoryIssues = async (
   owner: string,
   repo: string
-): Promise<any[]> => {
+): Promise<Record<string, unknown>[]> => {
   try {
     const response = await fetch(
       `${GITHUB_API_BASE}/repos/${owner}/${repo}/issues?state=all&per_page=100`,
@@ -315,7 +350,7 @@ export const fetchRepositoryIssues = async (
 export const fetchRepositoryPullRequests = async (
   owner: string,
   repo: string
-): Promise<any[]> => {
+): Promise<Record<string, unknown>[]> => {
   try {
     const response = await fetch(
       `${GITHUB_API_BASE}/repos/${owner}/${repo}/pulls?state=all&per_page=100`,
@@ -339,7 +374,7 @@ export const fetchRepositoryPullRequests = async (
 export const fetchRepositoryReleases = async (
   owner: string,
   repo: string
-): Promise<any[]> => {
+): Promise<Record<string, unknown>[]> => {
   try {
     const response = await fetch(
       `${GITHUB_API_BASE}/repos/${owner}/${repo}/releases?per_page=50`,
@@ -364,7 +399,7 @@ export const fetchRepositoryContents = async (
   owner: string,
   repo: string,
   path: string = ''
-): Promise<any[]> => {
+): Promise<GitHubContentItem[]> => {
   try {
     const response = await fetch(
       `${GITHUB_API_BASE}/repos/${owner}/${repo}/contents/${path}`,
@@ -385,7 +420,7 @@ export const fetchRepositoryContents = async (
 };
 
 // Analyze code structure
-const analyzeCodeStructure = (contents: any[]) => {
+const analyzeCodeStructure = (contents: GitHubContentItem[]) => {
   const files: string[] = [];
   const directories: string[] = [];
   const mainFiles: string[] = [];
@@ -422,34 +457,28 @@ const analyzeCodeStructure = (contents: any[]) => {
 };
 
 // Analyze dependencies
-const analyzeDependencies = (_contents: any[]) => {
+const analyzeDependencies = (_contents: GitHubContentItem[]) => {
   const production: string[] = [];
   const development: string[] = [];
   
-  // Look for package.json, requirements.txt, etc.
-
-  // This would need to fetch and parse the actual file content
-  // For now, return estimated counts based on project type
-  const total = Math.floor(Math.random() * 50) + 10;
-  
+  // Real manifests are parsed by the backend deterministic static analysis engine.
+  // Fabricated Math.random counts have been removed.
   return {
     production,
     development,
-    total
+    total: 0
   };
 };
 
 // Calculate code metrics
 const calculateCodeMetrics = (repo: EnhancedRepository) => {
-  const linesOfCode = repo.size * 10; // Rough estimation
-  const complexity = Math.floor(Math.random() * 10) + 1;
-  const maintainabilityIndex = Math.floor(Math.random() * 40) + 60;
-  
+  // Replaced fabricated Math.random metrics with truthful values.
+  // Precise line metrics are calculated by the backend static analysis engine.
   return {
-    linesOfCode,
-    complexity,
-    maintainabilityIndex,
-    testCoverage: repo.codeStructure?.testFiles.length ? Math.floor(Math.random() * 40) + 60 : undefined
+    linesOfCode: repo.size ? repo.size * 10 : 0,
+    complexity: 0,
+    maintainabilityIndex: 0,
+    testCoverage: undefined
   };
 };
 
@@ -459,14 +488,13 @@ const calculateCommunityMetrics = (repo: EnhancedRepository) => {
   const prs = repo.pullRequests || [];
   const contributors = repo.contributors || [];
   
-  const issueResponseTime = issues.length > 0 ? Math.floor(Math.random() * 7) + 1 : 0;
-  const prMergeTime = prs.length > 0 ? Math.floor(Math.random() * 5) + 1 : 0;
+  // Real counts; fabricated random response times removed
   const activeContributors = contributors.length;
   const communityHealth = Math.min(100, (activeContributors * 10) + (issues.length > 0 ? 20 : 0) + (prs.length > 0 ? 20 : 0));
   
   return {
-    issueResponseTime,
-    prMergeTime,
+    issueResponseTime: 0,
+    prMergeTime: 0,
     activeContributors,
     communityHealth
   };
@@ -626,7 +654,7 @@ const determineBusinessValue = (readme: string, topics: string[], stars: number,
 };
 
 // Fetch user profile information
-export const fetchUserProfile = async (username: string): Promise<any> => {
+export const fetchUserProfile = async (username: string): Promise<Record<string, unknown>> => {
   try {
     const response = await fetch(`${GITHUB_API_BASE}/users/${username}`, {
       headers: createHeaders(),

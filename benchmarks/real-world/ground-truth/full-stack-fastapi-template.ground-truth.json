@@ -1,0 +1,56 @@
+{
+  "repository": "fastapi/full-stack-fastapi-template",
+  "commitSha": "c2a128a5298df9f0a86732a056139196b57d8942",
+  "expectedPrimaryLanguage": "TypeScript",
+  "expectedSecondaryLanguages": ["Python"],
+  "expectedPackageManagers": ["uv", "npm/bun"],
+  "expectedManifests": ["backend/pyproject.toml", "frontend/package.json", "package.json", "packages/react-email/package.json", "pyproject.toml"],
+  "expectedFrameworks": ["FastAPI", "React", "Vite", "Tailwind CSS"],
+  "expectedTestFrameworks": ["Pytest", "Playwright"],
+  "expectedMajorDependencies": ["fastapi", "sqlmodel", "alembic", "pydantic", "psycopg", "pyjwt", "react", "@tanstack/react-router", "@tanstack/react-query", "axios", "vite"],
+  "expectedEntryPoints": ["backend/app/main.py", "backend/app/api/main.py", "frontend/src/main.tsx"],
+  "expectedRoutes": [
+    { "method": "GET", "path": "/", "sourceFile": "backend/app/api/routes/items.py", "line": 13 },
+    { "method": "GET", "path": "/{id}", "sourceFile": "backend/app/api/routes/items.py", "line": 48 },
+    { "method": "POST", "path": "/", "sourceFile": "backend/app/api/routes/items.py", "line": 61 },
+    { "method": "PUT", "path": "/{id}", "sourceFile": "backend/app/api/routes/items.py", "line": 75 },
+    { "method": "DELETE", "path": "/{id}", "sourceFile": "backend/app/api/routes/items.py", "line": 99 },
+    { "method": "POST", "path": "/login/access-token", "sourceFile": "backend/app/api/routes/login.py", "line": 23 },
+    { "method": "POST", "path": "/login/test-token", "sourceFile": "backend/app/api/routes/login.py", "line": 45 },
+    { "method": "GET", "path": "/health-check/", "sourceFile": "backend/app/api/routes/utils.py", "line": 29 }
+  ],
+  "expectedModuleBoundaries": ["backend", "frontend", "packages", ".github"],
+  "expectedConfigFiles": ["backend/Dockerfile", "frontend/Dockerfile.playwright", "backend/pyproject.toml", "frontend/package.json"],
+  "establishedFacts": [
+    {
+      "category": "backend_framework",
+      "expectedValue": "FastAPI backend assembled in backend/app/main.py with CORSMiddleware and api_router mounted at settings.API_V1_STR",
+      "sourceFile": "backend/app/main.py",
+      "lineRange": "21-36",
+      "verificationNote": "Observed FastAPI instantiation, CORS middleware, and include_router call"
+    },
+    {
+      "category": "database_orm",
+      "expectedValue": "SQLModel ORM with PostgreSQL (psycopg binary) and Alembic migrations declared in backend/pyproject.toml and UserBase/UserCreate models in backend/app/models.py",
+      "sourceFile": "backend/pyproject.toml",
+      "lineRange": "13-16",
+      "verificationNote": "alembic, psycopg[binary], sqlmodel dependencies in PEP 621 project table"
+    },
+    {
+      "category": "frontend_stack",
+      "expectedValue": "React 19 + TanStack Router + TanStack Query + Axios + Tailwind CSS + Vite + Playwright E2E",
+      "sourceFile": "frontend/package.json",
+      "lineRange": "7-64",
+      "verificationNote": "Exact packages in frontend/package.json and imports in frontend/src/main.tsx"
+    }
+  ],
+  "stronglySupportedArchitecture": [
+    {
+      "interpretation": "Polyglot full-stack monorepo pairing a PEP 621 FastAPI/SQLModel Python service in backend/ with an OpenAPI-client-driven React/Vite SPA in frontend/",
+      "supportingFiles": ["backend/pyproject.toml", "backend/app/main.py", "frontend/package.json", "frontend/src/main.tsx"]
+    }
+  ],
+  "unverifiedOrAbsent": [
+    "No GraphQL resolvers, Express server, or Kubernetes Helm chart exists in this template."
+  ]
+}

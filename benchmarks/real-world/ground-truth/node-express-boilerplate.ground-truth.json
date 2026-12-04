@@ -1,0 +1,61 @@
+{
+  "repository": "hagopj13/node-express-boilerplate",
+  "commitSha": "179ae84efec61b14206d0305d941daed6c6d07f9",
+  "expectedPrimaryLanguage": "JavaScript",
+  "expectedSecondaryLanguages": [],
+  "expectedPackageManagers": ["yarn"],
+  "expectedManifests": ["package.json"],
+  "expectedFrameworks": ["Express", "Mongoose (MongoDB)"],
+  "expectedTestFrameworks": ["Jest"],
+  "expectedMajorDependencies": ["express", "mongoose", "passport", "passport-jwt", "joi", "helmet", "cors", "winston", "jest", "supertest"],
+  "expectedEntryPoints": ["src/index.js", "src/app.js", "bin/createNodejsApp.js"],
+  "expectedRoutes": [
+    { "method": "POST", "path": "/register", "sourceFile": "src/routes/v1/auth.route.js", "line": 9 },
+    { "method": "POST", "path": "/login", "sourceFile": "src/routes/v1/auth.route.js", "line": 10 },
+    { "method": "POST", "path": "/logout", "sourceFile": "src/routes/v1/auth.route.js", "line": 11 },
+    { "method": "POST", "path": "/refresh-tokens", "sourceFile": "src/routes/v1/auth.route.js", "line": 12 },
+    { "method": "POST", "path": "/forgot-password", "sourceFile": "src/routes/v1/auth.route.js", "line": 13 },
+    { "method": "POST", "path": "/reset-password", "sourceFile": "src/routes/v1/auth.route.js", "line": 14 },
+    { "method": "POST", "path": "/send-verification-email", "sourceFile": "src/routes/v1/auth.route.js", "line": 15 },
+    { "method": "POST", "path": "/verify-email", "sourceFile": "src/routes/v1/auth.route.js", "line": 16 },
+    { "method": "POST", "path": "/", "sourceFile": "src/routes/v1/user.route.js", "line": 11 },
+    { "method": "GET", "path": "/", "sourceFile": "src/routes/v1/user.route.js", "line": 12 },
+    { "method": "GET", "path": "/:userId", "sourceFile": "src/routes/v1/user.route.js", "line": 16 },
+    { "method": "PATCH", "path": "/:userId", "sourceFile": "src/routes/v1/user.route.js", "line": 17 },
+    { "method": "DELETE", "path": "/:userId", "sourceFile": "src/routes/v1/user.route.js", "line": 18 }
+  ],
+  "expectedModuleBoundaries": ["src", "bin", "tests"],
+  "expectedConfigFiles": ["docker-compose.yml", "Dockerfile", "docker-compose.dev.yml", "docker-compose.prod.yml", "docker-compose.test.yml"],
+  "establishedFacts": [
+    {
+      "category": "database_startup",
+      "expectedValue": "Connects to MongoDB via mongoose.connect before calling app.listen(config.port)",
+      "sourceFile": "src/index.js",
+      "lineRange": "7-12",
+      "verificationNote": "Direct bootstrap flow in src/index.js"
+    },
+    {
+      "category": "middleware_stack",
+      "expectedValue": "Express app mounts helmet, express.json, xss-clean, express-mongo-sanitize, compression, cors, passport JWT strategy, and /v1 routes",
+      "sourceFile": "src/app.js",
+      "lineRange": "25-54",
+      "verificationNote": "Observed middleware sequence in src/app.js"
+    },
+    {
+      "category": "routes",
+      "expectedValue": "v1 router mounts /auth and /users always and /docs only when config.env === development",
+      "sourceFile": "src/routes/v1/index.js",
+      "lineRange": "9-37",
+      "verificationNote": "defaultRoutes vs devRoutes conditional mounting"
+    }
+  ],
+  "stronglySupportedArchitecture": [
+    {
+      "interpretation": "Layered REST API separating routes -> validations -> middlewares -> controllers -> services -> Mongoose models",
+      "supportingFiles": ["src/app.js", "src/routes/v1/index.js", "src/routes/v1/auth.route.js", "src/routes/v1/user.route.js"]
+    }
+  ],
+  "unverifiedOrAbsent": [
+    "No PostgreSQL, Prisma ORM, GraphQL, or Redis/BullMQ queue worker configuration exists."
+  ]
+}

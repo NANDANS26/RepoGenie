@@ -3,10 +3,10 @@ import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
 
 export interface Repository {
-  has_wiki: any
-  archived: any
+  has_wiki?: boolean
+  archived?: boolean
   pushed_at: string | number | Date
-  watchers_count: any
+  watchers_count?: number
   id: number
   name: string
   full_name: string
@@ -46,7 +46,7 @@ export interface AIContent {
   marketPotential?: string
   technicalComplexity?: string
   adoptionReadiness?: string
-  customSections?: Record<string, any>
+  customSections?: Record<string, string>
 }
 
 export interface CustomSection {
@@ -111,6 +111,21 @@ export interface AIInsights {
   strategicPriorities: string[]
 }
 
+export type EnhancedRepositoryData = Repository & {
+  codeMetrics?: {
+    linesOfCode: number;
+    complexity: number;
+    maintainabilityIndex: number;
+    testCoverage?: number;
+  };
+  communityMetrics?: {
+    issueResponseTime: number;
+    prMergeTime: number;
+    activeContributors: number;
+    communityHealth: number;
+  };
+};
+
 interface AppState {
   // User data
   githubUsername: string
@@ -163,8 +178,8 @@ interface AppState {
   saveCurrentTemplate: (name: string) => void
 
   // Enhanced repository data
-  enhancedRepositoryData: Record<string, any>
-  setEnhancedRepositoryData: (repoId: string, data: any) => void
+  enhancedRepositoryData: Record<string, EnhancedRepositoryData>
+  setEnhancedRepositoryData: (repoId: string, data: EnhancedRepositoryData) => void
 
   // Reset store
   reset: () => void

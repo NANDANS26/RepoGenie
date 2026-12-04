@@ -1,5 +1,28 @@
+# Environment and secrets (server-side only, never commit real credentials)
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+!.env.example
+
+# Sensitive keys and credentials
+*.pem
+*.key
+*.p12
+*.crt
+id_rsa
+id_rsa.pub
+
+# Dependencies
+node_modules/
+
+# Production build outputs
+dist/
+dist-ssr/
+
 # Logs
-logs
+logs/
 *.log
 npm-debug.log*
 yarn-debug.log*
@@ -7,16 +30,20 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
-*.local
+# Test and coverage
+coverage/
+.cache/
+.repogenie_cache/
+.repogenie_benchmark_cache/
+benchmarks/real-world/repositories/
 
-# Editor directories and files
+# Local configuration and editor files
+*.local
 .vscode/*
 !.vscode/extensions.json
-.idea
+.idea/
 .DS_Store
+Thumbs.db
 *.suo
 *.ntvs*
 *.njsproj

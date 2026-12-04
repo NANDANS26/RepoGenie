@@ -1,0 +1,1343 @@
+{
+  "summary": {
+    "generatedAt": "2026-12-04T06:08:07.052Z",
+    "repositoriesEvaluated": 12,
+    "primaryLanguageAccuracy": 1,
+    "primaryLanguageCorrectCount": 12,
+    "manifests": {
+      "macro": {
+        "precision": 0.8704,
+        "recall": 1,
+        "f1": 0.8917
+      },
+      "micro": {
+        "precision": 0.6552,
+        "recall": 1,
+        "f1": 0.7917
+      }
+    },
+    "frameworks": {
+      "macro": {
+        "precision": 0.8792,
+        "recall": 1,
+        "f1": 0.8955
+      },
+      "micro": {
+        "precision": 0.7857,
+        "recall": 1,
+        "f1": 0.88
+      }
+    },
+    "dependencies": {
+      "macroRecall": 1,
+      "micro": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      }
+    },
+    "routesOnHttpRepos": {
+      "repoCount": 4,
+      "macro": {
+        "precision": 0.499,
+        "recall": 1,
+        "f1": 0.6145
+      },
+      "micro": {
+        "precision": 0.3776,
+        "recall": 1,
+        "f1": 0.5481
+      }
+    },
+    "zeroRouteReposCount": 8,
+    "avgCitationValidityRate": 1
+  },
+  "repositories": [
+    {
+      "id": "zustand",
+      "repoFullName": "pmndrs/zustand",
+      "commitSha": "e76346b36c1e29e4de747996748fda3b22cda6d9",
+      "totalFiles": 101,
+      "selectedFiles": 60,
+      "isPartialScan": true,
+      "timingsMs": {
+        "snapshotLoadMs": 34.96,
+        "staticAnalysisMs": 8.11,
+        "evidenceExtractionMs": 13.18
+      },
+      "primaryLanguage": {
+        "expected": "TypeScript",
+        "detected": "TypeScript",
+        "rawLanguageMap": {
+          "YAML": 190394,
+          "Markdown": 24140,
+          "JavaScript": 22444,
+          "HTML": 1236,
+          "JSON": 9766,
+          "CSS": 6450,
+          "TypeScript": 327101
+        },
+        "exactMatch": true
+      },
+      "manifests": {
+        "expected": [
+          "package.json"
+        ],
+        "detected": [
+          "package.json",
+          "examples/demo/package.json",
+          "examples/starter/package.json"
+        ],
+        "missing": [],
+        "precision": 0.3333,
+        "recall": 1,
+        "f1": 0.5
+      },
+      "frameworks": {
+        "expected": [
+          "React"
+        ],
+        "detected": [
+          "React"
+        ],
+        "missing": [],
+        "falsePositives": [],
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "dependencies": {
+        "expectedMajorCount": 7,
+        "matchedMajorCount": 7,
+        "missingMajor": [],
+        "totalUniqueDetected": 53,
+        "recall": 1
+      },
+      "routes": {
+        "expectedCount": 0,
+        "detectedCount": 0,
+        "matchedSampleCount": 0,
+        "sampleDetectedRoutes": [],
+        "expectedSample": [],
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "testing": {
+        "expected": [
+          "Vitest"
+        ],
+        "detected": [
+          "@testing-library/react",
+          "vitest"
+        ]
+      },
+      "architecture": {
+        "expectedBoundaries": [
+          "src",
+          "tests",
+          "examples",
+          "docs"
+        ],
+        "detectedBoundaries": [
+          ".github",
+          "docs",
+          "examples",
+          "src",
+          "tests"
+        ]
+      },
+      "evidence": {
+        "totalRecords": 104,
+        "totalChunks": 293,
+        "citationValidityRate": 1,
+        "citationRejectedCount": 0
+      }
+    },
+    {
+      "id": "node-express-boilerplate",
+      "repoFullName": "hagopj13/node-express-boilerplate",
+      "commitSha": "179ae84efec61b14206d0305d941daed6c6d07f9",
+      "totalFiles": 78,
+      "selectedFiles": 60,
+      "isPartialScan": true,
+      "timingsMs": {
+        "snapshotLoadMs": 12.78,
+        "staticAnalysisMs": 2.65,
+        "evidenceExtractionMs": 3.66
+      },
+      "primaryLanguage": {
+        "expected": "JavaScript",
+        "detected": "JavaScript",
+        "rawLanguageMap": {
+          "JSON": 3555,
+          "YAML": 3302,
+          "JavaScript": 116913,
+          "Markdown": 25465
+        },
+        "exactMatch": true
+      },
+      "manifests": {
+        "expected": [
+          "package.json"
+        ],
+        "detected": [
+          "package.json"
+        ],
+        "missing": [],
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "frameworks": {
+        "expected": [
+          "Express",
+          "Mongoose (MongoDB)"
+        ],
+        "detected": [
+          "Express",
+          "Mongoose (MongoDB)"
+        ],
+        "missing": [],
+        "falsePositives": [],
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "dependencies": {
+        "expectedMajorCount": 10,
+        "matchedMajorCount": 10,
+        "missingMajor": [],
+        "totalUniqueDetected": 40,
+        "recall": 1
+      },
+      "routes": {
+        "expectedCount": 13,
+        "detectedCount": 13,
+        "matchedSampleCount": 13,
+        "sampleDetectedRoutes": [
+          "POST /register",
+          "POST /login",
+          "POST /logout",
+          "POST /refresh-tokens",
+          "POST /forgot-password",
+          "POST /reset-password",
+          "POST /send-verification-email",
+          "POST /verify-email",
+          "POST /",
+          "GET /",
+          "GET /:userId",
+          "PATCH /:userId"
+        ],
+        "expectedSample": [
+          "POST /register",
+          "POST /login",
+          "POST /logout",
+          "POST /refresh-tokens",
+          "POST /forgot-password",
+          "POST /reset-password",
+          "POST /send-verification-email",
+          "POST /verify-email",
+          "POST /",
+          "GET /",
+          "GET /:userId",
+          "PATCH /:userId"
+        ],
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "testing": {
+        "expected": [
+          "Jest"
+        ],
+        "detected": [
+          "jest",
+          "supertest"
+        ]
+      },
+      "architecture": {
+        "expectedBoundaries": [
+          "src",
+          "bin",
+          "tests"
+        ],
+        "detectedBoundaries": [
+          ".husky",
+          "bin",
+          "src",
+          "tests"
+        ]
+      },
+      "evidence": {
+        "totalRecords": 97,
+        "totalChunks": 100,
+        "citationValidityRate": 1,
+        "citationRejectedCount": 0
+      }
+    },
+    {
+      "id": "full-stack-fastapi-template",
+      "repoFullName": "fastapi/full-stack-fastapi-template",
+      "commitSha": "c2a128a5298df9f0a86732a056139196b57d8942",
+      "totalFiles": 253,
+      "selectedFiles": 60,
+      "isPartialScan": true,
+      "timingsMs": {
+        "snapshotLoadMs": 38.63,
+        "staticAnalysisMs": 4.13,
+        "evidenceExtractionMs": 3.55
+      },
+      "primaryLanguage": {
+        "expected": "TypeScript",
+        "detected": "TypeScript",
+        "rawLanguageMap": {
+          "JSON": 7850,
+          "Markdown": 178738,
+          "YAML": 39236,
+          "Python": 93881,
+          "HTML": 21300,
+          "Shell": 1609,
+          "TypeScript": 329305,
+          "CSS": 4311
+        },
+        "exactMatch": true
+      },
+      "manifests": {
+        "expected": [
+          "backend/pyproject.toml",
+          "frontend/package.json",
+          "package.json",
+          "packages/react-email/package.json",
+          "pyproject.toml"
+        ],
+        "detected": [
+          "package.json",
+          "pyproject.toml",
+          "backend/pyproject.toml",
+          "frontend/package.json",
+          "packages/react-email/package.json"
+        ],
+        "missing": [],
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "frameworks": {
+        "expected": [
+          "FastAPI",
+          "React",
+          "Vite",
+          "Tailwind CSS"
+        ],
+        "detected": [
+          "React",
+          "Vite",
+          "Tailwind CSS",
+          "FastAPI",
+          "SQLModel"
+        ],
+        "missing": [],
+        "falsePositives": [
+          "SQLModel"
+        ],
+        "precision": 0.8,
+        "recall": 1,
+        "f1": 0.8889
+      },
+      "dependencies": {
+        "expectedMajorCount": 11,
+        "matchedMajorCount": 11,
+        "missingMajor": [],
+        "totalUniqueDetected": 72,
+        "recall": 1
+      },
+      "routes": {
+        "expectedCount": 8,
+        "detectedCount": 23,
+        "matchedSampleCount": 8,
+        "sampleDetectedRoutes": [
+          "GET /",
+          "GET /{id}",
+          "POST /",
+          "PUT /{id}",
+          "DELETE /{id}",
+          "POST /login/access-token",
+          "POST /login/test-token",
+          "POST /password-recovery/{email}",
+          "POST /reset-password/",
+          "POST /password-recovery-html-content/{email}",
+          "POST /users/",
+          "GET /"
+        ],
+        "expectedSample": [
+          "GET /",
+          "GET /{id}",
+          "POST /",
+          "PUT /{id}",
+          "DELETE /{id}",
+          "POST /login/access-token",
+          "POST /login/test-token",
+          "GET /health-check/"
+        ],
+        "precision": 0.3478,
+        "recall": 1,
+        "f1": 0.5161
+      },
+      "testing": {
+        "expected": [
+          "Pytest",
+          "Playwright"
+        ],
+        "detected": [
+          "pytest",
+          "@playwright/test"
+        ]
+      },
+      "architecture": {
+        "expectedBoundaries": [
+          "backend",
+          "frontend",
+          "packages",
+          ".github"
+        ],
+        "detectedBoundaries": [
+          ".agents",
+          ".claude",
+          ".github",
+          ".vscode",
+          "backend",
+          "frontend",
+          "hooks",
+          "img",
+          "packages",
+          "packages/react-email",
+          "scripts"
+        ]
+      },
+      "evidence": {
+        "totalRecords": 157,
+        "totalChunks": 81,
+        "citationValidityRate": 1,
+        "citationRejectedCount": 0
+      }
+    },
+    {
+      "id": "micrograd",
+      "repoFullName": "karpathy/micrograd",
+      "commitSha": "7bc720e951fe422b8f8814aa5aa1b64121d26b4c",
+      "totalFiles": 13,
+      "selectedFiles": 10,
+      "isPartialScan": true,
+      "timingsMs": {
+        "snapshotLoadMs": 2.65,
+        "staticAnalysisMs": 0.53,
+        "evidenceExtractionMs": 2.66
+      },
+      "primaryLanguage": {
+        "expected": "Python",
+        "detected": "Python",
+        "rawLanguageMap": {
+          "Jupyter Notebook": 60962,
+          "Python": 6773,
+          "Markdown": 3082
+        },
+        "exactMatch": true
+      },
+      "manifests": {
+        "expected": [
+          "setup.py"
+        ],
+        "detected": [
+          "setup.py"
+        ],
+        "missing": [],
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "frameworks": {
+        "expected": [],
+        "detected": [],
+        "missing": [],
+        "falsePositives": [],
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "dependencies": {
+        "expectedMajorCount": 1,
+        "matchedMajorCount": 1,
+        "missingMajor": [],
+        "totalUniqueDetected": 1,
+        "recall": 1
+      },
+      "routes": {
+        "expectedCount": 0,
+        "detectedCount": 0,
+        "matchedSampleCount": 0,
+        "sampleDetectedRoutes": [],
+        "expectedSample": [],
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "testing": {
+        "expected": [
+          "Pytest"
+        ],
+        "detected": []
+      },
+      "architecture": {
+        "expectedBoundaries": [
+          "micrograd",
+          "test"
+        ],
+        "detectedBoundaries": [
+          "micrograd",
+          "test"
+        ]
+      },
+      "evidence": {
+        "totalRecords": 6,
+        "totalChunks": 42,
+        "citationValidityRate": 1,
+        "citationRejectedCount": 0
+      }
+    },
+    {
+      "id": "spring-petclinic",
+      "repoFullName": "spring-projects/spring-petclinic",
+      "commitSha": "1a87d2987d2cb7bd4247859db286b068cad1c40c",
+      "totalFiles": 134,
+      "selectedFiles": 60,
+      "isPartialScan": true,
+      "timingsMs": {
+        "snapshotLoadMs": 23.78,
+        "staticAnalysisMs": 2.97,
+        "evidenceExtractionMs": 5.42
+      },
+      "primaryLanguage": {
+        "expected": "Java",
+        "detected": "Java",
+        "rawLanguageMap": {
+          "JSON": 1955,
+          "YAML": 6192,
+          "Markdown": 10730,
+          "Java": 142520,
+          "SQL": 18779,
+          "CSS": 288786,
+          "HTML": 19747
+        },
+        "exactMatch": true
+      },
+      "manifests": {
+        "expected": [
+          "pom.xml",
+          "build.gradle"
+        ],
+        "detected": [
+          "build.gradle",
+          "pom.xml"
+        ],
+        "missing": [],
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "frameworks": {
+        "expected": [
+          "Spring Boot"
+        ],
+        "detected": [
+          "Spring Boot"
+        ],
+        "missing": [],
+        "falsePositives": [],
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "dependencies": {
+        "expectedMajorCount": 7,
+        "matchedMajorCount": 7,
+        "missingMajor": [],
+        "totalUniqueDetected": 24,
+        "recall": 1
+      },
+      "routes": {
+        "expectedCount": 8,
+        "detectedCount": 17,
+        "matchedSampleCount": 8,
+        "sampleDetectedRoutes": [
+          "GET /owners/new",
+          "POST /owners/new",
+          "GET /owners/find",
+          "GET /owners",
+          "GET /owners/{ownerId}/edit",
+          "POST /owners/{ownerId}/edit",
+          "GET /owners/{ownerId}",
+          "GET /owners/{ownerId}/pets/new",
+          "POST /owners/{ownerId}/pets/new",
+          "GET /owners/{ownerId}/pets/{petId}/edit",
+          "POST /owners/{ownerId}/pets/{petId}/edit",
+          "GET /owners/{ownerId}/pets/{petId}/visits/new"
+        ],
+        "expectedSample": [
+          "GET /owners/new",
+          "POST /owners/new",
+          "GET /owners/find",
+          "GET /owners",
+          "GET /owners/{ownerId}",
+          "GET /",
+          "GET /oups",
+          "GET /vets.html"
+        ],
+        "precision": 0.4706,
+        "recall": 1,
+        "f1": 0.64
+      },
+      "testing": {
+        "expected": [
+          "JUnit"
+        ],
+        "detected": []
+      },
+      "architecture": {
+        "expectedBoundaries": [
+          "src",
+          ".github",
+          ".mvn",
+          "gradle"
+        ],
+        "detectedBoundaries": [
+          ".devcontainer",
+          ".github",
+          ".mvn",
+          "gradle",
+          "k8s",
+          "src"
+        ]
+      },
+      "evidence": {
+        "totalRecords": 122,
+        "totalChunks": 99,
+        "citationValidityRate": 1,
+        "citationRejectedCount": 0
+      }
+    },
+    {
+      "id": "gotify-server",
+      "repoFullName": "gotify/server",
+      "commitSha": "c5fe72c7e2f955a5b4920aa75a312f675db6a150",
+      "totalFiles": 284,
+      "selectedFiles": 60,
+      "isPartialScan": true,
+      "timingsMs": {
+        "snapshotLoadMs": 39.25,
+        "staticAnalysisMs": 3.94,
+        "evidenceExtractionMs": 7.79
+      },
+      "primaryLanguage": {
+        "expected": "Go",
+        "detected": "Go",
+        "rawLanguageMap": {
+          "YAML": 11056,
+          "Markdown": 15789,
+          "Go": 580980,
+          "HTML": 3518,
+          "JSON": 105123,
+          "JavaScript": 414,
+          "TypeScript": 245394
+        },
+        "exactMatch": true
+      },
+      "manifests": {
+        "expected": [
+          "go.mod",
+          "ui/package.json"
+        ],
+        "detected": [
+          "go.mod",
+          "ui/package.json"
+        ],
+        "missing": [],
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "frameworks": {
+        "expected": [
+          "Gin",
+          "React",
+          "Vite"
+        ],
+        "detected": [
+          "React",
+          "Vite",
+          "Gin",
+          "GORM"
+        ],
+        "missing": [],
+        "falsePositives": [
+          "GORM"
+        ],
+        "precision": 0.75,
+        "recall": 1,
+        "f1": 0.8571
+      },
+      "dependencies": {
+        "expectedMajorCount": 8,
+        "matchedMajorCount": 8,
+        "missingMajor": [],
+        "totalUniqueDetected": 127,
+        "recall": 1
+      },
+      "routes": {
+        "expectedCount": 8,
+        "detectedCount": 45,
+        "matchedSampleCount": 8,
+        "sampleDetectedRoutes": [
+          "GET /login",
+          "GET /callback",
+          "POST /external/authorize",
+          "POST /external/token",
+          "GET /elevate",
+          "POST /elevate",
+          "GET /swagger",
+          "GET /docs",
+          "GET /plugin",
+          "GET /:id/config",
+          "POST /:id/config",
+          "GET /:id/display"
+        ],
+        "expectedSample": [
+          "GET /swagger",
+          "GET /docs",
+          "GET /plugin",
+          "POST /auth/local/login",
+          "POST /message",
+          "GET /stream",
+          "POST /auth/logout",
+          "DELETE /application/:id"
+        ],
+        "precision": 0.1778,
+        "recall": 1,
+        "f1": 0.3019
+      },
+      "testing": {
+        "expected": [
+          "Go testing / Testify",
+          "Vitest"
+        ],
+        "detected": [
+          "github.com/stretchr/testify",
+          "vitest"
+        ]
+      },
+      "architecture": {
+        "expectedBoundaries": [
+          "api",
+          "auth",
+          "config",
+          "database",
+          "model",
+          "plugin",
+          "router",
+          "ui"
+        ],
+        "detectedBoundaries": [
+          ".github",
+          "api",
+          "auth",
+          "config",
+          "database",
+          "decaymap",
+          "docker",
+          "docs",
+          "error",
+          "fracdex",
+          "mode",
+          "model",
+          "plugin",
+          "router",
+          "runner",
+          "test",
+          "ui"
+        ]
+      },
+      "evidence": {
+        "totalRecords": 219,
+        "totalChunks": 136,
+        "citationValidityRate": 1,
+        "citationRejectedCount": 0
+      }
+    },
+    {
+      "id": "hyperfine",
+      "repoFullName": "sharkdp/hyperfine",
+      "commitSha": "c5161524980522320c7d3425e714cc0965a869a5",
+      "totalFiles": 75,
+      "selectedFiles": 60,
+      "isPartialScan": true,
+      "timingsMs": {
+        "snapshotLoadMs": 13.73,
+        "staticAnalysisMs": 3.18,
+        "evidenceExtractionMs": 6.42
+      },
+      "primaryLanguage": {
+        "expected": "Rust",
+        "detected": "Rust",
+        "rawLanguageMap": {
+          "YAML": 15995,
+          "Rust": 298876,
+          "Markdown": 41692,
+          "Python": 21631
+        },
+        "exactMatch": true
+      },
+      "manifests": {
+        "expected": [
+          "Cargo.toml",
+          "pyproject.toml"
+        ],
+        "detected": [
+          "Cargo.toml",
+          "pyproject.toml"
+        ],
+        "missing": [],
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "frameworks": {
+        "expected": [],
+        "detected": [],
+        "missing": [],
+        "falsePositives": [],
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "dependencies": {
+        "expectedMajorCount": 9,
+        "matchedMajorCount": 9,
+        "missingMajor": [],
+        "totalUniqueDetected": 31,
+        "recall": 1
+      },
+      "routes": {
+        "expectedCount": 0,
+        "detectedCount": 0,
+        "matchedSampleCount": 0,
+        "sampleDetectedRoutes": [],
+        "expectedSample": [],
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "testing": {
+        "expected": [
+          "cargo test"
+        ],
+        "detected": []
+      },
+      "architecture": {
+        "expectedBoundaries": [
+          "src",
+          "scripts",
+          "tests",
+          ".github"
+        ],
+        "detectedBoundaries": [
+          ".github",
+          "doc",
+          "scripts",
+          "src",
+          "tests"
+        ]
+      },
+      "evidence": {
+        "totalRecords": 79,
+        "totalChunks": 204,
+        "citationValidityRate": 1,
+        "citationRejectedCount": 0
+      }
+    },
+    {
+      "id": "commander-js",
+      "repoFullName": "tj/commander.js",
+      "commitSha": "a5a7dc084d4d2b7932e85ca049c5204e50a2c721",
+      "totalFiles": 220,
+      "selectedFiles": 60,
+      "isPartialScan": true,
+      "timingsMs": {
+        "snapshotLoadMs": 33.31,
+        "staticAnalysisMs": 3.93,
+        "evidenceExtractionMs": 5.86
+      },
+      "primaryLanguage": {
+        "expected": "JavaScript",
+        "detected": "JavaScript",
+        "rawLanguageMap": {
+          "YAML": 2746,
+          "Markdown": 181775,
+          "JavaScript": 643652,
+          "JSON": 104138,
+          "TypeScript": 60128
+        },
+        "exactMatch": true
+      },
+      "manifests": {
+        "expected": [
+          "package.json"
+        ],
+        "detected": [
+          "package.json"
+        ],
+        "missing": [],
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "frameworks": {
+        "expected": [],
+        "detected": [],
+        "missing": [],
+        "falsePositives": [],
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "dependencies": {
+        "expectedMajorCount": 4,
+        "matchedMajorCount": 4,
+        "missingMajor": [],
+        "totalUniqueDetected": 10,
+        "recall": 1
+      },
+      "routes": {
+        "expectedCount": 0,
+        "detectedCount": 0,
+        "matchedSampleCount": 0,
+        "sampleDetectedRoutes": [],
+        "expectedSample": [],
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "testing": {
+        "expected": [
+          "node:test"
+        ],
+        "detected": []
+      },
+      "architecture": {
+        "expectedBoundaries": [
+          "lib",
+          "typings",
+          "tests",
+          ".github"
+        ],
+        "detectedBoundaries": [
+          ".github",
+          "docs",
+          "examples",
+          "lib",
+          "tests",
+          "typings"
+        ]
+      },
+      "evidence": {
+        "totalRecords": 29,
+        "totalChunks": 207,
+        "citationValidityRate": 1,
+        "citationRejectedCount": 0
+      }
+    },
+    {
+      "id": "hono",
+      "repoFullName": "honojs/hono",
+      "commitSha": "717dc17cb80bff270ddc557614fe3c3e1b916a1f",
+      "totalFiles": 589,
+      "selectedFiles": 60,
+      "isPartialScan": true,
+      "timingsMs": {
+        "snapshotLoadMs": 39.86,
+        "staticAnalysisMs": 5.45,
+        "evidenceExtractionMs": 9.22
+      },
+      "primaryLanguage": {
+        "expected": "TypeScript",
+        "detected": "TypeScript",
+        "rawLanguageMap": {
+          "YAML": 370016,
+          "Markdown": 29060,
+          "JSON": 78151,
+          "TypeScript": 3148991,
+          "HTML": 16,
+          "Shell": 1206,
+          "JavaScript": 1534
+        },
+        "exactMatch": true
+      },
+      "manifests": {
+        "expected": [
+          "package.json"
+        ],
+        "detected": [
+          "package.json",
+          "adapters/aws-lambda/package.json",
+          "adapters/bun/package.json",
+          "adapters/cloudflare-workers/package.json",
+          "adapters/deno/package.json",
+          "adapters/lambda-edge/package.json",
+          "adapters/netlify/package.json",
+          "adapters/service-worker/package.json",
+          "adapters/vercel/package.json"
+        ],
+        "missing": [],
+        "precision": 0.1111,
+        "recall": 1,
+        "f1": 0.2
+      },
+      "frameworks": {
+        "expected": [],
+        "detected": [
+          "Vite"
+        ],
+        "missing": [],
+        "falsePositives": [
+          "Vite"
+        ],
+        "precision": 0,
+        "recall": 1,
+        "f1": 0
+      },
+      "dependencies": {
+        "expectedMajorCount": 0,
+        "matchedMajorCount": 0,
+        "missingMajor": [],
+        "totalUniqueDetected": 23,
+        "recall": 1
+      },
+      "routes": {
+        "expectedCount": 0,
+        "detectedCount": 0,
+        "matchedSampleCount": 0,
+        "sampleDetectedRoutes": [],
+        "expectedSample": [],
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "testing": {
+        "expected": [
+          "Vitest"
+        ],
+        "detected": [
+          "vitest"
+        ]
+      },
+      "architecture": {
+        "expectedBoundaries": [
+          "src",
+          "adapters",
+          "runtime-tests",
+          "benchmarks",
+          "build"
+        ],
+        "detectedBoundaries": [
+          ".github",
+          ".vscode",
+          "adapters",
+          "benchmarks",
+          "build",
+          "docs",
+          "perf-measures",
+          "runtime-tests",
+          "src"
+        ]
+      },
+      "evidence": {
+        "totalRecords": 104,
+        "totalChunks": 204,
+        "citationValidityRate": 1,
+        "citationRejectedCount": 0
+      }
+    },
+    {
+      "id": "cobra",
+      "repoFullName": "spf13/cobra",
+      "commitSha": "adbc8813901bba65827259daa8e22ff94ec1f30e",
+      "totalFiles": 66,
+      "selectedFiles": 60,
+      "isPartialScan": true,
+      "timingsMs": {
+        "snapshotLoadMs": 14.51,
+        "staticAnalysisMs": 4.48,
+        "evidenceExtractionMs": 9.19
+      },
+      "primaryLanguage": {
+        "expected": "Go",
+        "detected": "Go",
+        "rawLanguageMap": {
+          "YAML": 6524,
+          "Go": 529365,
+          "Markdown": 102381
+        },
+        "exactMatch": true
+      },
+      "manifests": {
+        "expected": [
+          "go.mod"
+        ],
+        "detected": [
+          "go.mod"
+        ],
+        "missing": [],
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "frameworks": {
+        "expected": [],
+        "detected": [],
+        "missing": [],
+        "falsePositives": [],
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "dependencies": {
+        "expectedMajorCount": 4,
+        "matchedMajorCount": 4,
+        "missingMajor": [],
+        "totalUniqueDetected": 4,
+        "recall": 1
+      },
+      "routes": {
+        "expectedCount": 0,
+        "detectedCount": 0,
+        "matchedSampleCount": 0,
+        "sampleDetectedRoutes": [],
+        "expectedSample": [],
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "testing": {
+        "expected": [
+          "go test"
+        ],
+        "detected": []
+      },
+      "architecture": {
+        "expectedBoundaries": [
+          ".",
+          ".github"
+        ],
+        "detectedBoundaries": [
+          ".github",
+          "assets",
+          "doc",
+          "site"
+        ]
+      },
+      "evidence": {
+        "totalRecords": 29,
+        "totalChunks": 334,
+        "citationValidityRate": 1,
+        "citationRejectedCount": 0
+      }
+    },
+    {
+      "id": "bull",
+      "repoFullName": "OptimalBits/bull",
+      "commitSha": "73d065506931fc876c67c721bc424b2bd76b520b",
+      "totalFiles": 113,
+      "selectedFiles": 60,
+      "isPartialScan": true,
+      "timingsMs": {
+        "snapshotLoadMs": 18.44,
+        "staticAnalysisMs": 4,
+        "evidenceExtractionMs": 8.7
+      },
+      "primaryLanguage": {
+        "expected": "JavaScript",
+        "detected": "JavaScript",
+        "rawLanguageMap": {
+          "YAML": 6090,
+          "Markdown": 139317,
+          "JSON": 3611,
+          "JavaScript": 375838,
+          "TypeScript": 36714,
+          "Lua": 45376
+        },
+        "exactMatch": true
+      },
+      "manifests": {
+        "expected": [
+          "package.json"
+        ],
+        "detected": [
+          "package.json"
+        ],
+        "missing": [],
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "frameworks": {
+        "expected": [],
+        "detected": [],
+        "missing": [],
+        "falsePositives": [],
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "dependencies": {
+        "expectedMajorCount": 9,
+        "matchedMajorCount": 9,
+        "missingMajor": [],
+        "totalUniqueDetected": 37,
+        "recall": 1
+      },
+      "routes": {
+        "expectedCount": 0,
+        "detectedCount": 0,
+        "matchedSampleCount": 0,
+        "sampleDetectedRoutes": [],
+        "expectedSample": [],
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "testing": {
+        "expected": [
+          "Mocha",
+          "Chai"
+        ],
+        "detected": [
+          "chai",
+          "mocha"
+        ]
+      },
+      "architecture": {
+        "expectedBoundaries": [
+          "lib",
+          "test",
+          ".github"
+        ],
+        "detectedBoundaries": [
+          ".github",
+          "docs",
+          "lib",
+          "support",
+          "test"
+        ]
+      },
+      "evidence": {
+        "totalRecords": 70,
+        "totalChunks": 313,
+        "citationValidityRate": 1,
+        "citationRejectedCount": 0
+      }
+    },
+    {
+      "id": "express",
+      "repoFullName": "expressjs/express",
+      "commitSha": "43fca52d28a422c8be48fd489cbd4f2d6152bab6",
+      "totalFiles": 216,
+      "selectedFiles": 60,
+      "isPartialScan": true,
+      "timingsMs": {
+        "snapshotLoadMs": 27.48,
+        "staticAnalysisMs": 2.34,
+        "evidenceExtractionMs": 5.24
+      },
+      "primaryLanguage": {
+        "expected": "JavaScript",
+        "detected": "JavaScript",
+        "rawLanguageMap": {
+          "YAML": 15772,
+          "JavaScript": 586530,
+          "CSS": 644,
+          "HTML": 1056,
+          "Markdown": 137862,
+          "JSON": 2830
+        },
+        "exactMatch": true
+      },
+      "manifests": {
+        "expected": [
+          "package.json"
+        ],
+        "detected": [
+          "package.json"
+        ],
+        "missing": [],
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "frameworks": {
+        "expected": [],
+        "detected": [],
+        "missing": [],
+        "falsePositives": [],
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "dependencies": {
+        "expectedMajorCount": 10,
+        "matchedMajorCount": 10,
+        "missingMajor": [],
+        "totalUniqueDetected": 44,
+        "recall": 1
+      },
+      "routes": {
+        "expectedCount": 0,
+        "detectedCount": 0,
+        "matchedSampleCount": 0,
+        "sampleDetectedRoutes": [],
+        "expectedSample": [],
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "testing": {
+        "expected": [
+          "Mocha",
+          "Supertest"
+        ],
+        "detected": [
+          "mocha",
+          "supertest"
+        ]
+      },
+      "architecture": {
+        "expectedBoundaries": [
+          "lib",
+          "examples",
+          "test",
+          ".github"
+        ],
+        "detectedBoundaries": [
+          ".github",
+          "examples",
+          "lib",
+          "test"
+        ]
+      },
+      "evidence": {
+        "totalRecords": 62,
+        "totalChunks": 222,
+        "citationValidityRate": 1,
+        "citationRejectedCount": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "repository": "expressjs/express",
+  "commitSha": "43fca52d28a422c8be48fd489cbd4f2d6152bab6",
+  "expectedPrimaryLanguage": "JavaScript",
+  "expectedSecondaryLanguages": [],
+  "expectedPackageManagers": ["npm"],
+  "expectedManifests": ["package.json"],
+  "expectedFrameworks": [],
+  "expectedTestFrameworks": ["Mocha", "Supertest"],
+  "expectedMajorDependencies": ["router", "body-parser", "send", "serve-static", "finalhandler", "http-errors", "cookie", "qs", "mocha", "supertest"],
+  "expectedEntryPoints": ["index.js", "lib/express.js"],
+  "expectedRoutes": [],
+  "expectedModuleBoundaries": ["lib", "examples", "test", ".github"],
+  "expectedConfigFiles": ["package.json", ".github/workflows/ci.yml"],
+  "establishedFacts": [
+    {
+      "category": "entrypoint",
+      "expectedValue": "Root index.js re-exports ./lib/express without src/ directory",
+      "sourceFile": "index.js",
+      "lineRange": "11",
+      "verificationNote": "Single-line CommonJS export pointing to lib/express.js"
+    },
+    {
+      "category": "application_factory",
+      "expectedValue": "createApplication mixes EventEmitter.prototype and ./application onto request-handler callable function, delegates to router ^2.2.0",
+      "sourceFile": "lib/express.js",
+      "lineRange": "15-56",
+      "verificationNote": "express v5.3.0 factory function in lib/express.js"
+    },
+    {
+      "category": "testing",
+      "expectedValue": "Uses mocha + nyc + supertest requiring Node >= 18",
+      "sourceFile": "package.json",
+      "lineRange": "64-97",
+      "verificationNote": "No TypeScript compilation or lockfile committed in repo"
+    }
+  ],
+  "stronglySupportedArchitecture": [
+    {
+      "interpretation": "Modular CommonJS HTTP framework library separating application, request, response prototypes in lib/ from runnable example apps in examples/",
+      "supportingFiles": ["index.js", "lib/express.js", "package.json"]
+    }
+  ],
+  "unverifiedOrAbsent": [
+    "Core library itself implements routing abstractions rather than application REST API business endpoints (example endpoints live only under examples/)."
+  ]
+}

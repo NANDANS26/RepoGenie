@@ -19,7 +19,7 @@ import {
   RefreshCw,
   Eye} from 'lucide-react'
 import { useAppStore } from '../store/useAppStore'
-import { generateRepositoryInsights } from '../services/geminiApi'
+import { generateRepositoryInsights } from '../services/llmApi'
 import Button from '../components/Button'
 import LoadingSpinner from '../components/LoadingSpinner'
 
@@ -49,22 +49,22 @@ const AnalyticsPage = () => {
     setIsGeneratingInsights
   } = useAppStore()
   
-  const chartRefs = useRef<{ [key: string]: any }>({})
+  const chartRefs = useRef<{ [key: string]: { destroy?: () => void } | null | undefined }>({})
   const [activeView, setActiveView] = useState<'overview' | 'detailed' | 'insights'>('overview')
-  const [] = useState<string>('stars')
-  const [] = useState<'all' | '1y' | '6m' | '3m'>('all')
 
   useEffect(() => {
     generateInsights()
-    
+
+    const refsSnapshot = chartRefs.current
     // Cleanup charts on unmount
     return () => {
-      Object.values(chartRefs.current).forEach(chart => {
-        if (chart) {
+      Object.values(refsSnapshot).forEach(chart => {
+        if (chart && typeof chart.destroy === 'function') {
           chart.destroy()
         }
       })
     }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
   const generateInsights = async () => {
@@ -359,7 +359,7 @@ const AnalyticsPage = () => {
             ].map((view) => (
               <button
                 key={view.id}
-                onClick={() => setActiveView(view.id as any)}
+                onClick={() => setActiveView(view.id as 'overview' | 'detailed' | 'insights')}
                 className={`px-4 py-2 rounded-md text-sm font-medium transition-all duration-200 flex items-center space-x-2 ${
                   activeView === view.id
                     ? 'bg-primary-600 text-white'
@@ -546,11 +546,12 @@ const AnalyticsPage = () => {
                           tooltip: {
                             ...chartOptions.plugins.tooltip,
                             callbacks: {
-                              title: function(context: any) {
-                                return context[0].raw.label
+                              title: function(context: Array<{ raw?: unknown }>) {
+                                const raw = context[0]?.raw as { label?: string } | undefined
+                                return raw?.label || ''
                               },
-                              label: function(context: any) {
-                                return `Stars: ${context.parsed.x}, Forks: ${context.parsed.y}`
+                              label: function(context: { parsed?: { x?: number; y?: number } }) {
+                                return `Stars: ${context.parsed?.x ?? 0}, Forks: ${context.parsed?.y ?? 0}`
                               }
                             }
                           }

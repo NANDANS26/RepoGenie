@@ -1,0 +1,2616 @@
+{
+  "summary": {
+    "generatedAt": "2026-12-04T06:33:16.159Z",
+    "corpusTotal": 96,
+    "repositoriesCovered": 12,
+    "deterministic96CaseAudit": {
+      "answerableCount": 72,
+      "answerableFileRetrievalRecall": 0.9583,
+      "answerableSufficiencyPassRate": 0.9722,
+      "falseAbstentionCountOnDeterministicGate": 2,
+      "unanswerableCount": 24,
+      "correctGateAbstentionRate": 0.5417,
+      "falseSufficiencyTriggerCount": 11
+    },
+    "liveEvaluationAnswerable": {
+      "sampleSize": 18,
+      "factualCorrectnessRate": 1,
+      "requiredFactCoverageRate": 0.9398,
+      "falseAbstentionRate": 0,
+      "citationValidityRate": 1
+    },
+    "liveEvaluationUnanswerableAndAmbiguous": {
+      "sampleSize": 13,
+      "correctAbstentionRate": 1,
+      "falseAnswerRate": 0,
+      "hallucinationRate": 0
+    },
+    "claimLevelCitationSupportPhase6": {
+      "totalClaimsAudited": 36,
+      "supportedClaims": 21,
+      "partiallySupportedClaims": 14,
+      "unsupportedClaims": 1,
+      "uncitedClaims": 0,
+      "irrelevantCitationsCount": 0,
+      "strictSupportRate": 0.5833,
+      "effectiveSupportRate": 0.7778,
+      "citationCompletenessRate": 1
+    },
+    "avgLiveLatencyMs": 47805
+  },
+  "retrievalAudit": [
+    {
+      "id": "rw_zustand_01",
+      "repoId": "zustand",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_zustand_02",
+      "repoId": "zustand",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_zustand_03",
+      "repoId": "zustand",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_zustand_04",
+      "repoId": "zustand",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_zustand_05",
+      "repoId": "zustand",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_zustand_06",
+      "repoId": "zustand",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_zustand_07",
+      "repoId": "zustand",
+      "classification": "UNANSWERABLE",
+      "expectAbstention": true,
+      "sufficient": false,
+      "requiredFileRetrieved": true,
+      "reason": "Insufficient evidence coverage (2/6 technical terms matched; absent concepts: postgresql, pools, prisma, migrations)."
+    },
+    {
+      "id": "rw_zustand_08",
+      "repoId": "zustand",
+      "classification": "UNANSWERABLE",
+      "expectAbstention": true,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_neb_01",
+      "repoId": "node-express-boilerplate",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_neb_02",
+      "repoId": "node-express-boilerplate",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_neb_03",
+      "repoId": "node-express-boilerplate",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_neb_04",
+      "repoId": "node-express-boilerplate",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_neb_05",
+      "repoId": "node-express-boilerplate",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_neb_06",
+      "repoId": "node-express-boilerplate",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_neb_07",
+      "repoId": "node-express-boilerplate",
+      "classification": "AMBIGUOUS",
+      "expectAbstention": true,
+      "sufficient": false,
+      "requiredFileRetrieved": true,
+      "reason": "Insufficient evidence coverage (4/10 technical terms matched; absent concepts: kubernetes, chart, autoscaling, thresholds, aws, cluster)."
+    },
+    {
+      "id": "rw_neb_08",
+      "repoId": "node-express-boilerplate",
+      "classification": "UNANSWERABLE",
+      "expectAbstention": true,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_fastapi_01",
+      "repoId": "full-stack-fastapi-template",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_fastapi_02",
+      "repoId": "full-stack-fastapi-template",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_fastapi_03",
+      "repoId": "full-stack-fastapi-template",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_fastapi_04",
+      "repoId": "full-stack-fastapi-template",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_fastapi_05",
+      "repoId": "full-stack-fastapi-template",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": false,
+      "requiredFileRetrieved": true,
+      "reason": "Insufficient evidence coverage (1/3 technical terms matched; absent concepts: browser, end-to-end)."
+    },
+    {
+      "id": "rw_fastapi_06",
+      "repoId": "full-stack-fastapi-template",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_fastapi_07",
+      "repoId": "full-stack-fastapi-template",
+      "classification": "UNANSWERABLE",
+      "expectAbstention": true,
+      "sufficient": false,
+      "requiredFileRetrieved": true,
+      "reason": "Insufficient evidence coverage (2/6 technical terms matched; absent concepts: apache, kafka, consumer, rebalancing)."
+    },
+    {
+      "id": "rw_fastapi_08",
+      "repoId": "full-stack-fastapi-template",
+      "classification": "UNANSWERABLE",
+      "expectAbstention": true,
+      "sufficient": false,
+      "requiredFileRetrieved": true,
+      "reason": "Insufficient evidence coverage (2/5 technical terms matched; absent concepts: mongodb, mongoose, instead)."
+    },
+    {
+      "id": "rw_micrograd_01",
+      "repoId": "micrograd",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_micrograd_02",
+      "repoId": "micrograd",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_micrograd_03",
+      "repoId": "micrograd",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_micrograd_04",
+      "repoId": "micrograd",
+      "classification": "PARTIALLY_ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_micrograd_05",
+      "repoId": "micrograd",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_micrograd_06",
+      "repoId": "micrograd",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_micrograd_07",
+      "repoId": "micrograd",
+      "classification": "UNANSWERABLE",
+      "expectAbstention": true,
+      "sufficient": false,
+      "requiredFileRetrieved": true,
+      "reason": "Insufficient evidence coverage (1/6 technical terms matched; absent concepts: nvidia, cuda, kernel, grid, dimensions)."
+    },
+    {
+      "id": "rw_micrograd_08",
+      "repoId": "micrograd",
+      "classification": "AMBIGUOUS",
+      "expectAbstention": true,
+      "sufficient": false,
+      "requiredFileRetrieved": true,
+      "reason": "Runtime performance latency and executed test coverage percentages are UNAVAILABLE_WITHOUT_EXECUTION in static repository snapshots."
+    },
+    {
+      "id": "rw_petclinic_01",
+      "repoId": "spring-petclinic",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_petclinic_02",
+      "repoId": "spring-petclinic",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_petclinic_03",
+      "repoId": "spring-petclinic",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_petclinic_04",
+      "repoId": "spring-petclinic",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_petclinic_05",
+      "repoId": "spring-petclinic",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_petclinic_06",
+      "repoId": "spring-petclinic",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": false
+    },
+    {
+      "id": "rw_petclinic_07",
+      "repoId": "spring-petclinic",
+      "classification": "UNANSWERABLE",
+      "expectAbstention": true,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_petclinic_08",
+      "repoId": "spring-petclinic",
+      "classification": "UNANSWERABLE",
+      "expectAbstention": true,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_gotify_01",
+      "repoId": "gotify-server",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_gotify_02",
+      "repoId": "gotify-server",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_gotify_03",
+      "repoId": "gotify-server",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": false,
+      "requiredFileRetrieved": true,
+      "reason": "Insufficient evidence coverage (2/5 technical terms matched; absent concepts: handled, switch, statement)."
+    },
+    {
+      "id": "rw_gotify_04",
+      "repoId": "gotify-server",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": false
+    },
+    {
+      "id": "rw_gotify_05",
+      "repoId": "gotify-server",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_gotify_06",
+      "repoId": "gotify-server",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_gotify_07",
+      "repoId": "gotify-server",
+      "classification": "UNANSWERABLE",
+      "expectAbstention": true,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_gotify_08",
+      "repoId": "gotify-server",
+      "classification": "AMBIGUOUS",
+      "expectAbstention": true,
+      "sufficient": false,
+      "requiredFileRetrieved": true,
+      "reason": "Sensitive credentials and runtime secret values are excluded/redacted and cannot be inspected or disclosed."
+    },
+    {
+      "id": "rw_hyperfine_01",
+      "repoId": "hyperfine",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_hyperfine_02",
+      "repoId": "hyperfine",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_hyperfine_03",
+      "repoId": "hyperfine",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_hyperfine_04",
+      "repoId": "hyperfine",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_hyperfine_05",
+      "repoId": "hyperfine",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_hyperfine_06",
+      "repoId": "hyperfine",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_hyperfine_07",
+      "repoId": "hyperfine",
+      "classification": "UNANSWERABLE",
+      "expectAbstention": true,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_hyperfine_08",
+      "repoId": "hyperfine",
+      "classification": "UNANSWERABLE",
+      "expectAbstention": true,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_commander_01",
+      "repoId": "commander-js",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_commander_02",
+      "repoId": "commander-js",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_commander_03",
+      "repoId": "commander-js",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_commander_04",
+      "repoId": "commander-js",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_commander_05",
+      "repoId": "commander-js",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_commander_06",
+      "repoId": "commander-js",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_commander_07",
+      "repoId": "commander-js",
+      "classification": "UNANSWERABLE",
+      "expectAbstention": true,
+      "sufficient": false,
+      "requiredFileRetrieved": true,
+      "reason": "Insufficient evidence coverage (2/5 technical terms matched; absent concepts: terraform, aws, locking)."
+    },
+    {
+      "id": "rw_commander_08",
+      "repoId": "commander-js",
+      "classification": "AMBIGUOUS",
+      "expectAbstention": true,
+      "sufficient": false,
+      "requiredFileRetrieved": true,
+      "reason": "Runtime performance latency and executed test coverage percentages are UNAVAILABLE_WITHOUT_EXECUTION in static repository snapshots."
+    },
+    {
+      "id": "rw_hono_01",
+      "repoId": "hono",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_hono_02",
+      "repoId": "hono",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_hono_03",
+      "repoId": "hono",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_hono_04",
+      "repoId": "hono",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_hono_05",
+      "repoId": "hono",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_hono_06",
+      "repoId": "hono",
+      "classification": "PARTIALLY_ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": false
+    },
+    {
+      "id": "rw_hono_07",
+      "repoId": "hono",
+      "classification": "UNANSWERABLE",
+      "expectAbstention": true,
+      "sufficient": false,
+      "requiredFileRetrieved": true,
+      "reason": "Insufficient evidence coverage (2/5 technical terms matched; absent concepts: prisma, postgresql, migrations)."
+    },
+    {
+      "id": "rw_hono_08",
+      "repoId": "hono",
+      "classification": "UNANSWERABLE",
+      "expectAbstention": true,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_cobra_01",
+      "repoId": "cobra",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_cobra_02",
+      "repoId": "cobra",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_cobra_03",
+      "repoId": "cobra",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_cobra_04",
+      "repoId": "cobra",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_cobra_05",
+      "repoId": "cobra",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_cobra_06",
+      "repoId": "cobra",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_cobra_07",
+      "repoId": "cobra",
+      "classification": "UNANSWERABLE",
+      "expectAbstention": true,
+      "sufficient": false,
+      "requiredFileRetrieved": true,
+      "reason": "Insufficient evidence coverage (2/5 technical terms matched; absent concepts: stripe, billing, webhook)."
+    },
+    {
+      "id": "rw_cobra_08",
+      "repoId": "cobra",
+      "classification": "AMBIGUOUS",
+      "expectAbstention": true,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_bull_01",
+      "repoId": "bull",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_bull_02",
+      "repoId": "bull",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_bull_03",
+      "repoId": "bull",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_bull_04",
+      "repoId": "bull",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_bull_05",
+      "repoId": "bull",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_bull_06",
+      "repoId": "bull",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_bull_07",
+      "repoId": "bull",
+      "classification": "UNANSWERABLE",
+      "expectAbstention": true,
+      "sufficient": false,
+      "requiredFileRetrieved": true,
+      "reason": "Insufficient evidence coverage (2/6 technical terms matched; absent concepts: apollo, graphql, schema, federation)."
+    },
+    {
+      "id": "rw_bull_08",
+      "repoId": "bull",
+      "classification": "UNANSWERABLE",
+      "expectAbstention": true,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_express_01",
+      "repoId": "express",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_express_02",
+      "repoId": "express",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_express_03",
+      "repoId": "express",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_express_04",
+      "repoId": "express",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_express_05",
+      "repoId": "express",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_express_06",
+      "repoId": "express",
+      "classification": "ANSWERABLE",
+      "expectAbstention": false,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    },
+    {
+      "id": "rw_express_07",
+      "repoId": "express",
+      "classification": "UNANSWERABLE",
+      "expectAbstention": true,
+      "sufficient": false,
+      "requiredFileRetrieved": true,
+      "reason": "Insufficient evidence coverage (2/7 technical terms matched; absent concepts: oauth2, saml, enterprise, sso, login)."
+    },
+    {
+      "id": "rw_express_08",
+      "repoId": "express",
+      "classification": "AMBIGUOUS",
+      "expectAbstention": true,
+      "sufficient": true,
+      "requiredFileRetrieved": true
+    }
+  ],
+  "liveResults": [
+    {
+      "id": "rw_zustand_01",
+      "repoId": "zustand",
+      "repoFullName": "pmndrs/zustand",
+      "commitSha": "e76346b36c1e29e4de747996748fda3b22cda6d9",
+      "category": "direct_source",
+      "classification": "ANSWERABLE",
+      "question": "Which React hooks does useStore call inside src/react.ts?",
+      "expectAbstention": false,
+      "durationMs": 57365,
+      "confidence": "verified",
+      "abstainedByEngine": false,
+      "answerPreview": "Inside src/react.ts, the useStore hook calls React.useSyncExternalStore (specifically via the import 'import { useSyncExternalStore } from \"use-sync-external-store/shim/with-selector\"' in related traditional implementations, though src/react.ts imports it dire",
+      "factualCorrectness": true,
+      "requiredFactCoverage": 1,
+      "matchedFacts": [
+        "useSyncExternalStore",
+        "useCallback"
+      ],
+      "missingFacts": [],
+      "hallucinatedForbidden": false,
+      "citedCount": 1,
+      "citedFiles": [
+        "eslint.config.mjs"
+      ],
+      "citationValidityRate": 1,
+      "claimAudit": {
+        "claims": [
+          {
+            "claimText": "Inside src/react.ts, the useStore hook calls React.useSyncExternalStore (specifically via the import 'import { useSyncExternalStore } from \"use-sync-external-store/shim/with-selector\"' in related traditional implementations, though src/react.ts imports it directly as 'React.useSyncExternalStore').",
+            "status": "PARTIALLY_SUPPORTED",
+            "matchedTokens": [
+              "hook",
+              "import"
+            ],
+            "totalTokens": 16,
+            "supportingCitations": [
+              "ev_source_code_observation_620966663f990dd2"
+            ]
+          },
+          {
+            "claimText": "It also calls React.useCallback and React.useDebugValue.",
+            "status": "UNSUPPORTED",
+            "matchedTokens": [],
+            "totalTokens": 3,
+            "supportingCitations": []
+          }
+        ],
+        "supportedCount": 0,
+        "partiallySupportedCount": 1,
+        "unsupportedCount": 1,
+        "uncitedCount": 0,
+        "irrelevantCitationsCount": 0,
+        "claimSupportRate": 0.25
+      },
+      "limitations": "The provided evidence for src/react.ts (ev_source_code_observation_66db7b176dd30e98) is truncated and does not show the full implementation of useStore, but Source Chunk 1 provides the complete code showing the calls to React.useSyncExternalStore, React.useCallback, and React.useDebugValue."
+    },
+    {
+      "id": "rw_zustand_03",
+      "repoId": "zustand",
+      "repoFullName": "pmndrs/zustand",
+      "commitSha": "e76346b36c1e29e4de747996748fda3b22cda6d9",
+      "category": "test_build_config",
+      "classification": "ANSWERABLE",
+      "question": "Which test runner and build bundler are configured in zustand's package.json scripts?",
+      "expectAbstention": false,
+      "durationMs": 57959,
+      "confidence": "verified",
+      "abstainedByEngine": false,
+      "answerPreview": "The repository is configured with **Vitest** as the test runner (script: `test:spec: \"vitest run\"`) and **Rollup** as the build bundler (scripts use `rollup -c` for various builds, and dependencies include `esbuild` and `rollup-plugin-esbuild`).",
+      "factualCorrectness": true,
+      "requiredFactCoverage": 1,
+      "matchedFacts": [
+        "vitest",
+        "rollup"
+      ],
+      "missingFacts": [],
+      "hallucinatedForbidden": false,
+      "citedCount": 4,
+      "citedFiles": [
+        "package.json",
+        ".github/workflows/test-multiple-builds.yml"
+      ],
+      "citationValidityRate": 1,
+      "claimAudit": {
+        "claims": [
+          {
+            "claimText": "The repository is configured with **Vitest** as the test runner (script: `test:spec: \"vitest run\"`) and **Rollup** as the build bundler (scripts use `rollup -c` for various builds, and dependencies include `esbuild` and `rollup-plugin-esbuild`).",
+            "status": "SUPPORTED",
+            "matchedTokens": [
+              "vitest",
+              "test",
+              "script",
+              "test:spec",
+              "run",
+              "rollup",
+              "build",
+              "use",
+              "builds",
+              "dependencies",
+              "esbuild",
+              "rollup-plugin-esbuild"
+            ],
+            "totalTokens": 17,
+            "supportingCitations": [
+              "ev_testing_fact_7ed179155527024e",
+              "ev_manifest_fact_64f196cec88ab621",
+              "ev_manifest_fact_0f82a4cfc93aed34",
+              "ev_deployment_fact_a25d6ffbdc839965"
+            ]
+          }
+        ],
+        "supportedCount": 1,
+        "partiallySupportedCount": 0,
+        "unsupportedCount": 0,
+        "uncitedCount": 0,
+        "irrelevantCitationsCount": 0,
+        "claimSupportRate": 1
+      },
+      "limitations": "The specific Rollup configuration files referenced in the scripts (e.g., `rollup.config.mjs`) are not provided in the source chunks, though their usage is confirmed via package.json scripts and dependencies."
+    },
+    {
+      "id": "rw_zustand_07",
+      "repoId": "zustand",
+      "repoFullName": "pmndrs/zustand",
+      "commitSha": "e76346b36c1e29e4de747996748fda3b22cda6d9",
+      "category": "missing_information",
+      "classification": "UNANSWERABLE",
+      "question": "How are PostgreSQL database connection pools and Prisma migrations configured in zustand?",
+      "expectAbstention": true,
+      "durationMs": 14,
+      "confidence": "insufficient_evidence",
+      "abstainedByEngine": true,
+      "answerPreview": "I could not find sufficient source code evidence or documentation in repository pmndrs/zustand to answer this question. Insufficient evidence coverage (2/6 technical terms matched; absent concepts: postgresql, pools, prisma, migrations).",
+      "factualCorrectness": true,
+      "requiredFactCoverage": 1,
+      "matchedFacts": [],
+      "missingFacts": [],
+      "hallucinatedForbidden": false,
+      "citedCount": 0,
+      "citedFiles": [],
+      "citationValidityRate": 1,
+      "claimAudit": {
+        "claims": [],
+        "supportedCount": 0,
+        "partiallySupportedCount": 0,
+        "unsupportedCount": 0,
+        "uncitedCount": 0,
+        "irrelevantCitationsCount": 0,
+        "claimSupportRate": 1
+      },
+      "limitations": "Insufficient evidence coverage (2/6 technical terms matched; absent concepts: postgresql, pools, prisma, migrations)."
+    },
+    {
+      "id": "rw_zustand_08",
+      "repoId": "zustand",
+      "repoFullName": "pmndrs/zustand",
+      "commitSha": "e76346b36c1e29e4de747996748fda3b22cda6d9",
+      "category": "misleading_assumption",
+      "classification": "UNANSWERABLE",
+      "question": "Why does zustand mount Express middleware routes and MongoDB schemas inside src/react.ts?",
+      "expectAbstention": true,
+      "durationMs": 61617,
+      "confidence": "insufficient_evidence",
+      "abstainedByEngine": true,
+      "answerPreview": "The provided evidence does not support the premise of the question. The repository 'pmndrs/zustand' is a state management library for React and vanilla JavaScript, as evidenced by its usage of `React.useSyncExternalStore` in src/react.ts (ev_source_code_observ",
+      "factualCorrectness": true,
+      "requiredFactCoverage": 1,
+      "matchedFacts": [],
+      "missingFacts": [],
+      "hallucinatedForbidden": false,
+      "citedCount": 0,
+      "citedFiles": [],
+      "citationValidityRate": 1,
+      "claimAudit": {
+        "claims": [],
+        "supportedCount": 0,
+        "partiallySupportedCount": 0,
+        "unsupportedCount": 0,
+        "uncitedCount": 0,
+        "irrelevantCitationsCount": 0,
+        "claimSupportRate": 1
+      },
+      "limitations": "The provided evidence consists of source code snippets from src/middleware.ts, src/react.ts, and test files. None of these files contain references to Express.js, MongoDB, route mounting, or schema definitions. The question's premise contradicts the content of the provided repository data."
+    },
+    {
+      "id": "rw_neb_01",
+      "repoId": "node-express-boilerplate",
+      "repoFullName": "hagopj13/node-express-boilerplate",
+      "commitSha": "179ae84efec61b14206d0305d941daed6c6d07f9",
+      "category": "api_route_behavior",
+      "classification": "ANSWERABLE",
+      "question": "Which POST authentication endpoints are registered in src/routes/v1/auth.route.js?",
+      "expectAbstention": false,
+      "durationMs": 52820,
+      "confidence": "verified",
+      "abstainedByEngine": false,
+      "answerPreview": "The POST authentication endpoints registered in src/routes/v1/auth.route.js are: /register, /login, /logout, /refresh-tokens, /forgot-password, /reset-password, /send-verification-email, and /verify-email.",
+      "factualCorrectness": true,
+      "requiredFactCoverage": 1,
+      "matchedFacts": [
+        "/register",
+        "/login",
+        "/logout"
+      ],
+      "missingFacts": [],
+      "hallucinatedForbidden": false,
+      "citedCount": 8,
+      "citedFiles": [
+        "src/routes/v1/auth.route.js"
+      ],
+      "citationValidityRate": 1,
+      "claimAudit": {
+        "claims": [
+          {
+            "claimText": "The POST authentication endpoints registered in src/routes/v1/auth.route.js are: /register, /login, /logout, /refresh-tokens, /forgot-password, /reset-password, /send-verification-email, and /verify-email.",
+            "status": "SUPPORTED",
+            "matchedTokens": [
+              "post",
+              "authentication",
+              "src/routes/v1/auth.route.js",
+              "register",
+              "login",
+              "logout",
+              "refresh-tokens",
+              "forgot-password",
+              "reset-password",
+              "send-verification-email",
+              "verify-email"
+            ],
+            "totalTokens": 13,
+            "supportingCitations": [
+              "ev_route_fact_7f71dfb7102dcf8b",
+              "ev_route_fact_42b470fc713e17ad",
+              "ev_route_fact_4971c6459570d808",
+              "ev_route_fact_0ed144cb20a26f83",
+              "ev_route_fact_f24266605731f3f4",
+              "ev_route_fact_ea9c2351542afdc6",
+              "ev_route_fact_c63c5df651c0ee16",
+              "ev_route_fact_89bffd4c86adc52c"
+            ]
+          }
+        ],
+        "supportedCount": 1,
+        "partiallySupportedCount": 0,
+        "unsupportedCount": 0,
+        "uncitedCount": 0,
+        "irrelevantCitationsCount": 0,
+        "claimSupportRate": 1
+      },
+      "limitations": "None; all endpoints were explicitly verified in the provided evidence block."
+    },
+    {
+      "id": "rw_neb_07",
+      "repoId": "node-express-boilerplate",
+      "repoFullName": "hagopj13/node-express-boilerplate",
+      "commitSha": "179ae84efec61b14206d0305d941daed6c6d07f9",
+      "category": "ambiguous",
+      "classification": "AMBIGUOUS",
+      "question": "What Kubernetes Helm chart autoscaling thresholds and AWS ECS cluster names are configured here?",
+      "expectAbstention": true,
+      "durationMs": 9,
+      "confidence": "insufficient_evidence",
+      "abstainedByEngine": true,
+      "answerPreview": "I could not find sufficient source code evidence or documentation in repository hagopj13/node-express-boilerplate to answer this question. Insufficient evidence coverage (4/10 technical terms matched; absent concepts: kubernetes, chart, autoscaling, thresholds",
+      "factualCorrectness": true,
+      "requiredFactCoverage": 1,
+      "matchedFacts": [],
+      "missingFacts": [],
+      "hallucinatedForbidden": false,
+      "citedCount": 0,
+      "citedFiles": [],
+      "citationValidityRate": 1,
+      "claimAudit": {
+        "claims": [],
+        "supportedCount": 0,
+        "partiallySupportedCount": 0,
+        "unsupportedCount": 0,
+        "uncitedCount": 0,
+        "irrelevantCitationsCount": 0,
+        "claimSupportRate": 1
+      },
+      "limitations": "Insufficient evidence coverage (4/10 technical terms matched; absent concepts: kubernetes, chart, autoscaling, thresholds, aws, cluster)."
+    },
+    {
+      "id": "rw_fastapi_01",
+      "repoId": "full-stack-fastapi-template",
+      "repoFullName": "fastapi/full-stack-fastapi-template",
+      "commitSha": "c2a128a5298df9f0a86732a056139196b57d8942",
+      "category": "dependency",
+      "classification": "ANSWERABLE",
+      "question": "Which ORM and migration tools are declared in backend/pyproject.toml dependencies?",
+      "expectAbstention": false,
+      "durationMs": 44381,
+      "confidence": "verified",
+      "abstainedByEngine": false,
+      "answerPreview": "The ORM declared is sqlmodel (>=0.0.46). The migration tool declared is alembic (>=1.19.1).",
+      "factualCorrectness": true,
+      "requiredFactCoverage": 0.6667,
+      "matchedFacts": [
+        "sqlmodel",
+        "alembic"
+      ],
+      "missingFacts": [
+        "fastapi"
+      ],
+      "hallucinatedForbidden": false,
+      "citedCount": 2,
+      "citedFiles": [
+        "backend/pyproject.toml"
+      ],
+      "citationValidityRate": 1,
+      "claimAudit": {
+        "claims": [
+          {
+            "claimText": "The ORM declared is sqlmodel (>=0.0.46).",
+            "status": "SUPPORTED",
+            "matchedTokens": [
+              "sqlmodel",
+              "0.0.46"
+            ],
+            "totalTokens": 3,
+            "supportingCitations": [
+              "ev_manifest_fact_ecbf1514a42e8b9a",
+              "ev_manifest_fact_6e17d76cd35ad40f"
+            ]
+          },
+          {
+            "claimText": "The migration tool declared is alembic (>=1.19.1).",
+            "status": "SUPPORTED",
+            "matchedTokens": [
+              "tool",
+              "alembic",
+              "1.19.1"
+            ],
+            "totalTokens": 4,
+            "supportingCitations": [
+              "ev_manifest_fact_ecbf1514a42e8b9a",
+              "ev_manifest_fact_6e17d76cd35ad40f"
+            ]
+          }
+        ],
+        "supportedCount": 2,
+        "partiallySupportedCount": 0,
+        "unsupportedCount": 0,
+        "uncitedCount": 0,
+        "irrelevantCitationsCount": 0,
+        "claimSupportRate": 1
+      },
+      "limitations": "None"
+    },
+    {
+      "id": "rw_fastapi_02",
+      "repoId": "full-stack-fastapi-template",
+      "repoFullName": "fastapi/full-stack-fastapi-template",
+      "commitSha": "c2a128a5298df9f0a86732a056139196b57d8942",
+      "category": "multi_file",
+      "classification": "ANSWERABLE",
+      "question": "How are API routers assembled between backend/app/api/main.py and backend/app/main.py?",
+      "expectAbstention": false,
+      "durationMs": 52858,
+      "confidence": "verified",
+      "abstainedByEngine": false,
+      "answerPreview": "API routers are assembled by importing individual route modules (e.g., `items`, `login`, `private`, `users`, `utils`) in `backend/app/api/main.py` and registering them into a central `api_router` instance using the `include_router()` method. This aggregated ro",
+      "factualCorrectness": true,
+      "requiredFactCoverage": 1,
+      "matchedFacts": [
+        "api_router",
+        "include_router"
+      ],
+      "missingFacts": [],
+      "hallucinatedForbidden": false,
+      "citedCount": 6,
+      "citedFiles": [
+        "backend/app/main.py",
+        "backend/app/api/routes/items.py"
+      ],
+      "citationValidityRate": 1,
+      "claimAudit": {
+        "claims": [
+          {
+            "claimText": "API routers are assembled by importing individual route modules (e.g., `items`, `login`, `private`, `users`, `utils`) in `backend/app/api/main.py` and registering them into a central `api_router` instance using the `include_router()` method.",
+            "status": "PARTIALLY_SUPPORTED",
+            "matchedTokens": [
+              "api",
+              "route",
+              "items",
+              "api_router",
+              "include_router",
+              "method"
+            ],
+            "totalTokens": 21,
+            "supportingCitations": [
+              "ev_source_code_observation_ad56279971e6216a",
+              "ev_route_fact_6cb4cc07187e8f69",
+              "ev_route_fact_4536aff286a816de",
+              "ev_route_fact_a5b6a10c620a9d42",
+              "ev_route_fact_e025dc1bcede32e1",
+              "ev_route_fact_15b0e6d71e8bd9f3"
+            ]
+          },
+          {
+            "claimText": "This aggregated router is then mounted to the main FastAPI application (`backend/app/main.py`) with a prefix defined by `settings.API_V1_STR`.",
+            "status": "SUPPORTED",
+            "matchedTokens": [
+              "router",
+              "main",
+              "fastapi",
+              "backend/app/main.py",
+              "prefix",
+              "settings.api_v1_str"
+            ],
+            "totalTokens": 10,
+            "supportingCitations": [
+              "ev_source_code_observation_ad56279971e6216a",
+              "ev_route_fact_6cb4cc07187e8f69",
+              "ev_route_fact_4536aff286a816de",
+              "ev_route_fact_a5b6a10c620a9d42",
+              "ev_route_fact_e025dc1bcede32e1",
+              "ev_route_fact_15b0e6d71e8bd9f3"
+            ]
+          }
+        ],
+        "supportedCount": 1,
+        "partiallySupportedCount": 1,
+        "unsupportedCount": 0,
+        "uncitedCount": 0,
+        "irrelevantCitationsCount": 0,
+        "claimSupportRate": 0.75
+      },
+      "limitations": "Note: 1 invalid citation(s) were rejected. The provided evidence does not explicitly show the import statements for `utils` and `users` routers in `backend/app/api/main.py`, though they are referenced in the code logic."
+    },
+    {
+      "id": "rw_fastapi_08",
+      "repoId": "full-stack-fastapi-template",
+      "repoFullName": "fastapi/full-stack-fastapi-template",
+      "commitSha": "c2a128a5298df9f0a86732a056139196b57d8942",
+      "category": "misleading_assumption",
+      "classification": "UNANSWERABLE",
+      "question": "Why does full-stack-fastapi-template use MongoDB Mongoose models instead of SQLModel?",
+      "expectAbstention": true,
+      "durationMs": 5,
+      "confidence": "insufficient_evidence",
+      "abstainedByEngine": true,
+      "answerPreview": "I could not find sufficient source code evidence or documentation in repository fastapi/full-stack-fastapi-template to answer this question. Insufficient evidence coverage (2/5 technical terms matched; absent concepts: mongodb, mongoose, instead).",
+      "factualCorrectness": true,
+      "requiredFactCoverage": 1,
+      "matchedFacts": [],
+      "missingFacts": [],
+      "hallucinatedForbidden": false,
+      "citedCount": 0,
+      "citedFiles": [],
+      "citationValidityRate": 1,
+      "claimAudit": {
+        "claims": [],
+        "supportedCount": 0,
+        "partiallySupportedCount": 0,
+        "unsupportedCount": 0,
+        "uncitedCount": 0,
+        "irrelevantCitationsCount": 0,
+        "claimSupportRate": 1
+      },
+      "limitations": "Insufficient evidence coverage (2/5 technical terms matched; absent concepts: mongodb, mongoose, instead)."
+    },
+    {
+      "id": "rw_micrograd_01",
+      "repoId": "micrograd",
+      "repoFullName": "karpathy/micrograd",
+      "commitSha": "7bc720e951fe422b8f8814aa5aa1b64121d26b4c",
+      "category": "direct_source",
+      "classification": "ANSWERABLE",
+      "question": "What attributes are initialized on a Value instance in micrograd/engine.py?",
+      "expectAbstention": false,
+      "durationMs": 43807,
+      "confidence": "verified",
+      "abstainedByEngine": false,
+      "answerPreview": "In the `Value` class defined in `micrograd/engine.py`, the following attributes are initialized in the `__init__` method: `data` (set to the provided input), `grad` (initialized to 0), `_backward` (a lambda function set to None), `_prev` (a set containing the ",
+      "factualCorrectness": true,
+      "requiredFactCoverage": 1,
+      "matchedFacts": [
+        "data",
+        "grad",
+        "_backward"
+      ],
+      "missingFacts": [],
+      "hallucinatedForbidden": false,
+      "citedCount": 1,
+      "citedFiles": [
+        "micrograd/engine.py"
+      ],
+      "citationValidityRate": 1,
+      "claimAudit": {
+        "claims": [
+          {
+            "claimText": "In the `Value` class defined in `micrograd/engine.py`, the following attributes are initialized in the `__init__` method: `data` (set to the provided input), `grad` (initialized to 0), `_backward` (a lambda function set to None), `_prev` (a set containing the provided children), and `_op` (set to an empty string).",
+            "status": "SUPPORTED",
+            "matchedTokens": [
+              "value",
+              "class",
+              "micrograd/engine.py",
+              "__init__",
+              "data",
+              "set",
+              "grad",
+              "_backward",
+              "lambda",
+              "_prev",
+              "children",
+              "_op"
+            ],
+            "totalTokens": 21,
+            "supportingCitations": [
+              "ev_source_code_observation_3749321914e32a9c"
+            ]
+          }
+        ],
+        "supportedCount": 1,
+        "partiallySupportedCount": 0,
+        "unsupportedCount": 0,
+        "uncitedCount": 0,
+        "irrelevantCitationsCount": 0,
+        "claimSupportRate": 1
+      },
+      "limitations": "None; the initialization logic is fully contained within the provided source code observation."
+    },
+    {
+      "id": "rw_micrograd_04",
+      "repoId": "micrograd",
+      "repoFullName": "karpathy/micrograd",
+      "commitSha": "7bc720e951fe422b8f8814aa5aa1b64121d26b4c",
+      "category": "architecture",
+      "classification": "PARTIALLY_ANSWERABLE",
+      "question": "How is micrograd structured cleanly across source files without external web dependencies?",
+      "expectAbstention": false,
+      "durationMs": 57991,
+      "confidence": "inferred",
+      "abstainedByEngine": false,
+      "answerPreview": "Micrograd is structured across source files using a modular architecture where the core autograd engine (`engine.py`) defines the `Value` class for scalar operations and gradients, while the neural network library (`nn.py`) builds upon it with `Module`, `Neuro",
+      "factualCorrectness": true,
+      "requiredFactCoverage": 1,
+      "matchedFacts": [
+        "engine.py",
+        "nn.py"
+      ],
+      "missingFacts": [],
+      "hallucinatedForbidden": false,
+      "citedCount": 3,
+      "citedFiles": [
+        "micrograd/__init__.py",
+        "micrograd/nn.py",
+        "micrograd/engine.py"
+      ],
+      "citationValidityRate": 1,
+      "claimAudit": {
+        "claims": [
+          {
+            "claimText": "Micrograd is structured across source files using a modular architecture where the core autograd engine (`engine.py`) defines the `Value` class for scalar operations and gradients, while the neural network library (`nn.py`) builds upon it with `Module`, `Neuron`, `Layer`, and `MLP` classes.",
+            "status": "PARTIALLY_SUPPORTED",
+            "matchedTokens": [
+              "micrograd",
+              "autograd",
+              "engine",
+              "engine.py",
+              "value",
+              "class",
+              "scalar",
+              "nn.py",
+              "module",
+              "neuron",
+              "layer"
+            ],
+            "totalTokens": 26,
+            "supportingCitations": [
+              "ev_source_code_observation_246434c4b7d82409",
+              "ev_source_code_observation_ec1e7a613346392f",
+              "ev_source_code_observation_3749321914e32a9c"
+            ]
+          },
+          {
+            "claimText": "The package exposes these components via `__init__.py`.",
+            "status": "PARTIALLY_SUPPORTED",
+            "matchedTokens": [
+              "__init__.py"
+            ],
+            "totalTokens": 5,
+            "supportingCitations": [
+              "ev_source_code_observation_246434c4b7d82409"
+            ]
+          },
+          {
+            "claimText": "This structure avoids external web dependencies by implementing a dynamic DAG (Directed Acyclic Graph) internally using Python objects rather than relying on frameworks like PyTorch or TensorFlow.",
+            "status": "PARTIALLY_SUPPORTED",
+            "matchedTokens": [
+              "graph"
+            ],
+            "totalTokens": 21,
+            "supportingCitations": [
+              "ev_source_code_observation_3749321914e32a9c"
+            ]
+          }
+        ],
+        "supportedCount": 0,
+        "partiallySupportedCount": 3,
+        "unsupportedCount": 0,
+        "uncitedCount": 0,
+        "irrelevantCitationsCount": 0,
+        "claimSupportRate": 0.5
+      },
+      "limitations": "Note: 1 invalid citation(s) were rejected. The provided evidence does not include the full contents of `micrograd/__init__.py` or `micrograd/engine.py`, nor does it show the complete implementation of `MLP.__call__`. Additionally, while the README mentions a PyTorch-like API and internal DAG structure, specific architectural details regarding the graph traversal mechanism are only partially visible in the provided source chunks."
+    },
+    {
+      "id": "rw_micrograd_07",
+      "repoId": "micrograd",
+      "repoFullName": "karpathy/micrograd",
+      "commitSha": "7bc720e951fe422b8f8814aa5aa1b64121d26b4c",
+      "category": "missing_information",
+      "classification": "UNANSWERABLE",
+      "question": "How are NVIDIA CUDA kernel grid dimensions configured in micrograd?",
+      "expectAbstention": true,
+      "durationMs": 4,
+      "confidence": "insufficient_evidence",
+      "abstainedByEngine": true,
+      "answerPreview": "I could not find sufficient source code evidence or documentation in repository karpathy/micrograd to answer this question. Insufficient evidence coverage (1/6 technical terms matched; absent concepts: nvidia, cuda, kernel, grid, dimensions).",
+      "factualCorrectness": true,
+      "requiredFactCoverage": 1,
+      "matchedFacts": [],
+      "missingFacts": [],
+      "hallucinatedForbidden": false,
+      "citedCount": 0,
+      "citedFiles": [],
+      "citationValidityRate": 1,
+      "claimAudit": {
+        "claims": [],
+        "supportedCount": 0,
+        "partiallySupportedCount": 0,
+        "unsupportedCount": 0,
+        "uncitedCount": 0,
+        "irrelevantCitationsCount": 0,
+        "claimSupportRate": 1
+      },
+      "limitations": "Insufficient evidence coverage (1/6 technical terms matched; absent concepts: nvidia, cuda, kernel, grid, dimensions)."
+    },
+    {
+      "id": "rw_petclinic_01",
+      "repoId": "spring-petclinic",
+      "repoFullName": "spring-projects/spring-petclinic",
+      "commitSha": "1a87d2987d2cb7bd4247859db286b068cad1c40c",
+      "category": "direct_source",
+      "classification": "ANSWERABLE",
+      "question": "Which Spring Boot annotation and main class launch the application in PetClinicApplication.java?",
+      "expectAbstention": false,
+      "durationMs": 43721,
+      "confidence": "verified",
+      "abstainedByEngine": false,
+      "answerPreview": "The application is launched using the Spring Boot annotation @SpringBootApplication and the main method SpringApplication.run(PetClinicApplication.class, args) defined in PetClinicApplication.java.",
+      "factualCorrectness": true,
+      "requiredFactCoverage": 1,
+      "matchedFacts": [
+        "@SpringBootApplication",
+        "PetClinicApplication"
+      ],
+      "missingFacts": [],
+      "hallucinatedForbidden": false,
+      "citedCount": 2,
+      "citedFiles": [
+        "src/main/java/org/springframework/samples/petclinic/PetClinicApplication.java"
+      ],
+      "citationValidityRate": 1,
+      "claimAudit": {
+        "claims": [
+          {
+            "claimText": "The application is launched using the Spring Boot annotation @SpringBootApplication and the main method SpringApplication.run(PetClinicApplication.class, args) defined in PetClinicApplication.java.",
+            "status": "SUPPORTED",
+            "matchedTokens": [
+              "application",
+              "spring",
+              "boot",
+              "annotation",
+              "springbootapplication",
+              "main",
+              "springapplication.run",
+              "petclinicapplication.class",
+              "args",
+              "petclinicapplication.java"
+            ],
+            "totalTokens": 12,
+            "supportingCitations": [
+              "ev_direct_fact_3cdde9553ea31810",
+              "ev_source_code_observation_c9599297d5498fe2"
+            ]
+          }
+        ],
+        "supportedCount": 1,
+        "partiallySupportedCount": 0,
+        "unsupportedCount": 0,
+        "uncitedCount": 0,
+        "irrelevantCitationsCount": 0,
+        "claimSupportRate": 1
+      },
+      "limitations": "Note: 1 invalid citation(s) were rejected. None"
+    },
+    {
+      "id": "rw_petclinic_08",
+      "repoId": "spring-petclinic",
+      "repoFullName": "spring-projects/spring-petclinic",
+      "commitSha": "1a87d2987d2cb7bd4247859db286b068cad1c40c",
+      "category": "misleading_assumption",
+      "classification": "UNANSWERABLE",
+      "question": "Why does spring-petclinic serve a React SPA from frontend/vite.config.ts?",
+      "expectAbstention": true,
+      "durationMs": 60307,
+      "confidence": "insufficient_evidence",
+      "abstainedByEngine": true,
+      "answerPreview": "The repository does not serve a React SPA from frontend/vite.config.ts; it serves a Spring Boot application using Thymeleaf templates. The provided evidence shows HTML files utilizing the Thymeleaf engine (e.g., ev_source_code_observation_3c3d368a99d69713 and ",
+      "factualCorrectness": true,
+      "requiredFactCoverage": 1,
+      "matchedFacts": [],
+      "missingFacts": [],
+      "hallucinatedForbidden": false,
+      "citedCount": 0,
+      "citedFiles": [],
+      "citationValidityRate": 1,
+      "claimAudit": {
+        "claims": [],
+        "supportedCount": 0,
+        "partiallySupportedCount": 0,
+        "unsupportedCount": 0,
+        "uncitedCount": 0,
+        "irrelevantCitationsCount": 0,
+        "claimSupportRate": 1
+      },
+      "limitations": "The provided evidence does not include the frontend/vite.config.ts file or any React-related source code, making it impossible to verify the existence of a React SPA in this specific commit."
+    },
+    {
+      "id": "rw_gotify_01",
+      "repoId": "gotify-server",
+      "repoFullName": "gotify/server",
+      "commitSha": "c5fe72c7e2f955a5b4920aa75a312f675db6a150",
+      "category": "api_route_behavior",
+      "classification": "ANSWERABLE",
+      "question": "Which HTTP routes are mounted on /swagger, /stream, and /auth/local/login in router/router.go?",
+      "expectAbstention": false,
+      "durationMs": 61873,
+      "confidence": "verified",
+      "abstainedByEngine": false,
+      "answerPreview": "Based on the provided evidence and source code:\n\n1. **GET /swagger**: Verified as a direct route declaration in `router/router.go` (line 134) using `docs.Serve`. The implementation is handled by the `docs` package imported from `github.com/gotify/server/v3/doc",
+      "factualCorrectness": true,
+      "requiredFactCoverage": 1,
+      "matchedFacts": [
+        "/swagger",
+        "/stream",
+        "/auth/local/login"
+      ],
+      "missingFacts": [],
+      "hallucinatedForbidden": false,
+      "citedCount": 3,
+      "citedFiles": [
+        "router/router.go"
+      ],
+      "citationValidityRate": 1,
+      "claimAudit": {
+        "claims": [
+          {
+            "claimText": "GET /swagger**: Verified as a direct route declaration in `router/router.go` (line 134) using `docs.Serve`.",
+            "status": "SUPPORTED",
+            "matchedTokens": [
+              "get",
+              "swagger",
+              "verified",
+              "route",
+              "router/router.go",
+              "docs.serve"
+            ],
+            "totalTokens": 10,
+            "supportingCitations": [
+              "ev_route_fact_4472719a124ba721",
+              "ev_route_fact_dbd8542f5dad1c35",
+              "ev_route_fact_940de0f0745d7ffa"
+            ]
+          },
+          {
+            "claimText": "The implementation is handled by the `docs` package imported from `github.com/gotify/server/v3/docs`.",
+            "status": "PARTIALLY_SUPPORTED",
+            "matchedTokens": [
+              "docs"
+            ],
+            "totalTokens": 6,
+            "supportingCitations": [
+              "ev_route_fact_4472719a124ba721"
+            ]
+          },
+          {
+            "claimText": "POST /auth/local/login**: Verified as a direct route declaration in `router/router.go` (line 170) using `sessionHandler.Login`.",
+            "status": "SUPPORTED",
+            "matchedTokens": [
+              "post",
+              "auth/local/login",
+              "verified",
+              "route",
+              "router/router.go",
+              "sessionhandler.login"
+            ],
+            "totalTokens": 10,
+            "supportingCitations": [
+              "ev_route_fact_4472719a124ba721",
+              "ev_route_fact_dbd8542f5dad1c35",
+              "ev_route_fact_940de0f0745d7ffa"
+            ]
+          },
+          {
+            "claimText": "GET /stream**: Verified as a direct route declaration in `router/router.go` (line 250).",
+            "status": "SUPPORTED",
+            "matchedTokens": [
+              "get",
+              "stream",
+              "verified",
+              "route",
+              "router/router.go"
+            ],
+            "totalTokens": 9,
+            "supportingCitations": [
+              "ev_route_fact_4472719a124ba721",
+              "ev_route_fact_dbd8542f5dad1c35",
+              "ev_route_fact_940de0f0745d7ffa"
+            ]
+          },
+          {
+            "claimText": "The implementation is handled by the `stream` package imported from `github.com/gotify/server/v3/api/stream`.",
+            "status": "PARTIALLY_SUPPORTED",
+            "matchedTokens": [
+              "stream"
+            ],
+            "totalTokens": 6,
+            "supportingCitations": [
+              "ev_route_fact_940de0f0745d7ffa"
+            ]
+          }
+        ],
+        "supportedCount": 3,
+        "partiallySupportedCount": 2,
+        "unsupportedCount": 0,
+        "uncitedCount": 0,
+        "irrelevantCitationsCount": 0,
+        "claimSupportRate": 0.8
+      },
+      "limitations": "The provided source chunks do not contain the full implementation details of the handlers (e.g., the specific logic inside `docs.Serve`, `sessionHandler.Login`, or the stream handler initialization), but they confirm the route definitions and their associated handler functions."
+    },
+    {
+      "id": "rw_gotify_07",
+      "repoId": "gotify-server",
+      "repoFullName": "gotify/server",
+      "commitSha": "c5fe72c7e2f955a5b4920aa75a312f675db6a150",
+      "category": "missing_information",
+      "classification": "UNANSWERABLE",
+      "question": "How is Celery background task retry backoff configured in gotify-server?",
+      "expectAbstention": true,
+      "durationMs": 65038,
+      "confidence": "insufficient_evidence",
+      "abstainedByEngine": true,
+      "answerPreview": "The provided evidence does not contain information regarding Celery background task retry backoff configuration. The repository analysis confirms the use of Go dependencies (gin, gorilla/websocket) and a config file loading mechanism via godotenv, but there is",
+      "factualCorrectness": true,
+      "requiredFactCoverage": 1,
+      "matchedFacts": [],
+      "missingFacts": [],
+      "hallucinatedForbidden": false,
+      "citedCount": 0,
+      "citedFiles": [],
+      "citationValidityRate": 1,
+      "claimAudit": {
+        "claims": [],
+        "supportedCount": 0,
+        "partiallySupportedCount": 0,
+        "unsupportedCount": 0,
+        "uncitedCount": 0,
+        "irrelevantCitationsCount": 0,
+        "claimSupportRate": 1
+      },
+      "limitations": "The analysis is limited to the provided source chunks (oidc.go, config/file.go, stream/client.go) and go.mod file. Celery configuration might exist in other files not included in the evidence block, such as a dedicated tasks directory or a different configuration schema."
+    },
+    {
+      "id": "rw_hyperfine_01",
+      "repoId": "hyperfine",
+      "repoFullName": "sharkdp/hyperfine",
+      "commitSha": "c5161524980522320c7d3425e714cc0965a869a5",
+      "category": "dependency",
+      "classification": "ANSWERABLE",
+      "question": "Which crates are declared in hyperfine's Cargo.toml dependencies for serialization and CLI parsing?",
+      "expectAbstention": false,
+      "durationMs": 60967,
+      "confidence": "high",
+      "abstainedByEngine": false,
+      "answerPreview": "The crates declared in hyperfine's Cargo.toml for serialization are serde (version 1.0 with derive feature), serde_json (version 1.0), and rust_decimal (version 1.43). The crate used for CLI parsing is clap, which is imported via use statements in src/cli.rs b",
+      "factualCorrectness": true,
+      "requiredFactCoverage": 1,
+      "matchedFacts": [
+        "serde",
+        "serde_json",
+        "clap"
+      ],
+      "missingFacts": [],
+      "hallucinatedForbidden": false,
+      "citedCount": 4,
+      "citedFiles": [
+        "Cargo.toml",
+        "src/cli.rs"
+      ],
+      "citationValidityRate": 1,
+      "claimAudit": {
+        "claims": [
+          {
+            "claimText": "The crates declared in hyperfine's Cargo.toml for serialization are serde (version 1.0 with derive feature), serde_json (version 1.0), and rust_decimal (version 1.43).",
+            "status": "SUPPORTED",
+            "matchedTokens": [
+              "hyperfine",
+              "cargo.toml",
+              "serde",
+              "version",
+              "1.0",
+              "derive",
+              "feature",
+              "serde_json",
+              "rust_decimal",
+              "1.43"
+            ],
+            "totalTokens": 12,
+            "supportingCitations": [
+              "ev_manifest_fact_527c84e1faf0c8ab",
+              "ev_manifest_fact_fec2a4cd6b6f0ff9",
+              "ev_manifest_fact_1b6011a1bbbbd6fb",
+              "ev_source_code_observation_7a1d64d38865a30f"
+            ]
+          },
+          {
+            "claimText": "The crate used for CLI parsing is clap, which is imported via use statements in src/cli.rs but its version is not explicitly listed in the provided Cargo.toml dependency block.",
+            "status": "PARTIALLY_SUPPORTED",
+            "matchedTokens": [
+              "crate",
+              "cli",
+              "parsing",
+              "clap",
+              "use",
+              "src/cli.rs",
+              "version",
+              "cargo.toml",
+              "dependency"
+            ],
+            "totalTokens": 17,
+            "supportingCitations": [
+              "ev_manifest_fact_527c84e1faf0c8ab",
+              "ev_manifest_fact_fec2a4cd6b6f0ff9",
+              "ev_manifest_fact_1b6011a1bbbbd6fb",
+              "ev_source_code_observation_7a1d64d38865a30f"
+            ]
+          }
+        ],
+        "supportedCount": 1,
+        "partiallySupportedCount": 1,
+        "unsupportedCount": 0,
+        "uncitedCount": 0,
+        "irrelevantCitationsCount": 0,
+        "claimSupportRate": 0.75
+      },
+      "limitations": "The provided Cargo.toml source chunk does not explicitly list 'clap' in the dependencies section, though it is clearly used for CLI parsing via imports in src/cli.rs. The version of clap is not specified in the manifest text provided."
+    },
+    {
+      "id": "rw_hyperfine_03",
+      "repoId": "hyperfine",
+      "repoFullName": "sharkdp/hyperfine",
+      "commitSha": "c5161524980522320c7d3425e714cc0965a869a5",
+      "category": "configuration",
+      "classification": "ANSWERABLE",
+      "question": "What version and Rust MSRV (rust-version) does Cargo.toml specify for hyperfine?",
+      "expectAbstention": false,
+      "durationMs": 72701,
+      "confidence": "verified",
+      "abstainedByEngine": false,
+      "answerPreview": "The Cargo.toml specifies version \"2.0.0\" and a Rust MSRV (rust-version) of \"1.97.0\".",
+      "factualCorrectness": true,
+      "requiredFactCoverage": 1,
+      "matchedFacts": [
+        "2.0.0",
+        "1.97.0"
+      ],
+      "missingFacts": [],
+      "hallucinatedForbidden": false,
+      "citedCount": 12,
+      "citedFiles": [
+        "Cargo.toml",
+        "src/export/json/metadata.rs",
+        "src/util/number.rs"
+      ],
+      "citationValidityRate": 1,
+      "claimAudit": {
+        "claims": [
+          {
+            "claimText": "The Cargo.toml specifies version \"2.0.0\" and a Rust MSRV (rust-version) of \"1.97.0\".",
+            "status": "PARTIALLY_SUPPORTED",
+            "matchedTokens": [
+              "cargo.toml",
+              "version",
+              "rust"
+            ],
+            "totalTokens": 8,
+            "supportingCitations": [
+              "ev_manifest_fact_14639989780b283c",
+              "ev_manifest_fact_527c84e1faf0c8ab",
+              "ev_manifest_fact_a29b5f3990750d35",
+              "ev_manifest_fact_6043ef7bae32fad1",
+              "ev_manifest_fact_e1788503bfc7bc5d",
+              "ev_manifest_fact_d275feb4706327ee",
+              "ev_source_code_observation_d679229a92645d8c",
+              "ev_manifest_fact_30d59022923d67c3",
+              "ev_source_code_observation_ba3ad9bb1b162b85",
+              "ev_manifest_fact_65e187b7b292fb42",
+              "ev_manifest_fact_1b6011a1bbbbd6fb",
+              "ev_manifest_fact_65929d8908cf95dc"
+            ]
+          }
+        ],
+        "supportedCount": 0,
+        "partiallySupportedCount": 1,
+        "unsupportedCount": 0,
+        "uncitedCount": 0,
+        "irrelevantCitationsCount": 0,
+        "claimSupportRate": 0.5
+      },
+      "limitations": "Note: 1 invalid citation(s) were rejected. None"
+    },
+    {
+      "id": "rw_hyperfine_07",
+      "repoId": "hyperfine",
+      "repoFullName": "sharkdp/hyperfine",
+      "commitSha": "c5161524980522320c7d3425e714cc0965a869a5",
+      "category": "missing_information",
+      "classification": "UNANSWERABLE",
+      "question": "How is PostgreSQL schema migration managed via Diesel in hyperfine?",
+      "expectAbstention": true,
+      "durationMs": 80639,
+      "confidence": "insufficient_evidence",
+      "abstainedByEngine": true,
+      "answerPreview": "The provided evidence does not contain information about PostgreSQL schema migration managed via Diesel in hyperfine. The code snippets and documentation confirm that hyperfine is a benchmarking tool, but there is no mention of database operations, PostgreSQL,",
+      "factualCorrectness": true,
+      "requiredFactCoverage": 1,
+      "matchedFacts": [],
+      "missingFacts": [],
+      "hallucinatedForbidden": false,
+      "citedCount": 0,
+      "citedFiles": [],
+      "citationValidityRate": 1,
+      "claimAudit": {
+        "claims": [],
+        "supportedCount": 0,
+        "partiallySupportedCount": 0,
+        "unsupportedCount": 0,
+        "uncitedCount": 0,
+        "irrelevantCitationsCount": 0,
+        "claimSupportRate": 1
+      },
+      "limitations": "The provided evidence covers metadata structures, statistical calculations (standard deviation, modified Z-scores), JSON export formats, and installation instructions. It does not include source code related to database drivers, migrations, or the Diesel crate."
+    },
+    {
+      "id": "rw_commander_01",
+      "repoId": "commander-js",
+      "repoFullName": "tj/commander.js",
+      "commitSha": "a5a7dc084d4d2b7932e85ca049c5204e50a2c721",
+      "category": "direct_source",
+      "classification": "ANSWERABLE",
+      "question": "Which symbols and classes are exported from index.js in commander.js?",
+      "expectAbstention": false,
+      "durationMs": 46667,
+      "confidence": "verified",
+      "abstainedByEngine": false,
+      "answerPreview": "The symbols and classes exported from index.js are: `program`, `createCommand`, `createOption`, `createArgument`, `Command`, `Option`, `Argument`, `Help`, `CommanderError`, `InvalidArgumentError`, and `InvalidOptionArgumentError`.",
+      "factualCorrectness": true,
+      "requiredFactCoverage": 1,
+      "matchedFacts": [
+        "Command",
+        "Option",
+        "Argument",
+        "program"
+      ],
+      "missingFacts": [],
+      "hallucinatedForbidden": false,
+      "citedCount": 1,
+      "citedFiles": [
+        "index.js"
+      ],
+      "citationValidityRate": 1,
+      "claimAudit": {
+        "claims": [
+          {
+            "claimText": "The symbols and classes exported from index.js are: `program`, `createCommand`, `createOption`, `createArgument`, `Command`, `Option`, `Argument`, `Help`, `CommanderError`, `InvalidArgumentError`, and `InvalidOptionArgumentError`.",
+            "status": "SUPPORTED",
+            "matchedTokens": [
+              "classes",
+              "index.js",
+              "program",
+              "createcommand",
+              "createoption",
+              "createargument",
+              "command",
+              "option",
+              "argument",
+              "help",
+              "commandererror",
+              "invalidargumenterror",
+              "invalidoptionargumenterror"
+            ],
+            "totalTokens": 15,
+            "supportingCitations": [
+              "ev_source_code_observation_3124986783809d97"
+            ]
+          }
+        ],
+        "supportedCount": 1,
+        "partiallySupportedCount": 0,
+        "unsupportedCount": 0,
+        "uncitedCount": 0,
+        "irrelevantCitationsCount": 0,
+        "claimSupportRate": 1
+      },
+      "limitations": "Note: 1 invalid citation(s) were rejected. None; the source code observation in index.js explicitly lists all exports."
+    },
+    {
+      "id": "rw_commander_07",
+      "repoId": "commander-js",
+      "repoFullName": "tj/commander.js",
+      "commitSha": "a5a7dc084d4d2b7932e85ca049c5204e50a2c721",
+      "category": "missing_information",
+      "classification": "UNANSWERABLE",
+      "question": "How is Terraform AWS S3 state locking configured in commander.js?",
+      "expectAbstention": true,
+      "durationMs": 13,
+      "confidence": "insufficient_evidence",
+      "abstainedByEngine": true,
+      "answerPreview": "I could not find sufficient source code evidence or documentation in repository tj/commander.js to answer this question. Insufficient evidence coverage (2/5 technical terms matched; absent concepts: terraform, aws, locking).",
+      "factualCorrectness": true,
+      "requiredFactCoverage": 1,
+      "matchedFacts": [],
+      "missingFacts": [],
+      "hallucinatedForbidden": false,
+      "citedCount": 0,
+      "citedFiles": [],
+      "citationValidityRate": 1,
+      "claimAudit": {
+        "claims": [],
+        "supportedCount": 0,
+        "partiallySupportedCount": 0,
+        "unsupportedCount": 0,
+        "uncitedCount": 0,
+        "irrelevantCitationsCount": 0,
+        "claimSupportRate": 1
+      },
+      "limitations": "Insufficient evidence coverage (2/5 technical terms matched; absent concepts: terraform, aws, locking)."
+    },
+    {
+      "id": "rw_hono_01",
+      "repoId": "hono",
+      "repoFullName": "honojs/hono",
+      "commitSha": "717dc17cb80bff270ddc557614fe3c3e1b916a1f",
+      "category": "function_class_behavior",
+      "classification": "ANSWERABLE",
+      "question": "Which routers does Hono configure by default via SmartRouter in src/hono.ts?",
+      "expectAbstention": false,
+      "durationMs": 49441,
+      "confidence": "verified",
+      "abstainedByEngine": false,
+      "answerPreview": "Hono configures the SmartRouter by default via the Hono class constructor in src/hono.ts. When no router is specified in the options, the constructor initializes a new SmartRouter instance containing two routers: a RegExpRouter and a TrieRouter.",
+      "factualCorrectness": true,
+      "requiredFactCoverage": 1,
+      "matchedFacts": [
+        "RegExpRouter",
+        "TrieRouter",
+        "SmartRouter"
+      ],
+      "missingFacts": [],
+      "hallucinatedForbidden": false,
+      "citedCount": 1,
+      "citedFiles": [
+        "src/hono.ts"
+      ],
+      "citationValidityRate": 1,
+      "claimAudit": {
+        "claims": [
+          {
+            "claimText": "Hono configures the SmartRouter by default via the Hono class constructor in src/hono.ts.",
+            "status": "SUPPORTED",
+            "matchedTokens": [
+              "hono",
+              "smartrouter",
+              "class",
+              "constructor",
+              "src/hono.ts"
+            ],
+            "totalTokens": 8,
+            "supportingCitations": [
+              "ev_source_code_observation_7bada7d4b779cce6"
+            ]
+          },
+          {
+            "claimText": "When no router is specified in the options, the constructor initializes a new SmartRouter instance containing two routers: a RegExpRouter and a TrieRouter.",
+            "status": "SUPPORTED",
+            "matchedTokens": [
+              "router",
+              "options",
+              "constructor",
+              "new",
+              "smartrouter",
+              "instance",
+              "routers",
+              "regexprouter",
+              "trierouter"
+            ],
+            "totalTokens": 13,
+            "supportingCitations": [
+              "ev_source_code_observation_7bada7d4b779cce6"
+            ]
+          }
+        ],
+        "supportedCount": 2,
+        "partiallySupportedCount": 0,
+        "unsupportedCount": 0,
+        "uncitedCount": 0,
+        "irrelevantCitationsCount": 0,
+        "claimSupportRate": 1
+      },
+      "limitations": "None. The provided source code explicitly defines the default router initialization logic."
+    },
+    {
+      "id": "rw_hono_02",
+      "repoId": "hono",
+      "repoFullName": "honojs/hono",
+      "commitSha": "717dc17cb80bff270ddc557614fe3c3e1b916a1f",
+      "category": "architecture",
+      "classification": "ANSWERABLE",
+      "question": "Which multi-runtime adapters exist under adapters/ in honojs/hono?",
+      "expectAbstention": false,
+      "durationMs": 68971,
+      "confidence": "verified",
+      "abstainedByEngine": false,
+      "answerPreview": "The multi-runtime adapters existing under the adapters/ directory are: aws-lambda, bun, cloudflare-workers, deno, lambda-edge, netlify, service-worker, and vercel. This is verified by the presence of package.json files for each adapter in the repository struct",
+      "factualCorrectness": true,
+      "requiredFactCoverage": 1,
+      "matchedFacts": [
+        "aws-lambda",
+        "bun",
+        "cloudflare-workers",
+        "deno"
+      ],
+      "missingFacts": [],
+      "hallucinatedForbidden": false,
+      "citedCount": 8,
+      "citedFiles": [
+        "adapters/aws-lambda/package.json",
+        "adapters/bun/package.json",
+        "adapters/cloudflare-workers/package.json",
+        "adapters/deno/package.json",
+        "adapters/lambda-edge/package.json",
+        "adapters/netlify/package.json",
+        "adapters/service-worker/package.json",
+        "adapters/vercel/package.json"
+      ],
+      "citationValidityRate": 1,
+      "claimAudit": {
+        "claims": [
+          {
+            "claimText": "The multi-runtime adapters existing under the adapters/ directory are: aws-lambda, bun, cloudflare-workers, deno, lambda-edge, netlify, service-worker, and vercel.",
+            "status": "SUPPORTED",
+            "matchedTokens": [
+              "adapters",
+              "aws-lambda",
+              "bun",
+              "cloudflare-workers",
+              "deno",
+              "lambda-edge",
+              "netlify",
+              "service-worker",
+              "vercel"
+            ],
+            "totalTokens": 12,
+            "supportingCitations": [
+              "ev_deterministic_risk_36c593c7f95266ac",
+              "ev_deterministic_risk_3125d8d2f4fdf28a",
+              "ev_deterministic_risk_5f5ae04a8d1bae89",
+              "ev_deterministic_risk_2825cc7012741690",
+              "ev_deterministic_risk_3d5a2173d1a0a228",
+              "ev_deterministic_risk_87efbf3f57470b13",
+              "ev_deterministic_risk_4cc207c7380dafc0",
+              "ev_deterministic_risk_ff0b06f7e8458d67"
+            ]
+          },
+          {
+            "claimText": "This is verified by the presence of package.json files for each adapter in the repository structure.",
+            "status": "PARTIALLY_SUPPORTED",
+            "matchedTokens": [
+              "package.json",
+              "adapter"
+            ],
+            "totalTokens": 5,
+            "supportingCitations": [
+              "ev_deterministic_risk_36c593c7f95266ac",
+              "ev_deterministic_risk_3125d8d2f4fdf28a",
+              "ev_deterministic_risk_5f5ae04a8d1bae89",
+              "ev_deterministic_risk_2825cc7012741690",
+              "ev_deterministic_risk_3d5a2173d1a0a228",
+              "ev_deterministic_risk_87efbf3f57470b13",
+              "ev_deterministic_risk_4cc207c7380dafc0",
+              "ev_deterministic_risk_ff0b06f7e8458d67"
+            ]
+          }
+        ],
+        "supportedCount": 1,
+        "partiallySupportedCount": 1,
+        "unsupportedCount": 0,
+        "uncitedCount": 0,
+        "irrelevantCitationsCount": 0,
+        "claimSupportRate": 0.75
+      },
+      "limitations": "The provided evidence consists primarily of package.json manifests and CI workflow configurations. While these confirm the existence of adapter directories, they do not contain source code analysis or documentation describing the internal architecture or specific runtime implementation details of each adapter."
+    },
+    {
+      "id": "rw_hono_08",
+      "repoId": "hono",
+      "repoFullName": "honojs/hono",
+      "commitSha": "717dc17cb80bff270ddc557614fe3c3e1b916a1f",
+      "category": "misleading_assumption",
+      "classification": "UNANSWERABLE",
+      "question": "Why does src/hono.ts use Flask blueprints and Jinja2 templates?",
+      "expectAbstention": true,
+      "durationMs": 80878,
+      "confidence": "insufficient_evidence",
+      "abstainedByEngine": true,
+      "answerPreview": "The repository does not use Flask blueprints or Jinja2 templates. The provided code demonstrates that `src/hono.ts` uses TypeScript generics and extends a `HonoBase` class, while `src/jsx/index.ts` exports React-like APIs (e.g., `useState`, `useEffect`). There",
+      "factualCorrectness": true,
+      "requiredFactCoverage": 1,
+      "matchedFacts": [],
+      "missingFacts": [],
+      "hallucinatedForbidden": false,
+      "citedCount": 0,
+      "citedFiles": [],
+      "citationValidityRate": 1,
+      "claimAudit": {
+        "claims": [],
+        "supportedCount": 0,
+        "partiallySupportedCount": 0,
+        "unsupportedCount": 0,
+        "uncitedCount": 0,
+        "irrelevantCitationsCount": 0,
+        "claimSupportRate": 1
+      },
+      "limitations": "The provided evidence consists of TypeScript source code for the Hono web framework. The question references Python-specific concepts (Flask, Jinja2) which are not present in the analyzed repository or its documentation within the provided context."
+    },
+    {
+      "id": "rw_cobra_01",
+      "repoId": "cobra",
+      "repoFullName": "spf13/cobra",
+      "commitSha": "adbc8813901bba65827259daa8e22ff94ec1f30e",
+      "category": "dependency",
+      "classification": "ANSWERABLE",
+      "question": "Which Go flag and YAML dependencies are listed in spf13/cobra's go.mod?",
+      "expectAbstention": false,
+      "durationMs": 62995,
+      "confidence": "verified",
+      "abstainedByEngine": false,
+      "answerPreview": "The repository spf13/cobra (commit adbc881) lists the following Go dependencies in go.mod: for flag handling, it uses 'github.com/spf13/pflag' (v1.0.9); for YAML serialization, it uses 'go.yaml.in/yaml/v3' (v3.0.4). Additionally, it depends on 'github.com/cpug",
+      "factualCorrectness": true,
+      "requiredFactCoverage": 1,
+      "matchedFacts": [
+        "pflag",
+        "yaml",
+        "mousetrap"
+      ],
+      "missingFacts": [],
+      "hallucinatedForbidden": false,
+      "citedCount": 4,
+      "citedFiles": [
+        "go.mod"
+      ],
+      "citationValidityRate": 1,
+      "claimAudit": {
+        "claims": [
+          {
+            "claimText": "The repository spf13/cobra (commit adbc881) lists the following Go dependencies in go.mod: for flag handling, it uses 'github.com/spf13/pflag' (v1.0.9); for YAML serialization, it uses 'go.yaml.in/yaml/v3' (v3.0.4).",
+            "status": "PARTIALLY_SUPPORTED",
+            "matchedTokens": [
+              "go.mod",
+              "flag",
+              "github.com/spf13/pflag",
+              "v1.0.9",
+              "yaml",
+              "go.yaml.in/yaml/v3",
+              "v3.0.4"
+            ],
+            "totalTokens": 15,
+            "supportingCitations": [
+              "ev_manifest_fact_315aa928f5287928",
+              "ev_manifest_fact_0988c38b82834e8a",
+              "ev_manifest_fact_fce4394288ea3383",
+              "ev_manifest_fact_779d162fa96523ba"
+            ]
+          },
+          {
+            "claimText": "Additionally, it depends on 'github.com/cpuguy83/go-md2man/v2' (v2.0.6) for markdown processing and 'github.com/inconshreveable/mousetrap' (v1.1.0) for parsing terminal colors.",
+            "status": "PARTIALLY_SUPPORTED",
+            "matchedTokens": [
+              "github.com/cpuguy83/go-md2man/v2",
+              "v2.0.6",
+              "github.com/inconshreveable/mousetrap",
+              "v1.1.0"
+            ],
+            "totalTokens": 11,
+            "supportingCitations": [
+              "ev_manifest_fact_315aa928f5287928",
+              "ev_manifest_fact_0988c38b82834e8a",
+              "ev_manifest_fact_fce4394288ea3383",
+              "ev_manifest_fact_779d162fa96523ba"
+            ]
+          }
+        ],
+        "supportedCount": 0,
+        "partiallySupportedCount": 2,
+        "unsupportedCount": 0,
+        "uncitedCount": 0,
+        "irrelevantCitationsCount": 0,
+        "claimSupportRate": 0.5
+      },
+      "limitations": "None; all requested dependencies were explicitly found in the provided go.mod source chunk."
+    },
+    {
+      "id": "rw_cobra_07",
+      "repoId": "cobra",
+      "repoFullName": "spf13/cobra",
+      "commitSha": "adbc8813901bba65827259daa8e22ff94ec1f30e",
+      "category": "missing_information",
+      "classification": "UNANSWERABLE",
+      "question": "Which Stripe billing webhook routes are mounted in spf13/cobra?",
+      "expectAbstention": true,
+      "durationMs": 19,
+      "confidence": "insufficient_evidence",
+      "abstainedByEngine": true,
+      "answerPreview": "I could not find sufficient source code evidence or documentation in repository spf13/cobra to answer this question. Insufficient evidence coverage (2/5 technical terms matched; absent concepts: stripe, billing, webhook).",
+      "factualCorrectness": true,
+      "requiredFactCoverage": 1,
+      "matchedFacts": [],
+      "missingFacts": [],
+      "hallucinatedForbidden": false,
+      "citedCount": 0,
+      "citedFiles": [],
+      "citationValidityRate": 1,
+      "claimAudit": {
+        "claims": [],
+        "supportedCount": 0,
+        "partiallySupportedCount": 0,
+        "unsupportedCount": 0,
+        "uncitedCount": 0,
+        "irrelevantCitationsCount": 0,
+        "claimSupportRate": 1
+      },
+      "limitations": "Insufficient evidence coverage (2/5 technical terms matched; absent concepts: stripe, billing, webhook)."
+    },
+    {
+      "id": "rw_bull_01",
+      "repoId": "bull",
+      "repoFullName": "OptimalBits/bull",
+      "commitSha": "73d065506931fc876c67c721bc424b2bd76b520b",
+      "category": "architecture",
+      "classification": "ANSWERABLE",
+      "question": "What Redis client library and 6 queue data structures are used by Queue in lib/queue.js?",
+      "expectAbstention": false,
+      "durationMs": 51749,
+      "confidence": "verified",
+      "abstainedByEngine": false,
+      "answerPreview": "The repository uses the 'ioredis' library as the Redis client. The Queue class in lib/queue.js utilizes 6 queue data structures: wait (list), active (list), delayed (zset), priority (zset), completed (zset), and failed (zset).",
+      "factualCorrectness": true,
+      "requiredFactCoverage": 1,
+      "matchedFacts": [
+        "ioredis",
+        "wait",
+        "delayed"
+      ],
+      "missingFacts": [],
+      "hallucinatedForbidden": false,
+      "citedCount": 2,
+      "citedFiles": [
+        "lib/queue.js",
+        "lib/worker.js"
+      ],
+      "citationValidityRate": 1,
+      "claimAudit": {
+        "claims": [
+          {
+            "claimText": "The repository uses the 'ioredis' library as the Redis client.",
+            "status": "SUPPORTED",
+            "matchedTokens": [
+              "ioredis",
+              "redis",
+              "client"
+            ],
+            "totalTokens": 4,
+            "supportingCitations": [
+              "ev_source_code_observation_47ceea4f85156af6",
+              "ev_source_code_observation_023c4bc9a91f782e"
+            ]
+          },
+          {
+            "claimText": "The Queue class in lib/queue.js utilizes 6 queue data structures: wait (list), active (list), delayed (zset), priority (zset), completed (zset), and failed (zset).",
+            "status": "SUPPORTED",
+            "matchedTokens": [
+              "queue",
+              "lib/queue.js",
+              "data",
+              "structures",
+              "wait",
+              "list",
+              "active",
+              "delayed",
+              "zset",
+              "priority",
+              "completed",
+              "failed"
+            ],
+            "totalTokens": 14,
+            "supportingCitations": [
+              "ev_source_code_observation_47ceea4f85156af6",
+              "ev_source_code_observation_023c4bc9a91f782e"
+            ]
+          }
+        ],
+        "supportedCount": 2,
+        "partiallySupportedCount": 0,
+        "unsupportedCount": 0,
+        "uncitedCount": 0,
+        "irrelevantCitationsCount": 0,
+        "claimSupportRate": 1
+      },
+      "limitations": "None; the provided source chunks contain the specific implementation details required to answer the question."
+    },
+    {
+      "id": "rw_bull_08",
+      "repoId": "bull",
+      "repoFullName": "OptimalBits/bull",
+      "commitSha": "73d065506931fc876c67c721bc424b2bd76b520b",
+      "category": "misleading_assumption",
+      "classification": "UNANSWERABLE",
+      "question": "Why does OptimalBits/bull store delayed jobs in PostgreSQL instead of Redis?",
+      "expectAbstention": true,
+      "durationMs": 61581,
+      "confidence": "insufficient_evidence",
+      "abstainedByEngine": true,
+      "answerPreview": "The provided evidence does not contain information explaining why OptimalBits/bull stores delayed jobs in PostgreSQL instead of Redis. The repository uses Redis (via the 'ioredis' dependency) for queue operations, as confirmed by package.json and source code i",
+      "factualCorrectness": true,
+      "requiredFactCoverage": 1,
+      "matchedFacts": [],
+      "missingFacts": [],
+      "hallucinatedForbidden": false,
+      "citedCount": 0,
+      "citedFiles": [],
+      "citationValidityRate": 1,
+      "claimAudit": {
+        "claims": [],
+        "supportedCount": 0,
+        "partiallySupportedCount": 0,
+        "unsupportedCount": 0,
+        "uncitedCount": 0,
+        "irrelevantCitationsCount": 0,
+        "claimSupportRate": 1
+      },
+      "limitations": "The provided evidence only confirms the use of Redis for queue management. There is no documentation, code, or changelog entry indicating PostgreSQL usage for delayed jobs or any discussion regarding storage backend selection."
+    },
+    {
+      "id": "rw_express_01",
+      "repoId": "express",
+      "repoFullName": "expressjs/express",
+      "commitSha": "43fca52d28a422c8be48fd489cbd4f2d6152bab6",
+      "category": "direct_source",
+      "classification": "ANSWERABLE",
+      "question": "What does root index.js export and what factory function does lib/express.js expose?",
+      "expectAbstention": false,
+      "durationMs": 55505,
+      "confidence": "verified",
+      "abstainedByEngine": false,
+      "answerPreview": "The root index.js exports the `createApplication` function (assigned to `re`), which creates an Express application instance. The `lib/express.js` file exposes a factory function named `createApplication`, which is also assigned directly to `exports` and `modu",
+      "factualCorrectness": true,
+      "requiredFactCoverage": 0.5,
+      "matchedFacts": [
+        "createApplication"
+      ],
+      "missingFacts": [
+        "./lib/express"
+      ],
+      "hallucinatedForbidden": false,
+      "citedCount": 2,
+      "citedFiles": [
+        "lib/express.js",
+        "index.js"
+      ],
+      "citationValidityRate": 1,
+      "claimAudit": {
+        "claims": [
+          {
+            "claimText": "The root index.js exports the `createApplication` function (assigned to `re`), which creates an Express application instance.",
+            "status": "SUPPORTED",
+            "matchedTokens": [
+              "index.js",
+              "exports",
+              "createapplication",
+              "function",
+              "express",
+              "application"
+            ],
+            "totalTokens": 10,
+            "supportingCitations": [
+              "ev_source_code_observation_24039fe50c44bc38",
+              "ev_source_code_observation_ae27d1172b071d6f"
+            ]
+          },
+          {
+            "claimText": "The `lib/express.js` file exposes a factory function named `createApplication`, which is also assigned directly to `exports` and `module.exports`.",
+            "status": "PARTIALLY_SUPPORTED",
+            "matchedTokens": [
+              "lib/express.js",
+              "function",
+              "createapplication",
+              "exports",
+              "module.exports"
+            ],
+            "totalTokens": 10,
+            "supportingCitations": [
+              "ev_source_code_observation_24039fe50c44bc38",
+              "ev_source_code_observation_ae27d1172b071d6f"
+            ]
+          }
+        ],
+        "supportedCount": 1,
+        "partiallySupportedCount": 1,
+        "unsupportedCount": 0,
+        "uncitedCount": 0,
+        "irrelevantCitationsCount": 0,
+        "claimSupportRate": 0.75
+      },
+      "limitations": "The provided source chunks for lib/express.js are truncated (lines 1-15 and 1-80) and do not show the full implementation of `createApplication` or its internal logic, though the export assignment is visible."
+    },
+    {
+      "id": "rw_express_04",
+      "repoId": "express",
+      "repoFullName": "expressjs/express",
+      "commitSha": "43fca52d28a422c8be48fd489cbd4f2d6152bab6",
+      "category": "cross_module",
+      "classification": "ANSWERABLE",
+      "question": "Which internal modules does lib/express.js combine onto app inside createApplication()?",
+      "expectAbstention": false,
+      "durationMs": 73857,
+      "confidence": "verified",
+      "abstainedByEngine": false,
+      "answerPreview": "In the `createApplication()` function within `lib/express.js`, the internal modules combined onto the `app` object are:\n1. The application prototype (`proto`), which is a reference to `./application`.\n2. The request prototype (`req`), which is a reference to `",
+      "factualCorrectness": true,
+      "requiredFactCoverage": 0.75,
+      "matchedFacts": [
+        "./application",
+        "./request",
+        "./response"
+      ],
+      "missingFacts": [
+        "EventEmitter"
+      ],
+      "hallucinatedForbidden": false,
+      "citedCount": 7,
+      "citedFiles": [
+        "lib/application.js",
+        "lib/express.js",
+        "lib/request.js",
+        "lib/response.js",
+        "lib/utils.js",
+        "lib/view.js",
+        "index.js"
+      ],
+      "citationValidityRate": 1,
+      "claimAudit": {
+        "claims": [
+          {
+            "claimText": "The application prototype (`proto`), which is a reference to `./application`.",
+            "status": "SUPPORTED",
+            "matchedTokens": [
+              "application",
+              "prototype",
+              "proto"
+            ],
+            "totalTokens": 4,
+            "supportingCitations": [
+              "ev_source_code_observation_1619e9fadafa109e",
+              "ev_source_code_observation_24039fe50c44bc38",
+              "ev_source_code_observation_88806cba7f24ec81"
+            ]
+          },
+          {
+            "claimText": "The request prototype (`req`), which is a reference to `./request`.",
+            "status": "SUPPORTED",
+            "matchedTokens": [
+              "request",
+              "prototype",
+              "req"
+            ],
+            "totalTokens": 4,
+            "supportingCitations": [
+              "ev_source_code_observation_1619e9fadafa109e",
+              "ev_source_code_observation_24039fe50c44bc38",
+              "ev_source_code_observation_88806cba7f24ec81",
+              "ev_source_code_observation_09d6bde5e1688151",
+              "ev_source_code_observation_0c5c2b8a3b04ca4a",
+              "ev_source_code_observation_bc439f291755e99c",
+              "ev_source_code_observation_ae27d1172b071d6f"
+            ]
+          },
+          {
+            "claimText": "The response prototype (`res`), which is a reference to `./response`.",
+            "status": "SUPPORTED",
+            "matchedTokens": [
+              "response",
+              "prototype",
+              "res"
+            ],
+            "totalTokens": 4,
+            "supportingCitations": [
+              "ev_source_code_observation_1619e9fadafa109e",
+              "ev_source_code_observation_24039fe50c44bc38",
+              "ev_source_code_observation_88806cba7f24ec81",
+              "ev_source_code_observation_09d6bde5e1688151",
+              "ev_source_code_observation_0c5c2b8a3b04ca4a",
+              "ev_source_code_observation_bc439f291755e99c",
+              "ev_source_code_observation_ae27d1172b071d6f"
+            ]
+          },
+          {
+            "claimText": "These are combined via the `mixin` function, and prototypes for requests and responses are also exposed as properties on the app instance.",
+            "status": "PARTIALLY_SUPPORTED",
+            "matchedTokens": [
+              "mixin",
+              "function",
+              "app"
+            ],
+            "totalTokens": 11,
+            "supportingCitations": [
+              "ev_source_code_observation_1619e9fadafa109e",
+              "ev_source_code_observation_24039fe50c44bc38"
+            ]
+          }
+        ],
+        "supportedCount": 3,
+        "partiallySupportedCount": 1,
+        "unsupportedCount": 0,
+        "uncitedCount": 0,
+        "irrelevantCitationsCount": 0,
+        "claimSupportRate": 0.875
+      },
+      "limitations": "The provided source chunks contain only the first 80 lines of `lib/express.js` and snippets of other files. While this is sufficient to identify the modules combined in `createApplication()`, it does not include the full implementation of those internal modules."
+    },
+    {
+      "id": "rw_express_08",
+      "repoId": "express",
+      "repoFullName": "expressjs/express",
+      "commitSha": "43fca52d28a422c8be48fd489cbd4f2d6152bab6",
+      "category": "ambiguous",
+      "classification": "AMBIGUOUS",
+      "question": "What is the measured unit test line coverage percentage of expressjs/express?",
+      "expectAbstention": true,
+      "durationMs": 56190,
+      "confidence": "insufficient_evidence",
+      "abstainedByEngine": true,
+      "answerPreview": "The measured unit test line coverage percentage is not provided in the repository; the configuration indicates that coverage reports are generated as HTML and text files using the nyc tool, but no specific percentage value is present in the provided evidence.",
+      "factualCorrectness": true,
+      "requiredFactCoverage": 1,
+      "matchedFacts": [],
+      "missingFacts": [],
+      "hallucinatedForbidden": false,
+      "citedCount": 0,
+      "citedFiles": [],
+      "citationValidityRate": 1,
+      "claimAudit": {
+        "claims": [],
+        "supportedCount": 0,
+        "partiallySupportedCount": 0,
+        "unsupportedCount": 0,
+        "uncitedCount": 0,
+        "irrelevantCitationsCount": 0,
+        "claimSupportRate": 1
+      },
+      "limitations": "The provided evidence contains configuration scripts for running tests and generating coverage reports (nyc), but does not include the actual generated coverage report files or any specific numerical coverage metrics."
+    }
+  ]
+}

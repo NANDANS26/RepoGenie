@@ -1,0 +1,88 @@
+{
+  "generatedAt": "2026-12-04T07:08:07.748Z",
+  "browser": "Microsoft Edge (playwright-core)",
+  "totalJourneys": 6,
+  "passedJourneys": 6,
+  "failedJourneys": 0,
+  "consoleErrorsCount": 0,
+  "consoleErrors": [],
+  "journeys": [
+    {
+      "journeyId": "journey_1_workspace",
+      "title": "Repository Analysis & Workspace Verification",
+      "passed": true,
+      "durationMs": 2383,
+      "details": [
+        "Dashboard loaded with live recent analysis row from /api/v1/history/analyses",
+        "Navbar displayed Ollama: Online + model badge",
+        "Workspace rendered pinned commit SHA 9e05b552 and architecture pattern"
+      ],
+      "screenshot": "benchmarks/results/screenshots/journey1_workspace.png"
+    },
+    {
+      "journeyId": "journey_2_architecture",
+      "title": "Architecture Explorer Topology & Component Inspection",
+      "passed": true,
+      "durationMs": 817,
+      "details": [
+        "Architecture Explorer rendered pattern, discovered module nodes, and Mermaid definition",
+        "Clicked authRouter card and verified Implementation Anchor panel",
+        "Verified navigation from Component Inspector into Evidence Explorer"
+      ],
+      "screenshot": "benchmarks/results/screenshots/journey2_architecture.png"
+    },
+    {
+      "journeyId": "journey_3_evidence",
+      "title": "Evidence Explorer Filtering & Citation Audit",
+      "passed": true,
+      "durationMs": 775,
+      "details": [
+        "Loaded full snapshot Evidence Index with real category badges",
+        "Filtered records by ROUTE_FACT category pill",
+        "Clicked Copy Citation and observed UI confirmation"
+      ],
+      "screenshot": "benchmarks/results/screenshots/journey3_evidence.png"
+    },
+    {
+      "journeyId": "journey_4_qa",
+      "title": "Grounded Repository Q&A (Answerable & Abstention)",
+      "passed": true,
+      "durationMs": 36337,
+      "details": [
+        "Unanswerable Stripe question triggered explicit Insufficient Evidence abstention badge",
+        "Live Qwen Q&A answered /login route and expanded verifiable citation snippet"
+      ],
+      "screenshot": "benchmarks/results/screenshots/journey4_qa.png"
+    },
+    {
+      "journeyId": "journey_5_reports",
+      "title": "Report Studio Profile Customization & Validated 5-Format Downloads",
+      "passed": true,
+      "durationMs": 1445,
+      "details": [
+        "Report Studio loaded live canonical preview",
+        "Switched report profile to architecture_review and confirmed live preview update",
+        "Verified valid PDF download (27801 bytes)",
+        "Verified valid DOCX download (13734 bytes)",
+        "Verified valid PPTX download (212573 bytes)",
+        "Verified valid MD download (6446 bytes)",
+        "Verified valid JSON download (18799 bytes)"
+      ],
+      "screenshot": "benchmarks/results/screenshots/journey5_reports.png"
+    },
+    {
+      "journeyId": "journey_6_settings_recovery",
+      "title": "Ollama Outage Simulation, Recovery & Cache Cleanup",
+      "passed": true,
+      "durationMs": 890,
+      "details": [
+        "Settings initially reported Ollama Connected",
+        "Simulated Ollama outage and confirmed UI transitioned cleanly to Offline / Unreachable",
+        "Restored Ollama proxy and confirmed UI recovered cleanly to Connected",
+        "Executed Purge All Local Cache dialog and confirmed cache deletion banner",
+        "Verified /api/v1/history/analyses count dropped to 0 post-purge"
+      ],
+      "screenshot": "benchmarks/results/screenshots/journey6_settings.png"
+    }
+  ]
+}
